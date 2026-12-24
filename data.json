@@ -1,0 +1,285 @@
+{
+ "intro": "1989年建队，主场位于明尼阿波利斯标靶中心（Target Center），隶属西部西北赛区。核心由爱德华兹、三球（拉梅洛·鲍尔）、戈贝尔与麦克丹尼尔斯领衔，是一支以防守立身、锋线天赋出众的球队。",
+ "updatedLabel": "2026年12月25日 01:44（北京时间）比分自检修正",
+ "status": {
+  "wins": 21,
+  "losses": 10,
+  "westRank": "西部第4",
+  "divisionRank": "西北赛区第1",
+  "homeRecord": "10-7",
+  "awayRecord": "11-3",
+  "last10": "6-4",
+  "streak": "1连胜",
+  "pointsPerGame": "115.9",
+  "oppPointsPerGame": "108.9",
+  "threePct": "38.8%（联盟第1）",
+  "defenseNote": "防守效率联盟第3"
+ },
+ "games": [
+  {
+   "date": "2026-12-19",
+   "opponent": "湖人",
+   "result": "负",
+   "score": "116-131",
+   "tag": "",
+   "time": "",
+   "venue": "主场",
+   "winProb": 69.5,
+   "winProbSource": "ESPN Matchup Predictor"
+  },
+  {
+   "date": "2026-12-22",
+   "opponent": "太阳",
+   "result": "负",
+   "score": "113-119",
+   "tag": "",
+   "time": "",
+   "venue": "主场",
+   "winProb": 75.8,
+   "winProbSource": "ESPN BPI"
+  },
+  {
+   "date": "2026-12-24",
+   "opponent": "雄鹿",
+   "result": "胜",
+   "score": "104-96",
+   "tag": "",
+   "time": "",
+   "venue": "客场",
+   "winProb": 85.7,
+   "winProbSource": "ESPN Matchup Predictor"
+  },
+  {
+   "date": "2026-12-26",
+   "opponent": "雷霆",
+   "result": "",
+   "score": "",
+   "tag": "圣诞大战",
+   "time": "09:00",
+   "venue": "主场",
+   "winProb": 63,
+   "winProbSource": "ESPN Matchup Predictor"
+  },
+  {
+   "date": "2026-12-28",
+   "opponent": "勇士",
+   "result": "",
+   "score": "",
+   "tag": "",
+   "time": "09:30",
+   "venue": "客场",
+   "winProb": 69.8,
+   "winProbSource": "ESPN Matchup Predictor"
+  },
+  {
+   "date": "2026-12-29",
+   "opponent": "掘金",
+   "result": "",
+   "score": "",
+   "tag": "",
+   "time": "11:30",
+   "venue": "客场",
+   "winProb": 64,
+   "winProbSource": "ESPN Matchup Predictor"
+  },
+  {
+   "date": "2027-01-01",
+   "opponent": "掘金",
+   "result": "",
+   "score": "",
+   "tag": "",
+   "time": "05:00",
+   "venue": "主场",
+   "winProb": 74.1,
+   "winProbSource": "ESPN Matchup Predictor"
+  }
+ ],
+ "injury": {
+  "nextGameLabel": "下一场：12月26日 09:00 主场 vs 雷霆 · Target Center（北京时间，圣诞大战）",
+  "reportUpdated": "伤病报告更新：12月24日赛前名单（KFAN / Cypherodds）",
+  "note": "迪文琴佐口径不一致：多家报道称圣诞大战复出，KFAN与Cypherodds名单仍列缺阵，已标注差异。三球、海兰德已复出。",
+  "opponentTeam": "雷霆",
+  "wolves": [
+   {
+    "name": "爱德华兹",
+    "injury": "右膝关节镜手术（10月29日）",
+    "status": "out",
+    "progress": "12月24日名单仍缺阵；原定8周时间表已满，预计本周晚些时候回到球场进行篮球活动，不等于参加比赛。",
+    "returnEta": "待定",
+    "updated": "12月24日名单"
+   },
+   {
+    "name": "贝兰热",
+    "injury": "左膝后囊扭伤",
+    "status": "out",
+    "progress": "12月16日宣布7-10天后复查，已进入复查窗口，结果决定复出时间。",
+    "returnEta": "待复查后确定",
+    "updated": "12月24日名单"
+   },
+   {
+    "name": "香农",
+    "injury": "左手腕挫伤",
+    "status": "daytoday",
+    "progress": "KFAN名单列每日观察；对太阳复出得16分后对雄鹿再次缺阵。",
+    "returnEta": "待定",
+    "updated": "12月24日名单"
+   },
+   {
+    "name": "迪文琴佐",
+    "injury": "右跟腱撕裂手术",
+    "status": "probable",
+    "progress": "多家报道称圣诞大战迎赛季首秀，距受伤约244天；但KFAN/Cypherodds名单仍列缺阵，待官方确认。",
+    "returnEta": "预计12月26日圣诞大战首秀",
+    "updated": "12月24日报道"
+   }
+  ],
+  "opponent": [
+   {
+    "name": "切特·霍姆格伦",
+    "injury": "右膝恢复中",
+    "status": "out",
+    "progress": "Cypherodds 12月24日报告列缺阵。",
+    "returnEta": "待定",
+    "updated": "12月24日名单"
+   },
+   {
+    "name": "杰伦·威廉姆斯",
+    "injury": "左脚踝手术",
+    "status": "out",
+    "progress": "Cypherodds 12月24日报告列缺阵。",
+    "returnEta": "待定",
+    "updated": "12月24日名单"
+   },
+   {
+    "name": "阿贾伊·米切尔",
+    "injury": "左膝撕裂",
+    "status": "out",
+    "progress": "Cypherodds 12月24日报告列缺阵。",
+    "returnEta": "待定",
+    "updated": "12月24日名单"
+   },
+   {
+    "name": "卡鲁索",
+    "injury": "素材未明示",
+    "status": "out",
+    "progress": "此前ESPN列缺阵，12月24日名单未提及，待确认。",
+    "returnEta": "待定",
+    "updated": "12月23日报道"
+   }
+  ]
+ },
+ "court": [
+  {
+   "date": "2026-12-24",
+   "tag": "三球",
+   "kind": "比赛细节",
+   "title": "三球11分8助攻，戈贝尔23+18率森林狼104-96客胜雄鹿止三连败",
+   "body": "四节28-31、23-16、35-24、18-25。戈贝尔23分18篮板（罚球18中5），库明加23分，海兰德16分，三球11分5篮板8助攻。森林狼21胜10负，雄鹿九连败。",
+   "source": "TSN（AP）/虎扑",
+   "sourceUrl": "https://www.tsn.ca/nba/article/gobert-has-23-points-and-18-rebounds-as-timberwolves-beat-bucks/",
+   "heat": "",
+   "recordedLabel": ""
+  },
+  {
+   "date": "2026-12-24",
+   "tag": "三球",
+   "kind": "比赛细节",
+   "title": "三球放话后赢球但不完美，SI复盘森林狼客胜雄鹿",
+   "body": "三球此前39分输太阳后说要「狠狠收拾他们」，球队104-96回应式取胜终结三连败，但SI称远称不上完美。",
+   "source": "SI",
+   "sourceUrl": "https://www.si.com/nba/timberwolves/onsi/3-big-1-small-takeaway-from-timberwolves-win-vs-bucks-01mak5dcm80z",
+   "heat": "",
+   "recordedLabel": ""
+  },
+  {
+   "date": "2026-12-24",
+   "tag": "",
+   "kind": "比赛细节",
+   "title": "圣诞大战前瞻：森林狼首次主场过圣诞，盼终结主场三连败",
+   "body": "北京时间12月26日09:00主场迎战雷霆，队史首次圣诞主场作战。森林狼21胜10负，雷霆16胜14负。",
+   "source": "Sports Mole / KFAN",
+   "sourceUrl": "",
+   "heat": "",
+   "recordedLabel": ""
+  },
+  {
+   "date": "2026-12-23",
+   "tag": "",
+   "kind": "赛后采访",
+   "title": "戈贝尔谈圣诞大战主场首秀：我们会拥抱聚光灯",
+   "body": "戈贝尔接受路透社采访称会拥抱圣诞大战聚光灯：「过去几年我们一直在打造一些特别的东西。」",
+   "source": "Reuters 路透社",
+   "sourceUrl": "",
+   "heat": "",
+   "recordedLabel": ""
+  },
+  {
+   "date": "2026-12-22",
+   "tag": "三球",
+   "kind": "比赛细节",
+   "title": "三球39分创赛季新高，森林狼113-119被太阳末节逆转",
+   "body": "三球39分4篮板7助攻赛季新高，末节一度领先7分被太阳17-4收官逆转。布克40分。",
+   "source": "虎扑/网易/ESPN",
+   "sourceUrl": "",
+   "heat": "",
+   "recordedLabel": ""
+  },
+  {
+   "date": "2026-12-22",
+   "tag": "三球",
+   "kind": "赛后采访",
+   "title": "三球赛后采访：最后两次出手没进，责任在我",
+   "body": "三球主动揽责，展望打雄鹿说全队专注、要「狠狠收拾他们（Belt them）」。",
+   "source": "虎扑/YouTube Ball Facts",
+   "sourceUrl": "",
+   "heat": "",
+   "recordedLabel": ""
+  }
+ ],
+ "offcourt": [
+  {
+   "date": "2026-12-24",
+   "tag": "三球",
+   "kind": "球员日常",
+   "title": "三球在密尔沃基停下为等候球迷逐一签名",
+   "body": "安保试图带三球去更衣室，他停下为每一位等候签名的球迷签名。",
+   "source": "Bleacher Report",
+   "sourceUrl": "https://www.yardbarker.com/nba/articles/watch_shoutout_to_lamelo_for_this/s1_15653_44755224",
+   "heat": "",
+   "recordedLabel": ""
+  },
+  {
+   "date": "2026-12-23",
+   "tag": "三球",
+   "kind": "球员日常",
+   "title": "三球日常视频：走过通道一路和所有人打招呼握手",
+   "body": "Bleacher Report视频里三球一路和所有人打招呼，文案称他认识所有人；父亲拉瓦尔教他向每个人致意。",
+   "source": "Instagram Bleacher Report/ESPN",
+   "sourceUrl": "",
+   "heat": "约62万赞、5000评论",
+   "recordedLabel": ""
+  },
+  {
+   "date": "2026-12-22",
+   "tag": "",
+   "kind": "球员日常",
+   "title": "官方视频：小时候收到过最好的圣诞礼物？PS2、GameCube和宝可梦蓝版",
+   "body": "官方机场停机坪问答：PS2、GameCube、越野摩托、宝可梦蓝版，有人答袜子、有人答「爱」。",
+   "source": "Instagram 森林狼官方",
+   "sourceUrl": "https://www.instagram.com/reel/DhRHadKP2O3/",
+   "heat": "约5000赞、61评论",
+   "recordedLabel": "补录 · 原发于12月22日"
+  },
+  {
+   "date": "2026-12-22",
+   "tag": "三球",
+   "kind": "球迷热议",
+   "title": "巴克利公开向三球道歉：我不知道他防守和领导力这么强",
+   "body": "巴克利称在夏洛特看不出三球多出色，没爱德华兹还能打成这样令人震惊。",
+   "source": "Instagram theScore",
+   "sourceUrl": "",
+   "heat": "",
+   "recordedLabel": ""
+  }
+ ]
+}
