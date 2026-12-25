@@ -1,6 +1,6 @@
 {
  "intro": "1989年建队，主场位于明尼阿波利斯标靶中心（Target Center），隶属西部西北赛区。核心由爱德华兹、三球（拉梅洛·鲍尔）、戈贝尔与麦克丹尼尔斯领衔，是一支以防守立身、锋线天赋出众的球队。",
- "updatedLabel": "2026年12月25日 08:03（北京时间）多路扫描更新 · 视频深扫已补强",
+ "updatedLabel": "2026年12月25日 10:41（北京时间）多路扫描更新 · 视频深扫已补强",
  "status": {
   "wins": 21,
   "losses": 10,
@@ -96,41 +96,57 @@
  ],
  "injury": {
   "nextGameLabel": "下一场：12月26日 09:00 主场 vs 雷霆 · Target Center（北京时间，圣诞大战）",
-  "reportUpdated": "伤病报告更新：12月24日ESPN报道与KFAN / Cypherodds赛前名单（具体时刻素材未明示）",
-  "note": "状态以赛前最新伤病报告为准。迪文琴佐口径不一致：12月24日ESPN称他圣诞大战复出迎赛季首秀、已获准出战，但KFAN、Cypherodds与ABC通讯社稿同日名单仍列缺阵，已在上方标注差异。爱德华兹已恢复场上训练、目标1月中下旬复出，圣诞大战仍缺阵。三球截至12月23日健康可出战、未出现在12月21-22日伤病报告中，12月24日对雄鹿得到11分5篮板8助攻；海兰德对雄鹿已复出得到16分，故不在伤员名单。点右上角刷新可重新搜索双方最新报告与森林狼伤员恢复进度，比赛打完后自动切换到再下一场。",
+  "reportUpdated": "伤病报告更新：12月24日森林狼官方状态报告（Timberwolves PR，经HoopsHype转述）；HoopsMenu与DigitScout授权NBA数据12月24日晚同口径复核；ESPN同日迪文琴佐复出与爱德华兹恢复报道",
+  "note": "状态以赛前最新伤病报告为准。迪文琴佐口径不一致：ESPN 12月24日称他圣诞大战复出迎赛季首秀、已获准出战，但森林狼官方状态报告同日列出战成疑，Sportsnaut名单列缺阵，已在上方标注差异。库明加官方列出战成疑、Sportsnaut列每日观察；海兰德与香农官方确认缺阵。爱德华兹已恢复场上训练、目标1月中下旬复出，圣诞大战仍缺阵。三球未出现在12月24日官方状态报告中，对雄鹿得到11分5篮板8助攻。点右上角刷新可重新搜索双方最新报告与森林狼伤员恢复进度，比赛打完后自动切换到再下一场。",
   "opponentTeam": "雷霆",
   "wolves": [
    {
     "name": "爱德华兹",
     "injury": "右膝关节镜手术（10月29日）",
     "status": "out",
-    "progress": "恢复进度：ESPN的Shams Charania 12月24日报道称，他已恢复场上训练，目标在1月中下旬重返比赛；NBC Sports转述称森林狼21胜10负的战绩让球队有耐心等待超级球星的余地。他上次出场为10月26日，本季只打4场，场均33.3分4.8篮板3.5助攻。此前12月16-17日已参加球队投篮训练、进行轻量投篮，球队总裁康奈利此前透露的8周时间表在12月24日满8周，但最新报道的复出窗口为1月中下旬，圣诞大战仍缺阵。",
+    "progress": "恢复进度：12月24日官方状态报告确认他对雷霆缺阵。ESPN的Shams Charania同日报道称，他已恢复场上训练，目标在1月中下旬重返比赛；Hoops Rumors标题亦称他力争3-4周内复出，与该窗口一致。他上次出场为10月26日，本季只打4场，场均33.3分4.8篮板3.5助攻。此前12月16-17日已参加球队投篮训练，圣诞大战仍缺阵。",
     "returnEta": "预计1月中下旬复出（12月24日ESPN报道）",
-    "updated": "12月24日报道"
+    "updated": "12月24日官方状态报告"
+   },
+   {
+    "name": "海兰德",
+    "injury": "右脚踝扭伤",
+    "status": "out",
+    "progress": "恢复进度：12月24日官方状态报告将他列为对雷霆缺阵（右脚踝扭伤），Sportsnaut同口径并给出预计复出日期。此前他周一缺阵后于周三对雄鹿复出得到16分3篮板1助攻，如今再次进入伤病名单。",
+    "returnEta": "Sportsnaut预计12月27日（素材所列日期）前后，待确认",
+    "updated": "12月24日官方状态报告"
    },
    {
     "name": "贝兰热",
     "injury": "左膝后囊扭伤",
     "status": "out",
-    "progress": "恢复进度：KFAN 12月24日名单确认他因膝伤对雷霆缺阵。12月16日球队宣布7-10天后复查（约12月23-26日窗口，现已进入复查窗口），复查结果决定复出时间；素材未明示复查结果。",
+    "progress": "恢复进度：12月24日官方状态报告确认他因左膝扭伤对雷霆缺阵。12月16日球队宣布7-10天后复查（约12月23-26日窗口，现已进入复查窗口），复查结果决定复出时间；素材未明示复查结果。",
     "returnEta": "待复查后确定",
-    "updated": "12月24日名单"
+    "updated": "12月24日官方状态报告"
    },
    {
     "name": "香农",
     "injury": "左手腕挫伤",
-    "status": "daytoday",
-    "progress": "恢复进度：KFAN 12月24日名单将他列为每日观察（手腕）。Hoops Rumors称他因左手腕挫伤缺阵四场后周一对太阳复出，随后对雄鹿再次进入非激活名单；对雷霆能否出场待赛前确认。",
+    "status": "out",
+    "progress": "恢复进度：12月24日官方状态报告将他列为对雷霆缺阵（左手腕挫伤），较此前每日观察口径下调。他因左手腕挫伤缺阵四场后周一对太阳复出，随后对雄鹿再次进入非激活名单。",
     "returnEta": "待定",
-    "updated": "12月24日名单"
+    "updated": "12月24日官方状态报告"
    },
    {
     "name": "迪文琴佐",
-    "injury": "右跟腱撕裂手术",
-    "status": "probable",
-    "progress": "恢复进度：ESPN 12月24日援引消息称，他将在圣诞大战对雷霆迎来赛季首秀，距离4月右跟腱撕裂恰好八个月、共244天，是跟腱伤后最快复出之一；Yardbarker同日报道称他已获准参加该场ABC与ESPN直播的比赛。此前已无限制完整参加球队训练，11月24日已获准参加球队活动。口径差异：KFAN、Cypherodds与ABC通讯社稿12月24日名单仍将他列为缺阵（跟腱），故暂按大概率出战处理，待赛前官方名单确认。",
-    "returnEta": "预计12月26日圣诞大战对雷霆迎来赛季首秀（北京时间）",
-    "updated": "12月24日报道"
+    "injury": "右跟腱修复手术",
+    "status": "questionable",
+    "progress": "恢复进度：ESPN 12月24日援引消息称，他已获准出战、将在圣诞大战对雷霆迎来赛季首秀，距离4月右跟腱撕裂恰好八个月、共244天，此前已完整参加球队训练。但森林狼12月24日官方状态报告将他列为出战成疑（右跟腱修复），HoopsMenu同口径，Sportsnaut同日名单更将他列为缺阵，三方口径不一致，暂按官方出战成疑处理。",
+    "returnEta": "ESPN称预计12月26日圣诞大战迎来赛季首秀，但官方列出战成疑，待赛前确认",
+    "updated": "12月24日官方状态报告"
+   },
+   {
+    "name": "库明加",
+    "injury": "右脚伤病管理",
+    "status": "questionable",
+    "progress": "恢复进度：12月24日官方状态报告将他列为出战成疑，原因记为右脚伤病管理，HoopsMenu同口径；Sportsnaut与PredictionEngine同日名单列为每日观察（脚部）。他刚在对雄鹿一战出战37分钟得到23分8篮板，圣诞大战能否出场待赛前确认。",
+    "returnEta": "待赛前确认",
+    "updated": "12月24日官方状态报告"
    }
   ],
   "opponent": [
@@ -138,7 +154,7 @@
     "name": "切特·霍姆格伦",
     "injury": "右膝恢复中",
     "status": "out",
-    "progress": "Cypherodds 12月24日赛前报告将他列为对森林狼缺阵，伤情记为右膝恢复中；素材未明示近期未出场场次。",
+    "progress": "Cypherodds 12月24日赛前报告将他列为对森林狼缺阵，伤情记为右膝恢复中；本轮素材未检出雷霆更新名单，素材未明示近期未出场场次。",
     "returnEta": "待定",
     "updated": "12月24日名单"
    },
@@ -146,7 +162,7 @@
     "name": "杰伦·威廉姆斯",
     "injury": "左脚踝手术",
     "status": "out",
-    "progress": "Cypherodds 12月24日赛前报告将他列为对森林狼缺阵，伤情为左脚踝手术；素材未明示近期未出场场次。",
+    "progress": "Cypherodds 12月24日赛前报告将他列为对森林狼缺阵，伤情为左脚踝手术；本轮素材未检出雷霆更新名单，素材未明示近期未出场场次。",
     "returnEta": "待定",
     "updated": "12月24日名单"
    },
@@ -154,7 +170,7 @@
     "name": "阿贾伊·米切尔",
     "injury": "左膝撕裂",
     "status": "out",
-    "progress": "Cypherodds 12月24日赛前报告将他列为对森林狼缺阵，伤情为左膝撕裂；素材未明示具体部位与近期未出场场次。",
+    "progress": "Cypherodds 12月24日赛前报告将他列为对森林狼缺阵，伤情为左膝撕裂；本轮素材未检出雷霆更新名单，素材未明示具体部位与近期未出场场次。",
     "returnEta": "待定",
     "updated": "12月24日名单"
    },
@@ -162,13 +178,24 @@
     "name": "卡鲁索",
     "injury": "素材未明示",
     "status": "out",
-    "progress": "此前ESPN名单将卡鲁索列为对森林狼缺阵；12月24日Cypherodds列出的雷霆缺阵三人中未提及他，最新状态待赛前确认，暂保留缺阵口径。",
+    "progress": "此前ESPN名单将卡鲁索列为对森林狼缺阵；12月24日Cypherodds列出的雷霆缺阵三人中未提及他，本轮素材亦未检出雷霆更新名单，最新状态待赛前确认，暂保留缺阵口径。",
     "returnEta": "待定",
     "updated": "12月23日报道（12月24日名单未提及）"
    }
   ]
  },
  "court": [
+  {
+   "date": "2026-12-25",
+   "tag": "三球",
+   "kind": "视频",
+   "title": "搞笑复盘视频：雄鹿全队追着戈贝尔犯规，芬奇就是不换他下场",
+   "body": "字幕总结：YouTube频道Missed The Game北京时间12月25日凌晨发布森林狼对雄鹿的搞笑复盘（自动字幕en-orig）。视频开场调侃雄鹿全队都想让戈贝尔站上罚球线、反复主动犯规，森林狼一度领先13分却被追到只差5分，主帅芬奇始终不把戈贝尔换下；还提到三球赛前放话要痛击雄鹿、他生涯对雄鹿场均约27分，以及戈贝尔包揽球队开局9分中的7分。终场森林狼104-96取胜，与已有官方/AP双源口径一致。",
+   "source": "YouTube · Missed The Game",
+   "sourceUrl": "https://www.youtube.com/watch?v=EcLNxMX2k6Q",
+   "heat": "播放746、点赞1（yt-dlp元数据口径，2026-12-25扫描时）",
+   "recordedLabel": ""
+  },
   {
    "date": "2026-12-25",
    "tag": "三球",
@@ -193,12 +220,89 @@
   },
   {
    "date": "2026-12-25",
+   "tag": "三球",
+   "kind": "数据盘点",
+   "title": "三球近场数据页更新：对雄鹿31分钟11分5篮板8助攻，11月客胜雷霆曾砍19分",
+   "body": "PresserWire的三球采访与数据页列出其近期比赛：12月23日（美国时间）客场104-96胜雄鹿一战出战31分钟，得到11分5篮板8助攻，三分5投1中；11月25日客场113-106胜雷霆一战得到19分7篮板8助攻，三分9投5中。圣诞大战主场再战雷霆前，这组数据可作对阵参考。",
+   "source": "PresserWire 三球采访数据页",
+   "sourceUrl": "https://presserwire.com/nba/p/lamelo-ball",
+   "heat": "",
+   "recordedLabel": ""
+  },
+  {
+   "date": "2026-12-25",
+   "tag": "三球",
+   "kind": "前瞻",
+   "title": "圣诞大战盘口更新：森林狼让5.5分，三球被称生涯最佳状态",
+   "body": "视频文案总结：ClutchPoints北京时间12月25日上午发布圣诞大战预测与盘口，BetOnline开出森林狼让5.5分、大小分224分，作者最终选择森林狼让分与大分。文章称三球在森林狼打出生涯最佳状态，在爱德华兹回归前已是球队最佳球员，场均19.1分6.5助攻4.3篮板；多森姆场均18分、麦克丹尼尔斯17分6.5篮板、库明加14.4分5.6篮板。森林狼本季首次交锋曾在11月25日客场113-106胜雷霆。",
+   "source": "ClutchPoints",
+   "sourceUrl": "https://clutchpoints.com/betting/thunder-vs-timberwolves-prediction-odds-pick-2026-nba-christmas-day-battle",
+   "heat": "",
+   "recordedLabel": ""
+  },
+  {
+   "date": "2026-12-25",
+   "tag": "",
+   "kind": "采访",
+   "title": "芬奇训练采访：迪文琴佐的付出令人振奋，还剩最后一道关卡",
+   "body": "字幕总结：森林狼官方YouTube北京时间12月25日清晨发布主帅芬奇12月24日训练采访（自动字幕en-orig）。芬奇谈迪文琴佐圣诞回归时说还剩最后一道关卡、尚未完全确认可用，但他付出的努力令人振奋，过去几个月看着他找回状态、享受付出得到回报的过程很有趣；八个月前若有人说今天能聊这个，他会觉得疯狂，这要归功于迪文琴佐本人和队内小团队假期休息日都在陪练。芬奇称迪文琴佐领导风格是极其强硬、以身作则、总做正确选择，带着火热情绪感染全队；球队不指望他立刻回到季后赛版本，但能把这样的球员加回阵容是奢侈。",
+   "source": "YouTube · Minnesota Timberwolves（官方）",
+   "sourceUrl": "https://www.youtube.com/watch?v=KR2UYnAhDgE",
+   "heat": "播放1683、点赞28、评论14（yt-dlp元数据口径，2026-12-25扫描时）",
+   "recordedLabel": ""
+  },
+  {
+   "date": "2026-12-25",
+   "tag": "",
+   "kind": "播客",
+   "title": "Locked On Wolves赛后播客：丑陋胜利也是胜利，戈贝尔过山车一夜",
+   "body": "字幕总结：Locked On Wolves北京时间12月25日凌晨更新对雄鹿赛后播客（自动字幕en-orig）。主持人Ben Beecken称这场谈不上过山车，更像是勾选任务、熬过去的一胜，强队总要赢下这种丑陋比赛，尤其在爱德华兹长期缺阵的背景下；戈贝尔末节表现两极分化，海兰德与库明加对胜利至关重要，麦克丹尼尔斯与三球的表现则有些怪异、不算出色。节目还提到迪文琴佐预计圣诞大战回归，那将是森林狼队史首次主场圣诞大战。",
+   "source": "YouTube · Locked On Wolves",
+   "sourceUrl": "https://www.youtube.com/watch?v=cw76Ys5lFJM",
+   "heat": "播放1200、点赞17、评论6（yt-dlp元数据口径，2026-12-25扫描时）",
+   "recordedLabel": ""
+  },
+  {
+   "date": "2026-12-25",
+   "tag": "",
+   "kind": "采访",
+   "title": "戈贝尔训练采访：篮板做得很好，圣诞主场陪家人很特别，迪文琴佐回归是最好的圣诞礼物",
+   "body": "字幕总结：森林狼官方YouTube北京时间12月25日清晨发布戈贝尔12月24日训练采访（自动字幕en-orig）。戈贝尔称自己对雄鹿一战更果断沉稳、在攻防两端为球队定调；谈末节罚球时说百分比不是他的顾虑、只想帮球队赢球，问题是想太多，罚球每天都练、训练中罚得很好，需要在比赛中重复出来。他认为防守回暖关键是身体对抗、一对一承担挑战、互相协防、篮板保护以及不犯规，并强调面对亚历山大等造犯规高手更需心理纪律。谈圣诞大战，他说能在主场、家人朋友面前打球很特别，自己的家人从法国来、难得团聚；若迪文琴佐圣诞回归，那会是他最好的圣诞礼物，并称迪文琴佐是攻防都拼命、能感染全队的竞争者。",
+   "source": "YouTube · Minnesota Timberwolves（官方）",
+   "sourceUrl": "https://www.youtube.com/watch?v=diapjX-3Cfk",
+   "heat": "播放491、点赞14、评论5（yt-dlp元数据口径，2026-12-25扫描时）",
+   "recordedLabel": ""
+  },
+  {
+   "date": "2026-12-25",
    "tag": "",
    "kind": "前瞻",
    "title": "圣诞大战前瞻：Covers预测森林狼对雷霆将是高比分对攻战",
    "body": "Covers在12月24日下午（美东时间）发布的圣诞大战前瞻称，16胜14负的雷霆将在Target Center挑战21胜10负的森林狼，比赛由ABC与ESPN直播；其首要预测是这将是一场高比分对决，理由是两队进攻近期都运转火热。北京时间开球时间为12月26日09:00。",
    "source": "Covers",
    "sourceUrl": "https://www.covers.com/nba/thunder-vs-timberwolves-prediction-picks-dec-25-2026",
+   "heat": "",
+   "recordedLabel": ""
+  },
+  {
+   "date": "2026-12-25",
+   "tag": "",
+   "kind": "比赛复盘",
+   "title": "戈贝尔末节罚球成雄鹿追分口，森林狼仍守住104-96胜局",
+   "body": "Powcast转述NBA.com与美联社战报细节：戈贝尔得到23分18篮板，但末节罚球14投4中、全场18投5中，雄鹿借此把一度13分的落后追到只差5分；森林狼最终104-96守住胜局，库明加同样得到23分，球队终结三连败。",
+   "source": "Powcast（转述NBA.com/美联社）",
+   "sourceUrl": "https://www.powcast.net/2026/12/jamal-murray-drops-39-as-nuggets-hit-22.html",
+   "heat": "",
+   "recordedLabel": ""
+  },
+  {
+   "date": "2026-12-25",
+   "tag": "",
+   "kind": "比赛复盘",
+   "title": "森林狼116-131负湖人四节复盘：首节领先后二、四节被拉开",
+   "body": "DigitScout授权NBA数据页更新了12月19日（北京时间）主场对湖人的四节比分：森林狼四节为34、26、34、22，湖人四节为30、36、33、32，终场116-131。森林狼首节以34-30领先，但第二节26-36、第四节22-32两节合计净负18分，成为分差拉开的主要阶段；第三节双方34-33接近。",
+   "source": "DigitScout 授权NBA数据",
+   "sourceUrl": "https://digitscoutapp.com/nba/games/nba-bdl-game-21718304",
    "heat": "",
    "recordedLabel": ""
   },
@@ -211,6 +315,17 @@
    "source": "江城足球网录像集锦战报",
    "sourceUrl": "https://www.jczuqiu.com/luxiang/nba/79554.html",
    "heat": "浏览157",
+   "recordedLabel": ""
+  },
+  {
+   "date": "2026-12-24",
+   "tag": "三球",
+   "kind": "前瞻",
+   "title": "Deadspin圣诞五场爆冷概率排名：雷霆客战森林狼列第3，三球近5场场均25.8分",
+   "body": "视频文案总结：Deadspin将圣诞五场按爆冷可能性排名，雷霆客战森林狼排第3（中间档）。理由是森林狼近4场输3场但近11场赢7场，三球近期状态火热，近5场场均25.8分、9.4次助攻（赛季场均19.1分）；雷霆则伤兵满营，米切尔十字韧带撕裂报销，杰伦·威廉姆斯、霍姆格伦、华莱士均缺阵。作者判断雷霆能咬住比分，但难以在客场掀翻阵容深度更好的森林狼。",
+   "source": "Deadspin",
+   "sourceUrl": "https://deadspin.com/ranking-all-five-nba-christmas-day-games-from-least-to-most-likely-upset/",
+   "heat": "",
    "recordedLabel": ""
   },
   {
@@ -238,6 +353,28 @@
   {
    "date": "2026-12-24",
    "tag": "三球",
+   "kind": "球员表现",
+   "title": "三球11分8助攻串联全队，但6次失误并吃技术犯规",
+   "body": "RotoWire复盘森林狼104-96客胜雄鹿一战：三球出场31分钟，11投5中、三分5投1中，得到11分5篮板，送出全队最高的8次助攻；同时他也出现全场最高的6次失误，并在第四节吃到一次技术犯规。报道指出，他从数周缺阵复出后的前四场比赛每场至少得到22分，本场得分势头有所降温，但仍以传球带动队友。",
+   "source": "RotoWire",
+   "sourceUrl": "https://www.rotowire.com/basketball/headlines/lamelo-ball-news-gets-ball-to-playmakers-in-win-545397",
+   "heat": "",
+   "recordedLabel": ""
+  },
+  {
+   "date": "2026-12-24",
+   "tag": "三球",
+   "kind": "数据盘点",
+   "title": "三球圣诞战前数据盘点：近10场场均21分32.4分钟",
+   "body": "Sideline Research截至12月24日的数据显示，三球近10场有记录的比赛场均出场32.4分钟、得到21.0分；最近一场对雄鹿出场31分钟得到11分。下一场为圣诞大战对雷霆。该站同时注明相关数据为已记录比赛的统计，并非预测。",
+   "source": "Sideline Research",
+   "sourceUrl": "https://sidelineresearch.app/nba/players/lamelo-ball/",
+   "heat": "",
+   "recordedLabel": ""
+  },
+  {
+   "date": "2026-12-24",
+   "tag": "三球",
    "kind": "比赛细节",
    "title": "三球放话后赢球但不完美，SI复盘森林狼客胜雄鹿",
    "body": "比赛复盘：SI在森林狼104-96客胜雄鹿后发文回顾，三球此前在对太阳砍下赛季新高39分却输球后，面无表情地对记者说下一场打雄鹿要「狠狠收拾他们」。SI指出，森林狼确实需要一场这样的回应式胜利，最终也以104-96拿下比赛、终结三连败，但这场胜利远称不上完美表现。",
@@ -248,45 +385,12 @@
   },
   {
    "date": "2026-12-24",
-   "tag": "",
-   "kind": "播客",
-   "title": "Dane Moore圣诞周播客：迪文琴佐回归、砍鲨戈贝尔与爱德华兹复出调整",
-   "body": "视频文案总结：随队记者Dane Moore的播客12月24日更新圣诞周一期，嘉宾为Britt Robson。节目简介列出的章节包括1:00迪文琴佐圣诞大战回归、26:00密尔沃基一战雄鹿对戈贝尔的砍鲨战术、48:00爱德华兹回归后森林狼与他本人需要作出的调整，以及1:10:00交易截止日前是否补强内线。素材只提供章节文案，未提供具体观点原话，故不作延伸解读。",
-   "source": "Apple Podcasts / The Dane Moore NBA Podcast",
-   "sourceUrl": "https://podcasts.apple.com/us/podcast/the-christmas-week-wolves-divincenzo-is-back-hack/id1399177286?i=1000809277612",
-   "heat": "",
-   "recordedLabel": ""
-  },
-  {
-   "date": "2026-12-24",
-   "tag": "",
-   "kind": "比赛细节",
-   "title": "圣诞大战前瞻：森林狼首次主场过圣诞，盼终结主场三连败",
-   "body": "比赛前瞻：北京时间12月26日09:00，森林狼将在Target Center主场迎战雷霆，这是森林狼队史首次在圣诞节主场作战。Sports Mole与KFAN的赛前报道指出，森林狼21胜10负、雷霆16胜14负，森林狼需要终结近期的主场三连败；KFAN称本场美国东部时间12月25日20:00开球。",
-   "source": "Sports Mole / KFAN FM 100.3",
-   "sourceUrl": "https://www.sportsmole.co.uk/basketball/okc-thunder/preview/oklahoma-city-thunder-vs-minnesota-timberwolves-player-props-injury-report-and-prediction--nba_611739.html",
-   "heat": "",
-   "recordedLabel": ""
-  },
-  {
-   "date": "2026-12-24",
-   "tag": "",
-   "kind": "前瞻",
-   "title": "圣诞大战对阵信息：西部第4森林狼主场迎西部第9雷霆",
-   "body": "ABC News通讯社稿在12月24日发布圣诞大战对阵信息：俄克拉荷马城雷霆16胜14负、西部第9，客场挑战21胜10负、西部第4的明尼苏达森林狼。比赛为美国时间12月25日晚在Target Center进行，即北京时间12月26日09:00。",
-   "source": "ABC News通讯社稿",
-   "sourceUrl": "https://abc-news.co.uk/amp/Sports/wireStory/timberwolves-host-thunder-christmas-day-matchup-139163219",
-   "heat": "",
-   "recordedLabel": ""
-  },
-  {
-   "date": "2026-12-24",
-   "tag": "",
-   "kind": "数据",
-   "title": "库明加23+8+2比赛亮点与团队数据：森林狼52篮板26助攻胜雄鹿",
-   "body": "NBA直播吧战报列出半场51-47、全场104-96及四节28-31、23-16、35-24、18-25。第二节亮点包括库明加接普林助攻命中三分、戈贝尔补篮、麦克丹尼尔斯接库明加助攻扣篮、三球跳投命中；关键数据为库明加23分、戈贝尔18篮板、三球8助攻、多森姆2抢断、戈贝尔2盖帽，森林狼全队52篮板26助攻7抢断3盖帽13失误，投篮命中率48%、三分命中率24%。",
-   "source": "NBA直播吧",
-   "sourceUrl": "https://nba.fifaworldcup2026-cntv.com/news/70597.html",
+   "tag": "三球",
+   "kind": "深度报道",
+   "title": "三球被称森林狼近40年寻觅的答案，爱德华兹缺阵时撑起球队",
+   "body": "Heavy撰文称，森林狼在缺少当家球星爱德华兹的情况下仍守住西部季后赛竞争位置，三球是重要原因，并称他像是球队近40年一个问题的答案。文章配图为12月14日三球在盐湖城对爵士下半场命中三分后庆祝的画面。",
+   "source": "Heavy",
+   "sourceUrl": "https://heavy.com/sports/nba/minnesota-timberwolves/timberwolves-star-fulfilling-a-nearly-40-year-quest/",
    "heat": "",
    "recordedLabel": ""
   },
@@ -294,103 +398,26 @@
    "date": "2026-12-24",
    "tag": "",
    "kind": "视频",
-   "title": "库明加37分钟高效砍23+8：14投9中成森林狼对雄鹿最佳球员",
-   "body": "视频文字总结：中文录像回放页12月24日12:18发布，称森林狼104-96击败雄鹿，首发得分库明加23分、戈贝尔23分、多森姆14分、三球11分、麦克丹尼尔斯9分。库明加出战37分钟，14投9中、三分4投2中，得到23分8篮板2助攻2抢断，投篮命中率64.3%、三分命中率50%，被该页评为森林狼表现最佳球员。",
-   "source": "哔哩哔哩足球直播录像回放页",
-   "sourceUrl": "https://www.zuqiulive-bilibili.com/xinwen/141233.html",
-   "heat": "",
-   "recordedLabel": ""
-  },
-  {
-   "date": "2026-12-24",
-   "tag": "",
-   "kind": "视频",
-   "title": "库明加对雄鹿23分个人集锦视频上线",
-   "body": "视频文案总结：YouTube视频以库明加对雄鹿的稳定发挥为题，标题明示其本场得到23分，简介标签涵盖森林狼、爱德华兹、三球、麦克丹尼尔斯、戈贝尔与迪文琴佐等球员。本场终场比分经AP战报与NBA官方集锦简介双源核对一致为森林狼104-96客胜雄鹿，库明加另有8篮板2抢断。本轮yt-dlp直连该视频元数据超时，未取得播放、点赞、评论数字，热度留空不猜。",
-   "source": "YouTube 视频",
-   "sourceUrl": "https://www.youtube.com/watch?v=cH3ZNc2lx9A",
-   "heat": "",
-   "recordedLabel": ""
-  },
-  {
-   "date": "2026-12-24",
-   "tag": "",
-   "kind": "比赛细节",
-   "title": "森林狼客胜雄鹿全场集锦上线：戈贝尔与库明加各得23分",
-   "body": "视频文字总结：YouTube发布森林狼客场对阵雄鹿的全场集锦，视频说明称森林狼104-96取胜，戈贝尔得到全队并列最高的23分，另有18篮板3助攻，库明加23分8篮板2抢断，雄鹿库兹马23分6篮板4助攻；此胜后森林狼战绩来到21胜10负，雄鹿5胜27负。Sportsnet也发布了3分06秒的本场集锦，同样以戈贝尔、库明加各得23分和戈贝尔18篮板为主要看点。",
-   "source": "YouTube 全场集锦 / Sportsnet NBA Highlights",
-   "sourceUrl": "https://www.youtube.com/watch?v=LwBkFMtVqrY",
-   "heat": "",
-   "recordedLabel": ""
-  },
-  {
-   "date": "2026-12-24",
-   "tag": "",
-   "kind": "比赛复盘",
-   "title": "森林狼对雄鹿四节走势核对：第三节35-24拉开差距，终场104-96",
-   "body": "Thirty & Five的12月24日森林狼日报列出官方节次比分：森林狼四节28、23、35、18，雄鹿四节31、16、24、25，终场104-96；半场森林狼51-47领先，第三节单节35-24后以86-71进入末节。戈贝尔得到23分并抢下18个篮板。",
-   "source": "Thirty & Five",
-   "sourceUrl": "http://thirtyandfive.com/nba/timberwolves/2026-12-24",
-   "heat": "",
-   "recordedLabel": ""
-  },
-  {
-   "date": "2026-12-24",
-   "tag": "",
-   "kind": "比赛复盘",
-   "title": "森林狼送雄鹿九连败：对手解雇总经理霍斯特后首战仍难止颓",
-   "body": "Fastbreak战报称，戈贝尔与库明加各得23分，森林狼克服罚球线上的艰难一夜，客场104-96击败雄鹿并终结三连败。雄鹿迎来周二解雇总经理霍斯特后的首场比赛，九连败追平队史第八长连败纪录。",
-   "source": "Fastbreak",
-   "sourceUrl": "https://fastbreak.com.ph/timberwolves-hang-on-hand-bucks-ninth-straight-loss/featured-news/",
-   "heat": "",
-   "recordedLabel": ""
-  },
-  {
-   "date": "2026-12-24",
-   "tag": "",
-   "kind": "数据分析",
-   "title": "虎扑数据：雄鹿87次出手预期命中率48.4%，实际仅39.1%",
-   "body": "数据分析：虎扑篮球资讯12月24日12:55发帖，援引NBA官网投篮难度数据指出，雄鹿本场87次出手命中34球，实际命中率39.1%，真实预期命中率为48.4%。其中高难度投篮（预期命中率不足30%）8投3中，中等难度投篮59投14中，低难度投篮（预期命中率超过60%）20投17中。主要球员方面，罗林斯22投9中（高难度2投2中、中等难度15投3中、低难度5投4中），伯里斯18投5中（高难度1投0中、中等难度14投3中、低难度3投2中），库兹马16投9中（中等难度11投4中、低难度5投5中），韦尔12投7中。本场比赛森林狼104-96战胜雄鹿。",
-   "source": "虎扑篮球资讯",
-   "sourceUrl": "https://bbs.hupu.com/644886050.html",
-   "heat": "",
-   "recordedLabel": ""
-  },
-  {
-   "date": "2026-12-24",
-   "tag": "",
-   "kind": "比赛复盘",
-   "title": "随队记者播客复盘客胜雄鹿，Dukowitz与Hartman连线解读",
-   "body": "播客复盘：The Missing Wolves Podcast最新一期中，随队记者Andrew Dukowitz与Splash City Basketball Podcast的Steve Hartman一起复盘森林狼周三客场击败雄鹿的比赛。该播客在每场森林狼比赛后于X、YouTube等平台直播录制。素材未提供本期具体观点细节，故不作延伸解读。",
-   "source": "Apple Podcasts / The Missing Wolves Podcast（Andrew Dukowitz）",
-   "sourceUrl": "https://podcasts.apple.com/us/podcast/11-of-28-with-steve-hartman-from-splash-city/id1843101210?i=1000809241526",
-   "heat": "",
-   "recordedLabel": ""
-  },
-  {
-   "date": "2026-12-24",
-   "tag": "",
-   "kind": "球员动态",
-   "title": "随队记者称爱德华兹还需3至4周，目标1月中下旬复出",
-   "body": "采访原话总结：Yardbarker与Reuters等12月24日报道援引ESPN消息称，爱德华兹已恢复场上训练，目标1月中下旬复出；The Athletic随队记者Jon Krawczynski表示，爱德华兹大概还需一个月或略少时间，从他的状态能看出他正在接近回归，复出窗口大致在3至4周范围内。爱德华兹自10月26日后未出场，本季只打4场。",
-   "source": "Reuters / Yardbarker（援引ESPN与Jon Krawczynski）",
-   "sourceUrl": "https://www.reuters.com/sports/report-wolves-anthony-edwards-eyes-mid-january-return--flm-2026-12-24/",
-   "heat": "",
-   "recordedLabel": ""
-  },
-  {
-   "date": "2026-12-24",
-   "tag": "",
-   "kind": "赛后采访",
-   "title": "雄鹿主帅詹金斯赛后复盘：第二节挖了坑，禁区被森林狼轰下66分",
-   "body": "赛后采访要点：雄鹿96-104不敌森林狼后，主教练泰勒·詹金斯剖析失利核心在于禁区防守失守与转换防守漏洞。尽管雄鹿将森林狼总得分限制在104分，森林狼仍在禁区轰下66分，并多次在雄鹿得分后迅速打成转换上篮，第一至第三道防线均未能及时遏制对手的右手突破与轮转空当，詹金斯称球队防守持续性需要成长。谈及末节追分，詹金斯肯定球队最后五分钟针对戈贝尔罚球策略的执行力，但强调不能总靠这种非常规手段填补此前挖下的大坑；他还高度评价伯里斯拼抢地板球和全场施压的活力，并提到韦尔拿下19分19篮板。",
-   "source": "虎扑篮球资讯",
-   "sourceUrl": "https://bbs.hupu.com/644890059.html",
-   "heat": "",
+   "title": "戈贝尔对雄鹿双双集锦官方视频：多森姆与三球轮番喂饼",
+   "body": "字幕总结：森林狼官方YouTube北京时间12月24日发布戈贝尔对雄鹿的双双个人集锦（自动字幕en-orig为现场解说）。解说多次点名多森姆给戈贝尔送出助攻扣篮，三球也在下半场开始不久突破分球、完美助攻戈贝尔顺下得分；戈贝尔还有多次进攻篮板补篮与封盖对手压哨出手的画面。该场森林狼客场104-96胜雄鹿（与已有官方/AP双源核对口径一致），戈贝尔得到23分18篮板。",
+   "source": "YouTube · Minnesota Timberwolves（官方）",
+   "sourceUrl": "https://www.youtube.com/watch?v=OBw599Rq4GI",
+   "heat": "播放4733、点赞65、评论18（yt-dlp元数据口径，2026-12-25扫描时）",
    "recordedLabel": ""
   }
  ],
  "offcourt": [
+  {
+   "date": "2026-12-25",
+   "tag": "三球",
+   "kind": "球员日常",
+   "title": "三球谈与爱德华兹的关系：像失散多年的兄弟，阴阳相合",
+   "body": "采访原话总结：Yardbarker转述三球对The Athletic谈与爱德华兹的化学反应，三球称有些人就是能连接上，他们就像失散多年的兄弟，是阴阳相合的那种。两人本季只在开季共同出场4场，爱德华兹随后因右膝手术缺阵，预计1月中下旬回归；三球本季场均19.1分6.5助攻4.3篮板，撑起球队。",
+   "source": "Yardbarker / The Athletic",
+   "sourceUrl": "https://www.yardbarker.com/nba/articles/lamelo_ball_confirms_what_his_relationship_with_anthony_edwards_is_like/s1_17664_44757558",
+   "heat": "",
+   "recordedLabel": ""
+  },
   {
    "date": "2026-12-25",
    "tag": "三球",
@@ -400,6 +427,17 @@
    "source": "Yardbarker / ClutchPoints",
    "sourceUrl": "https://www.yardbarker.com/nba/articles/kendrick_perkins_sends_allen_iverson_message_to_lamelo_ball/s1_17113_44757582",
    "heat": "",
+   "recordedLabel": ""
+  },
+  {
+   "date": "2026-12-25",
+   "tag": "",
+   "kind": "球队活动",
+   "title": "森林狼官方全队陪孩子假日购物：每人1000美元Target购物额",
+   "body": "字幕总结：森林狼官方YouTube北京时间12月25日发布All-Access视频，记录球队与Target、本地组织A Mother's Love合作的年度假日购物活动：十余名孩子在明尼阿波利斯市中心Target各获1000美元购物额，并与一名森林狼球员结对购物，字幕中出现戈贝尔等球员陪孩子挑选礼物，孩子还收到全队签名球衣等礼物。活动本身于12月17日举行，本条为官方视频新发布。",
+   "source": "YouTube · Minnesota Timberwolves（官方）",
+   "sourceUrl": "https://www.youtube.com/watch?v=_I_hZiIr8YQ",
+   "heat": "播放约1060、点赞93、评论4（yt-dlp元数据口径，扫描时）",
    "recordedLabel": ""
   },
   {
@@ -459,6 +497,28 @@
   },
   {
    "date": "2026-12-24",
+   "tag": "三球",
+   "kind": "球迷热议",
+   "title": "三球放话痛击雄鹿的豪赌兑现，短视频称他保住了气场",
+   "body": "视频文案总结（球迷热议）：短视频回顾三球在输球后采访中称森林狼下一场要痛击雄鹿，随后球队真的赢下比赛，尽管戈贝尔罚球挣扎。文案把这形容为一次气场豪赌并最终兑现，引发球迷转发讨论。",
+   "source": "YouTube Shorts",
+   "sourceUrl": "https://www.youtube.com/shorts/dvhS4wDUiPc",
+   "heat": "",
+   "recordedLabel": ""
+  },
+  {
+   "date": "2026-12-24",
+   "tag": "",
+   "kind": "球队活动",
+   "title": "圣诞大战球衣确定：森林狼穿黑色Statement版，雷霆穿蓝色Icon版",
+   "body": "视频文案总结：球衣日程站ColorWay Sports 12月24日更新，森林狼圣诞主场对雷霆将穿黑色Statement Edition球衣，雷霆穿蓝色Icon Edition；今年圣诞没有专属圣诞球衣，十支球队均穿常规款。页面还记录森林狼本季穿蓝色球衣保持全胜。",
+   "source": "ColorWay Sports",
+   "sourceUrl": "https://www.colorwaysports.com/stories/timberwolves-uniform-schedule-2026-27",
+   "heat": "",
+   "recordedLabel": ""
+  },
+  {
+   "date": "2026-12-24",
    "tag": "",
    "kind": "球队活动",
    "title": "森林狼圣诞大战赛程信息更新：主场迎雷霆，ABC与ESPN直播",
@@ -476,6 +536,50 @@
    "body": "球迷热议：Lifeeds的每队节日愿望专题将森林狼的愿望写为“一个完全健康的爱德华兹”，并称森林狼赛季开局火热，爱德华兹与三球一度看似正快速成为联盟最具看点的组合之一；素材在此处截断，未明示后续完整表述。",
    "source": "Lifeeds",
    "sourceUrl": "https://lifeeds.com/news/34449335/a-holiday-gift-idea-for-every-nba-team-blockbuster-trades-better-health-a",
+   "heat": "",
+   "recordedLabel": ""
+  },
+  {
+   "date": "2026-12-24",
+   "tag": "",
+   "kind": "球迷热议",
+   "title": "爱德华兹下月回归前景引热议，右膝术后恢复传利好",
+   "body": "球迷热议：ClutchPoints转述Shams Charania的最新消息，称爱德华兹右膝手术后恢复传来积极进展，有望在下个月重返阵容；他最初预计缺阵约两个月。具体复出窗口以伤病板块的1月中下旬口径为准。",
+   "source": "ClutchPoints",
+   "sourceUrl": "https://clutchpoints.com/nba/minnesota-timberwolves/timberwolves-news-anthony-edwards-lineup-next-month",
+   "heat": "",
+   "recordedLabel": ""
+  },
+  {
+   "date": "2026-12-24",
+   "tag": "",
+   "kind": "媒体热议",
+   "title": "迪文琴佐八个月后圣诞回归被称森林狼的圣诞礼物",
+   "body": "球迷热议：Sports Digest在平安夜写道，圣诞五场大戏中森林狼迎战雷霆，迪文琴佐有望八个月后首次进入阵容，被形容为球队的圣诞礼物。需注意森林狼12月24日官方状态报告仍将他列为出战成疑，最终以赛前最新报告为准。",
+   "source": "Sports Digest（Jenquist）",
+   "sourceUrl": "https://sports.jenquist.com/posts/2026-12-24.html",
+   "heat": "",
+   "recordedLabel": ""
+  },
+  {
+   "date": "2026-12-24",
+   "tag": "",
+   "kind": "球迷热议",
+   "title": "迪文琴佐回归被称圣诞礼物，西部第4森林狼迎强援",
+   "body": "球迷热议：BallFM称西部第四的森林狼因迪文琴佐久违回归得到巨大补强，圣诞大战对雷霆因此更具看点；报道回顾球迷已等待244天，他右跟腱撕裂后终于接近重返赛场。",
+   "source": "BallFM",
+   "sourceUrl": "https://ballfm.com/story/nba/935640b7bc9b2772b8f1/donte-divincenzo-s-achilles-comeback-gives-timberwolves-christmas-gift-v",
+   "heat": "",
+   "recordedLabel": ""
+  },
+  {
+   "date": "2026-12-24",
+   "tag": "",
+   "kind": "球员日常",
+   "title": "迪文琴佐回忆队友穿他球衣入场：当时哭了，像电影情节",
+   "body": "采访原话总结：TSN转述ESPN对迪文琴佐的专访，他回忆受伤五天后森林狼打G6时全队穿他的0号球衣入场，里德高举球衣、香农与麦克丹尼尔斯赛后还穿着他的球衣出席发布会，他当时哭了，觉得像电影情节，手机里至今留着照片。报道还提到他小时候最喜欢的节日礼物是一台PSP，圣诞周他与双向合同中锋齐卡尔斯基、三年级侧翼科迪·威廉姆斯等打了三对三对抗为复出做准备。",
+   "source": "TSN / ESPN",
+   "sourceUrl": "https://www.tsn.ca/nba/article/divincenzo-and-one-of-the-fastest-achilles-recoveries-in-nba-history-n1-50868864/",
    "heat": "",
    "recordedLabel": ""
   },
@@ -522,94 +626,6 @@
    "sourceUrl": "https://www.youtube.com/shorts/w6RLwn6HjT8",
    "heat": "",
    "recordedLabel": "补录 · 原发于12月23日"
-  },
-  {
-   "date": "2026-12-23",
-   "tag": "三球",
-   "kind": "球迷热议",
-   "title": "三球效应引热议：森林狼已被视为真正争冠球队",
-   "body": "球迷热议：Twin City Telegraph以「三球效应」为题称，三球回归后森林狼的评价标准已经转变，不再只看年轻人成长或主帅芬奇的实验，球队已进入真正总冠军竞争者的讨论。文章还回顾了森林狼此前险胜爵士一战，以此说明三球回归带来的提升。",
-   "source": "Twin City Telegraph",
-   "sourceUrl": "https://twincitytelegraph.com/the-ball-effect-how-lamelos-return-ignites-a-championship-caliber-timberwolves-squad-2/",
-   "heat": "",
-   "recordedLabel": ""
-  },
-  {
-   "date": "2026-12-23",
-   "tag": "三球",
-   "kind": "球迷热议",
-   "title": "三球被换下8秒引拉瓦尔发声：我就知道你们要输",
-   "body": "球迷热议：24直播网12月23日报道，三球对太阳砍下赛季新高39分、末节独得12分并助球队一度109-102领先，却在末节关键阶段身背5次犯规被芬奇短暂换下，有报道以「被换下8秒」概括这次换人。父亲拉瓦尔随即在社交媒体点名批评芬奇，称三球一旦进入「杀手模式」，一秒钟、15秒都不该把他换下，他不累，在场上说话就像按下了氮气加速键，应让他把活干完；把他换下去那几秒，自己就知道球队要输。Athlon Sports 此前也报道了这番发声，引发球迷讨论末节关键时刻到底该不该让三球一直留在场上。",
-   "source": "24直播网 / Athlon Sports / 社交媒体",
-   "sourceUrl": "",
-   "heat": "",
-   "recordedLabel": ""
-  },
-  {
-   "date": "2026-12-23",
-   "tag": "",
-   "kind": "球员日常",
-   "title": "官方登机照：全队启程密尔沃基，库明加等人亮相",
-   "body": "球员日常总结：森林狼官方更新 Instagram，晒出库明加等球员的登机照，附文大意是「前往密尔沃基的短途旅行」；另一组官方登机照还呼吁球迷把球员投进全明星。球队将在北京时间12月24日09:00客场对阵雄鹿。",
-   "source": "Instagram 森林狼官方 @timberwolves / 虎扑森林狼专区",
-   "sourceUrl": "https://bbs.hupu.com/644868253.html",
-   "heat": "官方 Facebook 同组登机照约1300赞、13评论",
-   "recordedLabel": ""
-  },
-  {
-   "date": "2026-12-23",
-   "tag": "",
-   "kind": "球队活动",
-   "title": "Target节日公益汇总提及与森林狼的社区合作",
-   "body": "球队活动总结：Target发布的全国节日社区公益汇总提到，其团队成员与包括森林狼在内的社区伙伴及非营利组织一起开展志愿服务，合作方还包括Boys & Girls Clubs等机构。",
-   "source": "Target官网",
-   "sourceUrl": "https://corporate.target.com/news-features/article/2026/12/target-holiday-community-giving-2026",
-   "heat": "",
-   "recordedLabel": ""
-  },
-  {
-   "date": "2026-12-23",
-   "tag": "",
-   "kind": "球迷热议",
-   "title": "圣诞梦幻篮球盘点：麦克丹尼尔斯与多森姆近一周领跑",
-   "body": "球迷热议：Vlazar的圣诞梦幻篮球专题提到，报道时森林狼20胜10负、排名西部第4，爱德华兹自10月以来因膝伤缺阵；麦克丹尼尔斯和多森姆在过去一周的梦幻篮球场均分分别为43分和38分，领跑球队。",
-   "source": "Vlazar",
-   "sourceUrl": "https://vlazar.com/en/nba/news/christmas-special-nba-fantasy-the-gifts-that-shine-in-the-season/",
-   "heat": "",
-   "recordedLabel": ""
-  },
-  {
-   "date": "2026-12-23",
-   "tag": "",
-   "kind": "球员日常",
-   "title": "杰伦·克拉克对迪文琴佐完整参加训练作出反应",
-   "body": "球队活动总结：Wolves Daily动态标题显示，杰伦·克拉克对迪文琴佐完整参加球队训练作出反应。素材未提供克拉克的原话或视频细节；迪文琴佐此前已无限制完整参加球队训练，但对雄鹿一战仍列为缺阵。",
-   "source": "Wolves Daily",
-   "sourceUrl": "https://wolvesdaily.com/discover/?view=expanded&csrfKey=30b52ffbb45180e8eaaa7e41832ae8d6",
-   "heat": "",
-   "recordedLabel": ""
-  },
-  {
-   "date": "2026-12-23",
-   "tag": "",
-   "kind": "球迷热议",
-   "title": "贝兰热与库明加入选森林狼本季至今最佳“礼物”",
-   "body": "球迷热议：Yardbarker以圣诞礼物为主题盘点森林狼本季至今收到的三份最佳“礼物”，其中提到持续上升的贝兰热，称他原本可能成为令人失望的选择；另一项是适配良好的库明加。文章称，名单中的球员都是会持续带来回报的“礼物”。",
-   "source": "Yardbarker",
-   "sourceUrl": "https://www.yardbarker.com/nba/articles/3_best_gifts_timberwolves_have_been_given_so_far_this_season/s1_17322_44753543",
-   "heat": "",
-   "recordedLabel": ""
-  },
-  {
-   "date": "2026-12-23",
-   "tag": "",
-   "kind": "球队活动",
-   "title": "麦克丹尼尔斯等人登机照曝光，官方喊话把他们投进全明星",
-   "body": "球队活动总结：森林狼官方12月23日更新 Instagram，晒出一组麦克丹尼尔斯等球员的登机照与球迷分享，配文「把他们投进全明星⭐️！」，为球员拉全明星票。虎扑转发时提到，球队当时20胜10负、排名西部第4，下一场是北京时间12月24日09:00对阵雄鹿。",
-   "source": "虎扑 / Instagram 森林狼官方",
-   "sourceUrl": "",
-   "heat": "",
-   "recordedLabel": ""
   }
  ]
 }
