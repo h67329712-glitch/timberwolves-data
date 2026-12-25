@@ -1,6 +1,6 @@
 {
  "intro": "1989年建队，主场位于明尼阿波利斯标靶中心（Target Center），隶属西部西北赛区。核心由爱德华兹、三球（拉梅洛·鲍尔）、戈贝尔与麦克丹尼尔斯领衔，是一支以防守立身、锋线天赋出众的球队。",
- "updatedLabel": "2026年12月25日 10:41（北京时间）多路扫描更新 · 视频深扫已补强",
+ "updatedLabel": "2026年12月25日 13:58（北京时间）多路扫描更新 · 视频深扫已补强",
  "status": {
   "wins": 21,
   "losses": 10,
@@ -210,6 +210,17 @@
   {
    "date": "2026-12-25",
    "tag": "三球",
+   "kind": "比赛复盘",
+   "title": "三球11分被低估了：数据看不见的串联价值，森林狼末节又险些翻车",
+   "body": "视频文案总结：Lifeeds北京时间12月25日凌晨复盘对雄鹿一战指出，三球只得11分完全低估了他的影响：他上场时球的运转明显更好，每个与他同场的队友都受益于他的组织与创造力，尽管他也有6次失误和一些难看的传球；没有爱德华兹时，森林狼唯一能持续打出进攻的方式就是让三球打控卫，他8次助攻创造的出手机会刚好够球队从威斯康星带走胜利。文章还指出末节执行老毛病再犯：多森姆上篮让领先到13分后全队连续犯错，雄鹿最后4分钟抢下8个进攻篮板；戈贝尔攻防两端统治但罚球18中5，贝兰热缺阵让芬奇别无选择。终场104-96与已有官方/AP双源口径一致。",
+   "source": "Lifeeds（转述SI）",
+   "sourceUrl": "https://lifeeds.com/news/34450280/4-things-timberwolves-box-score-vs-bucks-won-t-tell-you",
+   "heat": "",
+   "recordedLabel": ""
+  },
+  {
+   "date": "2026-12-25",
+   "tag": "三球",
    "kind": "采访",
    "title": "三球谈在明尼苏达找到快乐之地：篮球从不停歇",
    "body": "采访原话总结：ClutchPoints北京时间12月25日凌晨报道，援引The Athletic随队记者Jon Krawczynski的采访，三球谈到对篮球的热爱时表示，篮球从不停歇，它带来真实的连接，仅靠打球就能与全世界相连，这很不可思议；他称球场一直是自己的快乐之地，从小全家就常待在球馆，进入球场后现实世界的烦恼仿佛被抛在外面，没有什么能与之相比。报道背景是森林狼备战圣诞大战迎战雷霆，迪文琴佐预计在该场复出，球队在爱德华兹缺阵期间仍保持强势。",
@@ -271,6 +282,17 @@
    "source": "YouTube · Minnesota Timberwolves（官方）",
    "sourceUrl": "https://www.youtube.com/watch?v=diapjX-3Cfk",
    "heat": "播放491、点赞14、评论5（yt-dlp元数据口径，2026-12-25扫描时）",
+   "recordedLabel": ""
+  },
+  {
+   "date": "2026-12-25",
+   "tag": "",
+   "kind": "前瞻",
+   "title": "Canis Hoopus圣诞前瞻：罚球是森林狼的圣诞心病，麦克丹尼尔斯单防亚历山大",
+   "body": "球迷媒体前瞻：Canis Hoopus北京时间12月25日上午发布圣诞大战讨论帖，称这是森林狼37年队史首次主场打圣诞大战，本身就是球队在联盟地位的认可。文章重点点名罚球：对雄鹿全队罚球命中率仅39%、28次站上罚球线，森林狼场均罚球次数与爵士、76人并列联盟第10，但突破次数却高居第5，作者担心季后赛会因罚球输掉至少一场。迪文琴佐方面，文章预计他会有时间限制、靠定点三分的牵制力为库明加、多森姆、麦克丹尼尔斯拉开突破空间；防守端森林狼很少协防，麦克丹尼尔斯与杰伦·克拉克将轮流单防亚历山大，戈贝尔则可适当放哈滕施泰因在三分线外。",
+   "source": "Canis Hoopus",
+   "sourceUrl": "https://www.canishoopus.com/timberwolves-game-previews/73400/game-preview-32-wolves-vs-thunder-discussion-thread",
+   "heat": "",
    "recordedLabel": ""
   },
   {
@@ -382,31 +404,20 @@
    "sourceUrl": "https://www.si.com/nba/timberwolves/onsi/3-big-1-small-takeaway-from-timberwolves-win-vs-bucks-01mak5dcm80z",
    "heat": "",
    "recordedLabel": ""
-  },
-  {
-   "date": "2026-12-24",
-   "tag": "三球",
-   "kind": "深度报道",
-   "title": "三球被称森林狼近40年寻觅的答案，爱德华兹缺阵时撑起球队",
-   "body": "Heavy撰文称，森林狼在缺少当家球星爱德华兹的情况下仍守住西部季后赛竞争位置，三球是重要原因，并称他像是球队近40年一个问题的答案。文章配图为12月14日三球在盐湖城对爵士下半场命中三分后庆祝的画面。",
-   "source": "Heavy",
-   "sourceUrl": "https://heavy.com/sports/nba/minnesota-timberwolves/timberwolves-star-fulfilling-a-nearly-40-year-quest/",
-   "heat": "",
-   "recordedLabel": ""
-  },
-  {
-   "date": "2026-12-24",
-   "tag": "",
-   "kind": "视频",
-   "title": "戈贝尔对雄鹿双双集锦官方视频：多森姆与三球轮番喂饼",
-   "body": "字幕总结：森林狼官方YouTube北京时间12月24日发布戈贝尔对雄鹿的双双个人集锦（自动字幕en-orig为现场解说）。解说多次点名多森姆给戈贝尔送出助攻扣篮，三球也在下半场开始不久突破分球、完美助攻戈贝尔顺下得分；戈贝尔还有多次进攻篮板补篮与封盖对手压哨出手的画面。该场森林狼客场104-96胜雄鹿（与已有官方/AP双源核对口径一致），戈贝尔得到23分18篮板。",
-   "source": "YouTube · Minnesota Timberwolves（官方）",
-   "sourceUrl": "https://www.youtube.com/watch?v=OBw599Rq4GI",
-   "heat": "播放4733、点赞65、评论18（yt-dlp元数据口径，2026-12-25扫描时）",
-   "recordedLabel": ""
   }
  ],
  "offcourt": [
+  {
+   "date": "2026-12-25",
+   "tag": "三球",
+   "kind": "节日专题",
+   "title": "SI给每位森林狼球员的圣诞愿望：三球要健康与延续防守惊喜",
+   "body": "节日专题：SI北京时间12月25日为全队每名球员列圣诞愿望。给三球的是健康与延续防守投入：他生涯只有两个赛季出场超过51场，本季31场打了24场；更惊人的是防守——三球在场的五人阵容每百回合只丢104.6分，处在联盟97百分位，甚至好于联盟最佳防守。给麦克丹尼尔斯的是增加三分出手（三分出手占比仅31%、命中率37.5%），给戈贝尔的是罚球命中率（本季43.5%），给库明加的是表现稳定性（已有7场得分个位数、7场20+），给多森姆的是更好的出手选择，给全队的是爱德华兹快速回归。",
+   "source": "SI（Timberwolves On SI）",
+   "sourceUrl": "https://www.si.com/nba/timberwolves/onsi/1-christmas-wish-each-minnesota-timberwolves-player-01majb3se7sf",
+   "heat": "",
+   "recordedLabel": ""
+  },
   {
    "date": "2026-12-25",
    "tag": "三球",
@@ -449,6 +460,17 @@
    "source": "Heavy / X @MayorFrey",
    "sourceUrl": "https://heavy.com/sports/nba/minnesota-timberwolves/lamelo-ball-minneapolis-mayor/",
    "heat": "帕金斯原帖浏览量超过24.5万（Heavy明示，截至平安夜上午）",
+   "recordedLabel": ""
+  },
+  {
+   "date": "2026-12-24",
+   "tag": "三球",
+   "kind": "球迷热议",
+   "title": "三球圣诞首秀门票行情：森林狼主场对雷霆最低122美元，为五场最便宜",
+   "body": "球迷热议：USA Today汇总圣诞五场临场票价，森林狼主场对雷霆一战截至发稿最便宜的入场票为122美元，下层看台106区起价232美元，是五场圣诞大战中入场门槛最低的一场（尼克斯对马刺最低413美元、湖人对76人270美元、凯尔特人对热火166美元、勇士对掘金144美元）。报道将这场定义为亚历山大客场挑战三球与森林狼，北京时间12月26日09:00在Target Center开球，ABC与ESPN直播。",
+   "source": "USA Today",
+   "sourceUrl": "https://www.usatoday.com/story/shopping/sports/tickets/2026/12/23/buy-nba-christmas-tickets-knicks-celtics-lakers-timberwolves-warriors/93360578007/",
+   "heat": "最低票价122美元（USA Today发稿时口径）",
    "recordedLabel": ""
   },
   {
@@ -503,6 +525,17 @@
    "body": "视频文案总结（球迷热议）：短视频回顾三球在输球后采访中称森林狼下一场要痛击雄鹿，随后球队真的赢下比赛，尽管戈贝尔罚球挣扎。文案把这形容为一次气场豪赌并最终兑现，引发球迷转发讨论。",
    "source": "YouTube Shorts",
    "sourceUrl": "https://www.youtube.com/shorts/dvhS4wDUiPc",
+   "heat": "",
+   "recordedLabel": ""
+  },
+  {
+   "date": "2026-12-24",
+   "tag": "",
+   "kind": "球迷热议",
+   "title": "TSN圣诞愿望清单：盯麦克丹尼尔斯冲生涯首次全明星与进步最快球员",
+   "body": "球迷热议：TSN圣诞愿望清单谈到雷霆对森林狼时直言这可能是五场里最不精彩的一场，亚历山大像最后一个站着的人硬撑雷霆，爱德华兹又因右膝手术缺席；但作者表示自己会盯着麦克丹尼尔斯，看他能否冲击生涯首次全明星——麦克丹尼尔斯是森林狼本季攻防影响力最大的球员、进步最快球员的有力人选，若他能锁死亚历山大，这场圣诞大战就是最好的竞选舞台。",
+   "source": "TSN",
+   "sourceUrl": "https://www.tsn.ca/betting/article/nba-christmas-day-wish-list/",
    "heat": "",
    "recordedLabel": ""
   },
@@ -593,39 +626,6 @@
    "sourceUrl": "https://app.ekkow.com/1508860065874215188",
    "heat": "",
    "recordedLabel": ""
-  },
-  {
-   "date": "2026-12-24",
-   "tag": "",
-   "kind": "球迷热议",
-   "title": "迪文琴佐圣诞复出被称森林狼的圣诞礼物，244天后迎赛季首秀",
-   "body": "球迷热议：Yardbarker、BallFM与TWolves Blog 12月24日报道称，迪文琴佐将在圣诞大战主场对雷霆时迎来本赛季首秀，被形容为森林狼收到的一份圣诞礼物。他今年4月25日就在Target Center同一块球场撕裂右跟腱，去年春天曾坐着轮椅离开球馆，此次复出距受伤约244天，早于许多人最初的预期。需注意，KFAN与Cypherodds同日赛前伤病名单仍将他列为缺阵，最终出场状态以赛前官方名单为准，详见伤病板块。",
-   "source": "Yardbarker / BallFM / TWolves Blog",
-   "sourceUrl": "https://www.yardbarker.com/nba/articles/timberwolves_get_huge_christmas_gift_with_donte_divincenzo_news_ahead_of_thunder_game/s1_13132_44755980",
-   "heat": "",
-   "recordedLabel": ""
-  },
-  {
-   "date": "2026-12-23",
-   "tag": "三球",
-   "kind": "球员日常",
-   "title": "三球日常视频：走过通道一路和所有人打招呼握手",
-   "body": "视频文字总结：Bleacher Report 在 Instagram 发布的视频里，三球赛后走过球馆通道，一路停下来和遇到的所有人打招呼、握手，文案称他认识所有人。ESPN 同类视频文案「LaMelo really knows everyone」，NBA on Prime 也转发了类似片段。三球曾说，父亲拉瓦尔教他要向遇到的每个人致意。",
-   "source": "Instagram Bleacher Report / ESPN / NBA on Prime",
-   "sourceUrl": "",
-   "heat": "约62万赞、5000评论（ESPN约6.4万赞，NBA on Prime约7.7万赞）",
-   "recordedLabel": ""
-  },
-  {
-   "date": "2026-12-23",
-   "tag": "三球",
-   "kind": "球迷热议",
-   "title": "三球在明尼苏达撑场等爱德华兹回归，球迷讨论是否被低估",
-   "body": "视频文案总结：Sati Sports的YouTube Shorts简介称，三球在明尼苏达已引发关于化学反应与推进节奏的讨论，并列出22分9助攻2抢断的集锦数据，提出人们是否仍在低估三球与球队在等待爱德华兹回归期间的表现。",
-   "source": "YouTube Shorts · Sati Sports",
-   "sourceUrl": "https://www.youtube.com/shorts/w6RLwn6HjT8",
-   "heat": "",
-   "recordedLabel": "补录 · 原发于12月23日"
   }
  ]
 }
