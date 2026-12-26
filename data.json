@@ -1,6 +1,6 @@
 {
   "intro": "1989年建队，主场位于明尼阿波利斯标靶中心（Target Center），隶属西部西北赛区。核心由爱德华兹、三球（拉梅洛·鲍尔）、戈贝尔与麦克丹尼尔斯领衔，是一支以防守立身、锋线天赋出众的球队。",
-  "updatedLabel": "2026年12月26日 23:37（北京时间）补扫更新 · 视频深扫已补强",
+  "updatedLabel": "2026年12月27日 06:40（北京时间）多路扫描更新 · 视频深扫已补强",
   "status": {
     "awayRecord": "11-3",
     "defenseNote": "防守效率联盟第3",
@@ -85,57 +85,57 @@
   ],
   "injury": {
     "nextGameLabel": "下一场：12月28日 09:30 客场 vs 勇士 · Chase Center（北京时间）",
-    "note": "状态以赛前最新伤病报告为准。圣诞大战已结束，下一场为12月28日客战勇士。勇士最新两份前瞻名单均只列梅尔顿、穆迪、巴特勒、波尔津吉斯四人，此前ESPN名单转述曾列入的格林未再出现，现不列入伤员，待赛前官方报告确认；梅尔顿在两份名单中分别为缺阵与每日观察。森林狼方面海兰德、香农、库明加在ABC/AP名单中均为每日观察，但ESPN名单转述对香农、库明加称缺阵，均已标注差异。迪文琴佐圣诞大战已复出，但ESPN名单转述称其对勇士缺阵，原因未明示。一则低权威站点称三球周三脚踝受伤被扶回更衣室，但他圣诞大战首发并得到21分，素材中的伤病名单未列他，现不列入伤员，待官方报告核对。点右上角刷新可重新搜索双方最新报告与森林狼伤员恢复进度。",
+    "note": "状态以赛前最新伤病报告为准。圣诞大战已结束，下一场为12月28日客战勇士。勇士最新多份前瞻名单均只列梅尔顿、穆迪、巴特勒、波尔津吉斯四人，此前ESPN名单转述曾列入的格林未再出现，现不列入伤员，待赛前官方报告确认；梅尔顿在不同名单中分别为缺阵与每日观察。森林狼方面海兰德、香农、库明加在ABC/AP名单中均为每日观察，但ESPN名单转述对香农、库明加称缺阵、CypherOdds对海兰德称缺阵，均已标注差异；贝兰热在多份前瞻中列缺阵，Edgehalla则称最早复出日期已到、可能回归。迪文琴佐圣诞大战已复出，但ESPN名单转述称其对勇士缺阵，原因未明示。一则低权威站点称三球周三脚踝受伤被扶回更衣室，但他圣诞大战首发并得到21分，素材中的伤病名单未列他，现不列入伤员，待官方报告核对。点右上角刷新可重新搜索双方最新报告与森林狼伤员恢复进度。",
     "opponent": [
       {
         "injury": "膝部手术",
         "name": "穆迪",
-        "progress": "缺阵背景：Bay Area Sports Reports 12月26日前瞻将他列为因膝部手术缺阵，ABC/AP同日前瞻亦列其膝伤缺阵；素材未明示其近期未出场场次与复出窗口，待赛前官方报告确认。",
+        "progress": "缺阵背景：Bay Area Sports Reports与Hennepin Herald 12月26日前瞻均将他列为因膝伤缺阵，ABC/AP同日前瞻亦列其膝伤缺阵；素材未明示其近期未出场场次与复出窗口，待赛前官方报告确认。",
         "returnEta": "待定",
         "status": "out",
-        "updated": "12月26日ABC/AP与Bay Area Sports Reports前瞻"
+        "updated": "12月26日ABC/AP、Bay Area Sports Reports与Hennepin Herald前瞻"
       },
       {
         "injury": "膝部手术",
         "name": "吉米·巴特勒",
-        "progress": "缺阵背景：Bay Area Sports Reports 12月26日前瞻将他列为因膝部手术缺阵，ABC/AP同日前瞻亦列其膝伤缺阵；素材未明示其近期未出场场次与复出窗口，待赛前官方报告确认。",
+        "progress": "缺阵背景：Bay Area Sports Reports与Hennepin Herald 12月26日前瞻均将他列为因膝伤缺阵，ABC/AP同日前瞻亦列其膝伤缺阵；素材未明示其近期未出场场次与复出窗口，待赛前官方报告确认。",
         "returnEta": "待定",
         "status": "out",
-        "updated": "12月26日ABC/AP与Bay Area Sports Reports前瞻"
+        "updated": "12月26日ABC/AP、Bay Area Sports Reports与Hennepin Herald前瞻"
       },
       {
         "injury": "生病",
         "name": "波尔津吉斯",
-        "progress": "缺阵背景：Bay Area Sports Reports与ABC/AP 12月26日前瞻均将他列入勇士缺阵名单，原因标注为生病；素材未明示其近期未出场场次与复出窗口，待赛前官方报告确认。",
+        "progress": "缺阵背景：Bay Area Sports Reports、ABC/AP与Hennepin Herald 12月26日前瞻均将他列入勇士缺阵名单，原因标注为生病；素材未明示其近期未出场场次与复出窗口，待赛前官方报告确认。",
         "returnEta": "待定",
         "status": "out",
-        "updated": "12月26日ABC/AP与Bay Area Sports Reports前瞻"
+        "updated": "12月26日ABC/AP、Bay Area Sports Reports与Hennepin Herald前瞻"
       },
       {
         "injury": "膝部酸痛",
         "name": "梅尔顿",
-        "progress": "缺阵背景：Bay Area Sports Reports 12月26日前瞻将他列为因膝部酸痛缺阵，ABC/AP同日前瞻则列为每日观察，口径不一致，现按ABC/AP名单列每日观察；素材未明示其近期未出场场次与复出窗口，待赛前官方报告确认。",
+        "progress": "缺阵背景：Bay Area Sports Reports 12月26日前瞻将他列为因膝部酸痛缺阵，ABC/AP与Hennepin Herald同日前瞻则列为每日观察，口径不一致，现按ABC/AP名单列每日观察；素材未明示其近期未出场场次与复出窗口，待赛前官方报告确认。",
         "returnEta": "待定",
         "status": "daytoday",
-        "updated": "12月26日ABC/AP与Bay Area Sports Reports前瞻"
+        "updated": "12月26日ABC/AP、Bay Area Sports Reports与Hennepin Herald前瞻"
       }
     ],
     "opponentTeam": "勇士",
-    "reportUpdated": "伤病报告更新：12月26日ABC/AP勇士前瞻（素材标注December 26, 2026, 2:42）、Bucks County Tribune同日勇士前瞻与Bay Area Sports Reports 12月26日勇士前瞻名单，并对照12月26日13:09（北京时间）确认的ESPN伤病名单转述、Sportradar球队伤病页及Hoopsmatic标注的12月26日05:45 ET最新官方报告索引；不同来源对梅尔顿、海兰德、香农、库明加状态口径不一致，已在各人进度中标注",
-    "source": "ABC News转AP勇士前瞻（12月26日）；Bucks County Tribune勇士前瞻（12月26日）；Bay Area Sports Reports勇士前瞻（12月26日）；ESPN伤病名单转述（12月26日00:09 ET确认版）；Sportradar球队伤病页；Hoopsmatic伤病索引；Sports Mole勇士前瞻；森林狼官方状态报告（12月24日）及ESPN爱德华兹复出报道",
+    "reportUpdated": "伤病报告更新：12月26日ABC/AP勇士前瞻（素材标注December 26, 2026, 2:42）、Bucks County Tribune同日勇士前瞻、Bay Area Sports Reports 12月26日勇士前瞻、CypherOdds 12月26日08:31 ET勇士战伤病前瞻、Hennepin Herald 12月26日勇士前瞻与Edgehalla截至12月26日伤病页，并对照12月26日13:09（北京时间）确认的ESPN伤病名单转述、Sportradar球队伤病页及Hoopsmatic标注的12月26日05:45 ET最新官方报告索引；不同来源对梅尔顿、海兰德、香农、库明加、贝兰热状态口径不一致，已在各人进度中标注",
+    "source": "ABC News转AP勇士前瞻（12月26日）；Bucks County Tribune勇士前瞻（12月26日）；Bay Area Sports Reports勇士前瞻（12月26日）；CypherOdds勇士战伤病前瞻（12月26日08:31 ET）；Hennepin Herald勇士前瞻（12月26日）；Edgehalla森林狼伤病页（截至12月26日）；ESPN伤病名单转述（12月26日00:09 ET确认版）；Sportradar球队伤病页；Hoopsmatic伤病索引；Sports Mole勇士前瞻；森林狼官方状态报告（12月24日）及ESPN爱德华兹复出报道",
     "wolves": [
       {
         "injury": "右膝关节镜手术（10月29日）",
         "name": "爱德华兹",
-        "progress": "恢复进度：ESPN的Shams Charania报道称他已开始场上训练、目标1月中下旬重返比赛，12月25日NBA每日简报再次转述这一口径；12月24日官方状态报告确认他对雷霆缺阵，圣诞大战未出场，本轮Sports Mole勇士前瞻仍将他列为缺阵。他上次出场为10月26日，本季只打4场；此前12月16-17日已参加球队投篮训练。Hoopsmatic索引另列预计12月27日对勇士复出、时间线2-3个月（12月27日至1月27日），与ESPN口径不一致，现按ESPN报道列示。",
+        "progress": "恢复进度：ESPN的Shams Charania报道称他已开始场上训练、目标1月中下旬重返比赛，12月25日NBA每日简报再次转述这一口径；12月24日官方状态报告确认他对雷霆缺阵，圣诞大战未出场。本轮CypherOdds、Hennepin Herald与Edgehalla均仍列他因膝伤缺阵，Sports Mole勇士前瞻也列缺阵。他上次出场为10月26日，本季只打4场；此前12月16-17日已参加球队投篮训练。Hoopsmatic索引另列预计12月27日对勇士复出、时间线2-3个月（12月27日至1月27日），与ESPN口径不一致，现按ESPN报道列示。",
         "returnEta": "预计1月中下旬复出（12月24日ESPN报道）",
         "status": "out",
-        "updated": "12月24日官方状态报告与ESPN报道，12月26日勇士前瞻仍列缺阵"
+        "updated": "12月26日CypherOdds、Hennepin Herald与Edgehalla名单均列缺阵"
       },
       {
         "injury": "右跟腱撕裂术后复出管理（素材未明示对勇士缺阵原因）",
         "name": "迪文琴佐",
-        "progress": "恢复进度：他已在圣诞大战复出得到13分；此前报道称其出场时间限制约20-25分钟，Rotoballer亦提及他复出首战有时间限制、普林可能因此获得更多分钟，周日与周一背靠背预计缺席其中一场。ESPN名单转述称他对勇士缺阵，与背靠背轮休口径一致，但素材未明示官方原因。",
+        "progress": "恢复进度：他已在圣诞大战复出得到13分；此前报道称其出场时间限制约20-25分钟，Rotoballer亦提及他复出首战有时间限制、普林可能因此获得更多分钟，周日与周一背靠背预计缺席其中一场。ESPN名单转述称他对勇士缺阵，与背靠背轮休口径一致，但素材未明示官方原因；本轮新前瞻摘录未再明示他的状态，待赛前官方报告确认。",
         "returnEta": "对勇士预计缺阵，后续待确认",
         "status": "out",
         "updated": "12月26日圣诞大战复出，ESPN名单转述对勇士缺阵"
@@ -143,46 +143,79 @@
       {
         "injury": "左膝后囊扭伤",
         "name": "贝兰热",
-        "progress": "恢复进度：12月24日官方状态报告确认他对雷霆缺阵，圣诞大战未出场；12月26日ABC/AP前瞻与Sportradar伤病页均仍列其膝伤缺阵。12月16日球队宣布7-10天后复查，现已进入复查窗口；素材未明示复查结果。",
+        "progress": "恢复进度：12月24日官方状态报告确认他对雷霆缺阵，圣诞大战未出场；12月26日ABC/AP前瞻、Sportradar伤病页、CypherOdds与Hennepin Herald均仍列其膝伤缺阵。Edgehalla则称他最早复出日期已到、可能回归，与上述前瞻口径不一致，现按多份前瞻列缺阵。12月16日球队宣布7-10天后复查，现已进入复查窗口；素材未明示复查结果。",
         "returnEta": "待复查后确定",
         "status": "out",
-        "updated": "12月26日ABC/AP前瞻与Sportradar名单均列缺阵"
+        "updated": "12月26日多份前瞻列缺阵，Edgehalla称可能回归"
       },
       {
         "injury": "右脚伤病管理（素材另提脚跟问题）",
         "name": "库明加",
-        "progress": "恢复进度：12月24日官方状态报告曾列出战成疑，12月26日清晨确认圣诞大战缺阵，克拉克因此首发；他对雄鹿出战37分钟得到23分8篮板后缺席圣诞大战。本轮Bucks County Tribune转述的ABC/AP名单将他列为因脚伤每日观察，Sports Mole前瞻也称他周日可能再战勇士；但ESPN名单转述与Sportradar伤病页称他对勇士缺阵，口径不一致，现按ABC/AP名单列每日观察并待赛前官方报告确认。",
+        "progress": "恢复进度：12月24日官方状态报告曾列出战成疑，12月26日清晨确认圣诞大战缺阵，克拉克因此首发；他对雄鹿出战37分钟得到23分8篮板后缺席圣诞大战。本轮Bucks County Tribune转述的ABC/AP名单将他列为因脚伤每日观察，Edgehalla列临场决定，Sports Mole前瞻也称他周日可能再战勇士；但ESPN名单转述与Sportradar伤病页称他对勇士缺阵，口径不一致，现按ABC/AP名单列每日观察并待赛前官方报告确认。",
         "returnEta": "对勇士待赛前报告确认（ABC/AP列每日观察）",
         "status": "daytoday",
-        "updated": "12月26日ABC/AP前瞻列每日观察，ESPN名单转述列缺阵"
+        "updated": "12月26日ABC/AP前瞻列每日观察、Edgehalla列临场决定，ESPN名单转述列缺阵"
       },
       {
         "injury": "右脚踝扭伤",
         "name": "海兰德",
-        "progress": "恢复进度：12月24日官方状态报告将他列为对雷霆缺阵，圣诞大战未出场；Sportradar伤病页仍列其脚踝伤缺阵，但12月26日ABC/AP勇士前瞻将其列为每日观察，口径不一致，现按较新的前瞻名单列每日观察。此前他缺阵后对雄鹿复出得到16分3篮板1助攻，随后再次进入伤病名单。",
+        "progress": "恢复进度：12月24日官方状态报告将他列为对雷霆缺阵，圣诞大战未出场；Sportradar伤病页与CypherOdds仍列其右脚踝扭伤缺阵，但12月26日ABC/AP与Hennepin Herald勇士前瞻将其列为每日观察，Edgehalla列临场决定，口径不一致，现按每日观察列示。此前他缺阵后对雄鹿复出得到16分3篮板1助攻，随后再次进入伤病名单。",
         "returnEta": "对勇士待赛前报告确认",
         "status": "daytoday",
-        "updated": "12月26日ABC/AP前瞻列每日观察，Sportradar仍列缺阵"
+        "updated": "12月26日ABC/AP与Hennepin Herald列每日观察，CypherOdds列缺阵"
       },
       {
         "injury": "左手腕挫伤",
         "name": "香农",
-        "progress": "恢复进度：12月24日官方状态报告将他列为对雷霆缺阵，圣诞大战未出场；ESPN名单转述与Sportradar伤病页称他对勇士缺阵，但12月26日ABC/AP勇士前瞻将其列为每日观察，口径不一致，现按较新的前瞻名单列每日观察。他因左手腕挫伤缺阵四场后对太阳复出，随后对雄鹿再次进入非激活名单。",
+        "progress": "恢复进度：12月24日官方状态报告将他列为对雷霆缺阵，圣诞大战未出场；ESPN名单转述与Sportradar伤病页称他对勇士缺阵，但12月26日ABC/AP勇士前瞻将其列为每日观察，Edgehalla列临场决定，口径不一致，现按较新的前瞻名单列每日观察。他因左手腕挫伤缺阵四场后对太阳复出，随后对雄鹿再次进入非激活名单。",
         "returnEta": "对勇士待赛前报告确认",
         "status": "daytoday",
-        "updated": "12月26日ABC/AP前瞻列每日观察，ESPN名单转述列缺阵"
+        "updated": "12月26日ABC/AP前瞻列每日观察、Edgehalla列临场决定，ESPN名单转述列缺阵"
       },
       {
         "injury": "右腿筋酸痛",
         "name": "克拉克",
-        "progress": "恢复进度：他因库明加缺阵在圣诞大战首发，出战16分钟得到3分2篮板2助攻1抢断，随后因右腿筋酸痛被确定该场不再回归；12月26日ABC/AP勇士前瞻将其列为每日观察。素材未明示伤情严重程度与检查结果，待赛前官方报告确认。",
+        "progress": "恢复进度：他因库明加缺阵在圣诞大战首发，出战16分钟得到3分2篮板2助攻1抢断，随后因右腿筋酸痛被确定该场不再回归；Rotoballer 12月25日22:02 ET更新亦确认他该场因右腿筋酸痛退出。12月26日ABC/AP与Hennepin Herald勇士前瞻将其列为每日观察，Edgehalla列临场决定。素材未明示伤情严重程度与检查结果，待赛前官方报告确认。",
         "returnEta": "对勇士待赛前报告确认",
         "status": "daytoday",
-        "updated": "12月26日ABC/AP前瞻列每日观察"
+        "updated": "12月26日ABC/AP与Hennepin Herald列每日观察、Edgehalla列临场决定"
       }
     ]
   },
   "court": [
+    {
+      "body": "字幕总结：Timberwolves Digest北京时间12月27日05:10发布视频（自动字幕en-orig），转述Jake Fischer在The Stein Line 12月22日的报道：森林狼内部讨论过安东尼·戴维斯，但因已背着爱德华兹、三球、麦克丹尼尔斯的大合同，财务上走不通而放弃；更可能的动作是与戈贝尔谈一份超越下赛季的新合同。戈贝尔下赛季握有3800万美元球员选项，今夏由他决定去留。视频还提到戈贝尔对雄鹿9投10中、18个篮板是球队近段唯一胜场的关键，圣诞大战他抢13个篮板但在场净负分成为焦点。以上为转述报道与视频观点，非球队官方宣布。",
+      "date": "2026-12-27",
+      "heat": "播放350、点赞18、评论13（yt-dlp元数据口径，2026-12-27扫描时）",
+      "kind": "交易动态",
+      "recordedLabel": "",
+      "source": "YouTube · Timberwolves Digest",
+      "sourceUrl": "https://www.youtube.com/watch?v=bxancVTqTQ8",
+      "tag": "三球",
+      "title": "森林狼下一步被曝不是浓眉：内部谈过后因三球等大合同放弃，转而续约戈贝尔"
+    },
+    {
+      "body": "RotoWire北京时间12月27日凌晨更新三球圣诞大战数据：出战35分钟得到21分6篮板4助攻2抢断，19投7中、三分8投3中、罚球4罚全中，森林狼107-114不敌雷霆。素材所列近一段比赛中，三球场均24.2分、8.8次助攻、4.6个篮板和3.4记三分。",
+      "date": "2026-12-27",
+      "heat": "",
+      "kind": "球员数据",
+      "recordedLabel": "",
+      "source": "RotoWire球员动态",
+      "sourceUrl": "https://www.rotowire.com/basketball/headlines/lamelo-ball-news-scores-21-in-christmas-day-loss-545582",
+      "tag": "三球",
+      "title": "三球圣诞战21分后数据更新：近一段场均24.2分8.8助攻"
+    },
+    {
+      "body": "Reuters（Field Level Media）勇士战前瞻：两队圣诞大战都在主场输球，周日夜在旧金山相遇想扭转势头。森林狼近5场输4场，且将进入艰难赛程——截至1月25日的16场里12场是客场，4个主场也都只是过夜停留；算上最近3场到1月27日主场对掘金，球队将连续19场每场换一座城市。爱德华兹10月29日膝部关节镜手术后可能整段继续缺席，他缺阵期间球队18胜10负，球队希望他1月底前回归。芬奇谈圣诞大战失利称很多投丢来自篮下近距离、平时本该是轻松得分，终结不好且上篮不进等于活球失误被打反击。库明加此行是被勇士交易后首次回到金州，他本季为森林狼场均14.4分，10月对勇士曾得20分。",
+      "date": "2026-12-27",
+      "heat": "",
+      "kind": "赛前前瞻",
+      "recordedLabel": "",
+      "source": "Reuters",
+      "sourceUrl": "https://www.reuters.com/sports/basketball/timberwolves-out-correct-course-visit-warriors--flm-2026-12-26/",
+      "tag": "",
+      "title": "Reuters勇士战前瞻：森林狼开启魔鬼客场段，库明加首次重返金州"
+    },
     {
       "body": "字幕总结：GAMETIME HIGHLIGHTS北京时间12月26日12:04发布雷霆对森林狼全场集锦（自动字幕en-orig，解说原声）。集锦完整呈现队史首次主场圣诞大战的攻防回合，包括三球持球推进与分球、麦克丹尼尔斯外线、戈贝尔篮下终结及雷霆末节反超过程。终场森林狼107-114雷霆，与Reuters、AP口径一致。",
       "date": "2026-12-26",
@@ -259,6 +292,17 @@
       "sourceUrl": "https://www.youtube.com/watch?v=Nr4xbUcZE5A",
       "tag": "三球",
       "title": "Locked On雷霆复盘：三球上半场打得不错，戈贝尔被高位掩护拉出后防不住空间"
+    },
+    {
+      "body": "字幕总结：Caitlin Court Vision北京时间12月26日13:42发布圣诞大战短片（自动字幕en-orig）。短片称亚历山大38分、240次30+超越杜兰特成雷霆队史最多，麦凯恩赛季新高31分；森林狼这边迪文琴佐跟腱撕裂整8个月后复出得13分，爱德华兹缺阵下麦克丹尼尔斯22分、三球21分咬住比分。末节雷霆打出12-0拉开，亚历山大单节11分；还剩2分31秒他失误后回追封盖三球扣篮，最后21秒迪文琴佐抢断他后上篮又被他追身封盖。终场森林狼107-114雷霆，与Reuters、AP口径一致。",
+      "date": "2026-12-26",
+      "heat": "播放619、点赞3（yt-dlp元数据口径，2026-12-27扫描时）",
+      "kind": "比赛复盘",
+      "recordedLabel": "",
+      "source": "YouTube · Caitlin Court Vision",
+      "sourceUrl": "https://www.youtube.com/watch?v=k4BZ8-agNdY",
+      "tag": "三球",
+      "title": "亚历山大末节两次封盖三球与迪文琴佐：短片复盘圣诞大战决胜回合"
     },
     {
       "body": "字幕总结：Timberwolves Today北京时间12月26日00:00发布的复盘播客（自动字幕en-orig）称，客胜雄鹿是一场难看的胜利：全队三分37投9中，三球、麦克丹尼尔斯与多森姆三分合计15投仅1中，多名球员在空位三分前犹豫，攻防脱节；库明加23分8篮板、海兰德16分是亮点，戈贝尔23分18篮板但罚球18中5，主持人指出他罚球动作在约八成处有停顿、未能形成流畅一气呵成的投篮。终场104-96与已有官方/AP双源口径一致。",
@@ -358,50 +402,6 @@
       "sourceUrl": "https://digitscoutapp.com/nba/games/nba-bdl-game-21718327",
       "tag": "三球",
       "title": "三球39分之战四节比分复核：森林狼113-119太阳，首节落后8分埋下隐患"
-    },
-    {
-      "body": "Knup球员表现页记录三球对雷霆出战35分钟，得到21分、6个篮板、4次助攻和2次抢断，全场19投7中，三分8投3中。",
-      "date": "2026-12-26",
-      "heat": "",
-      "kind": "数据",
-      "recordedLabel": "",
-      "source": "Knup球员表现页",
-      "sourceUrl": "https://knup.com/sports/nba/player-news/performance/lamelo-ball-performance-12-25-2026-735991/",
-      "tag": "三球",
-      "title": "三球圣诞大战数据页：35分钟21分6篮板4助攻2抢断，19投7中"
-    },
-    {
-      "body": "结构化赛程与比分页列明圣诞大战终场为森林狼107-114雷霆，森林狼战绩更新为21胜11负；明示的前三节比分为首节35-26、次节21-26、第三节22-28，前三节合计森林狼78-80落后。素材中的第四节表格被截断，本条不自行补齐第四节比分，只采用明示节次与终场比分，并与Reuters、AP的114-107终场口径一致。",
-      "date": "2026-12-26",
-      "heat": "",
-      "kind": "比分复核",
-      "recordedLabel": "",
-      "source": "Sportradar结构化比分页",
-      "sourceUrl": "https://sportradar.com/?q=8915344529085565393",
-      "tag": "三球",
-      "title": "三球圣诞大战节次走势复核：森林狼首节35-26、次节21-26、第三节22-28"
-    },
-    {
-      "body": "视频文案总结：直播吧北京时间12月26日09:25的圣诞大战集锦页列出三球集锦，文案称三球19投7中、三分8中3拿到21分，第二节独得11分，并以“太不稳定”评价其表现；同页还列麦克丹尼尔斯22分5篮板3助攻1抢断、迪文琴佐复出首记三分等集锦。以上只依据页面文案，不编造画面细节。终场森林狼107-114雷霆与Reuters、AP口径一致。",
-      "date": "2026-12-26",
-      "heat": "页面未明示播放/点赞口径",
-      "kind": "球员集锦",
-      "recordedLabel": "补扫 · 实际补扫于12月26日 16:41",
-      "source": "直播吧 · 圣诞大战集锦页",
-      "sourceUrl": "https://wap.zhibo8.com/nba/2026/1226-match2138631v-jijin.htm",
-      "tag": "三球",
-      "title": "三球圣诞集锦中文文案：19投7中、三分8中3得21分，第二节独得11分"
-    },
-    {
-      "body": "视频文案总结：看球屋12月26日14:33汇总的腾讯视频专辑包含全场、原声及球员集锦；文案标注三球19投7中、三分8中3得21分且第二节得到11分，麦克丹尼尔斯19投10中得22分5篮板3助攻1抢断，迪文琴佐得13分。",
-      "date": "2026-12-26",
-      "heat": "",
-      "kind": "集锦",
-      "recordedLabel": "",
-      "source": "看球屋 · 腾讯视频集锦专辑",
-      "sourceUrl": "https://www.kanqiuwu.cn/lanqiu/shipin/317212/",
-      "tag": "三球",
-      "title": "三球圣诞集锦进入腾讯视频专辑：与亚历山大、麦克丹尼尔斯、麦凯恩集锦并列"
     }
   ],
   "offcourt": [
@@ -483,6 +483,17 @@
       "title": "三球后场搭档迪文琴佐回来了：森林狼官方圣诞晨报喜，球迷热议四杆枪"
     },
     {
+      "body": "视频文案总结：球队活动方面，文案称12月17日在明尼阿波利斯，三球与森林狼带16名孩子在Target进行每人1000美元的假日购物，其中一名孩子给和三球一起购物打了1000颗星。SocialSportsWire报道称活动由森林狼与Target、A Mother's Love Initiative合作，在Target明尼阿波利斯市中心旗舰店举行，吉祥物Crunch和Bullseye迎接孩子们并带他们穿过欢呼隧道；另一段假日购物短片文案还提到装满购物车、送出全队签名26号球衣和羽绒服、合影，以及洛瑞出镜喊话。",
+      "date": "2026-12-26",
+      "heat": "",
+      "kind": "球队活动",
+      "recordedLabel": "",
+      "source": "YouTube Shorts视频文案；SocialSportsWire及森林狼假日购物短片文案转载",
+      "sourceUrl": "https://www.youtube.com/shorts/cTaX1lB_S-U",
+      "tag": "三球",
+      "title": "三球带16名孩子假日购物：每人1000美元购物额度，孩子给陪逛打一千星"
+    },
+    {
       "body": "采访原话总结：TalkBasket北京时间12月26日17:34发布迪文琴佐复出报道。谈到与三球搭档，他说三球的能量很有感染力，很少做出错误判断，和他一起打球很棒；他也坦言自己首投出手时就知道会进，并把整个赛季都视为康复的一部分，会信任医疗与教练组的负荷管理。终场107-114与Reuters、AP口径一致。",
       "date": "2026-12-26",
       "heat": "",
@@ -516,6 +527,17 @@
       "title": "迪文琴佐登场全场起立：ESPN称队友前一晚在会议室就已为他起立鼓掌"
     },
     {
+      "body": "采访原话总结：森林狼官方YouTube发布芬奇与Alan Horton的圣诞大战赛前采访（自动字幕en-orig）。芬奇说能在圣诞大战出战是荣誉、首次主场承办更值得球员为自己建起的球队文化自豪，球馆氛围很喜庆、也为球迷高兴。谈迪文琴佐244天后回归，他称这是能盼到的最好礼物——球员的健康；球队不会拿任何球员冒险，他已通过全部康复指标，复出后仍处康复进程但多了恢复环节。芬奇还肯定对雄鹿的防守执行（把对手三分压到22%），称亚历山大场均约35分、既要限制他也不能让别人打出职业生涯之夜；库明加与贝兰热缺阵让锋线变小，要准备好应对雷霆双塔同场的12到15分钟。",
+      "date": "2026-12-26",
+      "heat": "播放1036、点赞12、评论1（yt-dlp元数据口径，2026-12-27扫描时）",
+      "kind": "采访花絮",
+      "recordedLabel": "",
+      "source": "YouTube · Minnesota Timberwolves（官方）",
+      "sourceUrl": "https://www.youtube.com/watch?v=7nVSaPDAjCc",
+      "tag": "",
+      "title": "芬奇圣诞赛前官方采访：主场打圣诞大战是荣誉，迪文琴佐回归是最好的礼物"
+    },
+    {
       "body": "字幕总结：森林狼官方YouTube北京时间12月26日08:05发布Day Zero第六集（自动字幕en-orig），记录迪文琴佐右跟腱断裂后的回归之路：11月24日球队宣布他获准参加球队篮球活动，队友在训练中欢迎他归队；12月7日他被下放到爱荷华森林狼参加合练；12月17日他参加球队年度假日购物活动陪本地孩子。迪文琴佐在片中坦言，每场只能看球真的很煎熬，回归后只想无缝融入、延续球队胜势并注入能量。",
       "date": "2026-12-26",
       "heat": "播放902、点赞96、评论8（yt-dlp元数据口径，2026-12-26扫描时）",
@@ -525,6 +547,17 @@
       "sourceUrl": "https://www.youtube.com/watch?v=0Z3tjP9_aXU",
       "tag": "",
       "title": "迪文琴佐复出纪录片Day Zero第六集：从11月获准合练到圣诞回归，他说看球太煎熬"
+    },
+    {
+      "body": "球迷热议：多森姆赛后谈犯规问题时说，最近打的大多数对手阵中都有几个公认的假摔高手，球队必须打得更聪明一点；他本场得到18分7篮板4助攻。该虎扑帖子页明示推荐62、评论108，有球迷评论质疑森林狼外线防守、给对手的空位三分和防反击表现，认为不能只把输球归因于假摔。",
+      "date": "2026-12-26",
+      "heat": "推荐62、评论108（虎扑帖子页明示）",
+      "kind": "球迷热议",
+      "recordedLabel": "",
+      "source": "虎扑篮球资讯转X",
+      "sourceUrl": "https://bbs.hupu.com/644932928.html",
+      "tag": "多森姆",
+      "title": "多森姆谈对手假摔高手引虎扑热议：球迷质疑外防和防反击"
     },
     {
       "body": "字幕总结：Trillion to One北京时间12月26日10:55发布迪文琴佐复出拆解视频（自动字幕en-orig）。旁白称他时隔244天、整整8个月后在圣诞大战回归，首节底角三分把比分追成20-20，现场许多球迷在他转身前已起立；第二节他从后方左手封盖雷霆攻筐，随后底角三分把领先从7分拉到10分。视频还指出官方集锦把封盖与三分两段拼接、中间跳过约14秒，不能把剪辑当成一次连续回合。",
@@ -591,40 +624,7 @@
       "sourceUrl": "https://bayareasportsreports.com/posts/2026-12-26-preview-warriors-host-timberwolves-sunday-looking-to-stop-a-skid-at-chase-cent/",
       "tag": "",
       "title": "圣诞后客场行程：森林狼21胜11负，周日做客Chase Center战勇士"
-    },
-    {
-      "body": "球队活动总结：赛程页更新于12月25日美国时间，列明森林狼接下来12月27日美国时间20:30客战勇士、12月28日美国时间22:30客战掘金，换算北京时间分别为12月28日09:30和12月29日11:30，与现有赛程一致。",
-      "date": "2026-12-26",
-      "heat": "",
-      "kind": "行程",
-      "recordedLabel": "",
-      "source": "Hoopster赛程页",
-      "sourceUrl": "https://hoopster.digisaint.com/schedule/timberwolves/",
-      "tag": "",
-      "title": "圣诞后客场行程明示：12月28日09:30战勇士、12月29日11:30战掘金"
-    },
-    {
-      "body": "球队活动总结：Sportradar赛程页列出勇士对森林狼的常规赛为美国西岸时间12月27日17:30，在旧金山Chase Center举行；换算为北京时间12月28日09:30，与现有赛程中客场对勇士的时间一致。页面状态为已排定，尚未开赛。",
-      "date": "2026-12-26",
-      "heat": "",
-      "kind": "行程",
-      "recordedLabel": "",
-      "source": "Sportradar赛程页",
-      "sourceUrl": "https://sportradar.com/?q=4929780403192767556",
-      "tag": "",
-      "title": "圣诞后行程确认：森林狼12月28日09:30客战勇士，地点Chase Center"
-    },
-    {
-      "body": "球队活动总结：赛程页显示森林狼本季21胜11负，下一场为美国时间12月27日20:30客战勇士，换算北京时间12月28日09:30；紧接着美国时间12月28日22:30客战掘金，换算北京时间12月29日11:30，圣诞后先迎来一波客场背靠背。",
-      "date": "2026-12-26",
-      "heat": "",
-      "kind": "球队行程",
-      "recordedLabel": "",
-      "source": "Roundball森林狼赛程页",
-      "sourceUrl": "https://roundball.app/en/teams/min/schedule",
-      "tag": "",
-      "title": "圣诞后行程页更新：森林狼21胜11负，客战勇士后背靠背客战掘金"
     }
   ],
-  "lastSuccessfulRefreshAt": "2026年12月26日 23:37（北京时间）"
+  "lastSuccessfulRefreshAt": "2026年12月27日 06:40（北京时间）"
 }
