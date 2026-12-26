@@ -1,6 +1,6 @@
 {
   "intro": "1989年建队，主场位于明尼阿波利斯标靶中心（Target Center），隶属西部西北赛区。核心由爱德华兹、三球（拉梅洛·鲍尔）、戈贝尔与麦克丹尼尔斯领衔，是一支以防守立身、锋线天赋出众的球队。",
-  "updatedLabel": "2026年12月26日 21:36（北京时间）多路扫描更新 · 视频深扫已补强",
+  "updatedLabel": "2026年12月26日 23:37（北京时间）补扫更新 · 视频深扫已补强",
   "status": {
     "awayRecord": "11-3",
     "defenseNote": "防守效率联盟第3",
@@ -217,6 +217,17 @@
       "title": "雷霆播客赛后谈三球末节深远三分：主持人与孩子一起复盘，称哈滕底角三分杀死比赛"
     },
     {
+      "body": "前瞻总结：Sports Mole勇士战前瞻指出，森林狼12月28日客战勇士，库明加因右脚及脚跟问题出战成疑，爱德华兹继续缺阵、目标1月中下旬复出，迪文琴佐复出后仍有限时。预计首发为三球、多森姆、麦克丹尼尔斯、戈贝尔，库明加若能打则一同首发；三球与库里的后场对位被列为关键对位，前瞻称三球近5场场均接近9次助攻、为8.8次，勇士需同时应对他的传球与得分。文中预测比分不作终场比分收录。",
+      "date": "2026-12-26",
+      "heat": "前瞻页未明示播放/点赞/评论（2026-12-26补扫时）",
+      "kind": "赛前前瞻",
+      "recordedLabel": "补扫 · 实际补扫于12月26日 23:37",
+      "source": "Sports Mole · 勇士战前瞻",
+      "sourceUrl": "https://www.sportsmole.co.uk/basketball/golden-state-warriors/preview/minnesota-timberwolves-vs-golden-state-warriors-player-props-injury-report-and-prediction--nba_611823.html",
+      "tag": "三球",
+      "title": "三球对库里成勇士战主线：前瞻称三球近5场场均8.8助攻，库明加出战成疑"
+    },
+    {
       "body": "字幕总结：雷霆球迷播客Bring The Thunder北京时间12月26日发布圣诞大战赛后直播（自动字幕en-orig）。主持人称麦克丹尼尔斯得到22分，三球得到21分但直到最后几分钟才涨上去、长时间停在14分，全场19投7中；戈贝尔本场6次失误，迪文琴佐复出得到13分。他们认为森林狼替补席没有真正伤到雷霆。终场森林狼107-114雷霆与Reuters、AP口径一致。",
       "date": "2026-12-26",
       "heat": "播放1497、评论6（yt-dlp元数据口径，2026-12-26扫描时）",
@@ -391,17 +402,6 @@
       "sourceUrl": "https://www.kanqiuwu.cn/lanqiu/shipin/317212/",
       "tag": "三球",
       "title": "三球圣诞集锦进入腾讯视频专辑：与亚历山大、麦克丹尼尔斯、麦凯恩集锦并列"
-    },
-    {
-      "body": "圣诞大战终场比分经AP战报与Sportradar结构化赛果双源核对一致：森林狼主场107-114负于雷霆，战绩变为21胜11负。四节比分为35-26、21-26、22-28、29-34，森林狼半场56-52领先，第三节被雷霆以28-22反超，末节再输29-34。AP报道称三球得到21分、19投7中，麦克丹尼尔斯22分；雷霆亚历山大38分7助攻，麦凯恩赛季新高31分，马拉替补13分10篮板。",
-      "date": "2026-12-26",
-      "heat": "",
-      "kind": "比赛战报",
-      "recordedLabel": "",
-      "source": "NBC Sports转载AP战报，Sportradar结构化赛果交叉核对",
-      "sourceUrl": "https://www.nbcsports.com/nba/news/thunder-beat-timberwolves-114-107-behind-hot-shooting-backcourt-mates-gilgeous-alexander-and-mccain",
-      "tag": "三球",
-      "title": "三球圣诞首秀21分难救主：森林狼107-114负雷霆，半场领先后下半场被反超"
     }
   ],
   "offcourt": [
@@ -626,5 +626,5 @@
       "title": "圣诞后行程页更新：森林狼21胜11负，客战勇士后背靠背客战掘金"
     }
   ],
-  "lastSuccessfulRefreshAt": "2026年12月26日 21:36（北京时间）"
+  "lastSuccessfulRefreshAt": "2026年12月26日 23:37（北京时间）"
 }
