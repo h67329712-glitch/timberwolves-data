@@ -1,6 +1,6 @@
 {
   "intro": "1989年建队，主场位于明尼阿波利斯标靶中心（Target Center），隶属西部西北赛区。核心由爱德华兹、三球（拉梅洛·鲍尔）、戈贝尔与麦克丹尼尔斯领衔，是一支以防守立身、锋线天赋出众的球队。",
-  "updatedLabel": "2026年12月26日 20:09（北京时间）多路扫描更新 · 视频深扫已补强",
+  "updatedLabel": "2026年12月26日 21:36（北京时间）多路扫描更新 · 视频深扫已补强",
   "status": {
     "awayRecord": "11-3",
     "defenseNote": "防守效率联盟第3",
@@ -85,7 +85,7 @@
   ],
   "injury": {
     "nextGameLabel": "下一场：12月28日 09:30 客场 vs 勇士 · Chase Center（北京时间）",
-    "note": "状态以赛前最新伤病报告为准。圣诞大战已结束，下一场为12月28日客战勇士。勇士最新两份前瞻名单均只列梅尔顿、穆迪、巴特勒、波尔津吉斯四人，此前ESPN名单转述曾列入的格林未再出现，现不列入伤员，待赛前官方报告确认；梅尔顿在两份名单中分别为缺阵与每日观察。森林狼方面海兰德、香农由缺阵口径变为每日观察，库明加有前瞻称可能出战但ESPN名单转述称缺阵，均已标注差异。迪文琴佐圣诞大战已复出，但ESPN名单转述称其对勇士缺阵，原因未明示。一则低权威站点称三球周三脚踝受伤被扶回更衣室，但他圣诞大战首发并得到21分，素材中的伤病名单未列他，现不列入伤员，待官方报告核对。点右上角刷新可重新搜索双方最新报告与森林狼伤员恢复进度。",
+    "note": "状态以赛前最新伤病报告为准。圣诞大战已结束，下一场为12月28日客战勇士。勇士最新两份前瞻名单均只列梅尔顿、穆迪、巴特勒、波尔津吉斯四人，此前ESPN名单转述曾列入的格林未再出现，现不列入伤员，待赛前官方报告确认；梅尔顿在两份名单中分别为缺阵与每日观察。森林狼方面海兰德、香农、库明加在ABC/AP名单中均为每日观察，但ESPN名单转述对香农、库明加称缺阵，均已标注差异。迪文琴佐圣诞大战已复出，但ESPN名单转述称其对勇士缺阵，原因未明示。一则低权威站点称三球周三脚踝受伤被扶回更衣室，但他圣诞大战首发并得到21分，素材中的伤病名单未列他，现不列入伤员，待官方报告核对。点右上角刷新可重新搜索双方最新报告与森林狼伤员恢复进度。",
     "opponent": [
       {
         "injury": "膝部手术",
@@ -121,24 +121,16 @@
       }
     ],
     "opponentTeam": "勇士",
-    "reportUpdated": "伤病报告更新：12月26日ABC/AP勇士前瞻（素材标注December 26, 2026, 2:42）与Bay Area Sports Reports 12月26日勇士前瞻名单，并对照12月26日13:09（北京时间）确认的ESPN伤病名单转述及Sportradar球队伤病页；不同来源对梅尔顿、海兰德、香农、库明加状态口径不一致，已在各人进度中标注",
-    "source": "ABC News转AP勇士前瞻（12月26日）；Bay Area Sports Reports勇士前瞻（12月26日）；ESPN伤病名单转述（12月26日00:09 ET确认版）；Sportradar球队伤病页；Sports Mole勇士前瞻；森林狼官方状态报告（12月24日）及ESPN爱德华兹复出报道",
+    "reportUpdated": "伤病报告更新：12月26日ABC/AP勇士前瞻（素材标注December 26, 2026, 2:42）、Bucks County Tribune同日勇士前瞻与Bay Area Sports Reports 12月26日勇士前瞻名单，并对照12月26日13:09（北京时间）确认的ESPN伤病名单转述、Sportradar球队伤病页及Hoopsmatic标注的12月26日05:45 ET最新官方报告索引；不同来源对梅尔顿、海兰德、香农、库明加状态口径不一致，已在各人进度中标注",
+    "source": "ABC News转AP勇士前瞻（12月26日）；Bucks County Tribune勇士前瞻（12月26日）；Bay Area Sports Reports勇士前瞻（12月26日）；ESPN伤病名单转述（12月26日00:09 ET确认版）；Sportradar球队伤病页；Hoopsmatic伤病索引；Sports Mole勇士前瞻；森林狼官方状态报告（12月24日）及ESPN爱德华兹复出报道",
     "wolves": [
       {
         "injury": "右膝关节镜手术（10月29日）",
         "name": "爱德华兹",
-        "progress": "恢复进度：ESPN的Shams Charania报道称他已开始场上训练、目标1月中下旬重返比赛，12月25日NBA每日简报再次转述这一口径；12月24日官方状态报告确认他对雷霆缺阵，圣诞大战未出场，本轮Sports Mole勇士前瞻仍将他列为缺阵。他上次出场为10月26日，本季只打4场；此前12月16-17日已参加球队投篮训练。",
+        "progress": "恢复进度：ESPN的Shams Charania报道称他已开始场上训练、目标1月中下旬重返比赛，12月25日NBA每日简报再次转述这一口径；12月24日官方状态报告确认他对雷霆缺阵，圣诞大战未出场，本轮Sports Mole勇士前瞻仍将他列为缺阵。他上次出场为10月26日，本季只打4场；此前12月16-17日已参加球队投篮训练。Hoopsmatic索引另列预计12月27日对勇士复出、时间线2-3个月（12月27日至1月27日），与ESPN口径不一致，现按ESPN报道列示。",
         "returnEta": "预计1月中下旬复出（12月24日ESPN报道）",
         "status": "out",
         "updated": "12月24日官方状态报告与ESPN报道，12月26日勇士前瞻仍列缺阵"
-      },
-      {
-        "injury": "右脚伤病管理（素材另提脚跟问题）",
-        "name": "库明加",
-        "progress": "恢复进度：12月24日官方状态报告曾列出战成疑，12月26日清晨确认圣诞大战缺阵，克拉克因此首发；他对雄鹿出战37分钟得到23分8篮板后缺席圣诞大战。ESPN名单转述与Sportradar伤病页称他对勇士缺阵，但Sports Mole 12月26日前瞻称他周日可能再战勇士，口径不一致，现按缺阵列示并待赛前官方报告确认。",
-        "returnEta": "对勇士预计缺阵，后续待确认",
-        "status": "out",
-        "updated": "12月26日确认缺席圣诞大战，勇士前瞻口径不一致待确认"
       },
       {
         "injury": "右跟腱撕裂术后复出管理（素材未明示对勇士缺阵原因）",
@@ -155,6 +147,14 @@
         "returnEta": "待复查后确定",
         "status": "out",
         "updated": "12月26日ABC/AP前瞻与Sportradar名单均列缺阵"
+      },
+      {
+        "injury": "右脚伤病管理（素材另提脚跟问题）",
+        "name": "库明加",
+        "progress": "恢复进度：12月24日官方状态报告曾列出战成疑，12月26日清晨确认圣诞大战缺阵，克拉克因此首发；他对雄鹿出战37分钟得到23分8篮板后缺席圣诞大战。本轮Bucks County Tribune转述的ABC/AP名单将他列为因脚伤每日观察，Sports Mole前瞻也称他周日可能再战勇士；但ESPN名单转述与Sportradar伤病页称他对勇士缺阵，口径不一致，现按ABC/AP名单列每日观察并待赛前官方报告确认。",
+        "returnEta": "对勇士待赛前报告确认（ABC/AP列每日观察）",
+        "status": "daytoday",
+        "updated": "12月26日ABC/AP前瞻列每日观察，ESPN名单转述列缺阵"
       },
       {
         "injury": "右脚踝扭伤",
@@ -204,6 +204,17 @@
       "sourceUrl": "https://www.youtube.com/watch?v=rn7lrKwNgVo",
       "tag": "三球",
       "title": "三球圣诞首秀进入NBA官方每夜复盘：雷霆对森林狼章节列在五场圣诞战之中"
+    },
+    {
+      "body": "字幕总结：雷霆播客Down to Dunk北京时间12月26日13:16发布圣诞大战赛后节目（自动字幕en-orig），主持人Andrew Schlecht带三个儿子一起复盘。他们称这是雷霆本季最好的一场胜利，亚历山大38分是MVP级表现；谈到末节时指出三球连续命中深远三分一度让森林狼保留希望，并说那种距离本来就是三球的射程，最后哈滕的底角三分终结悬念。终场森林狼107-114雷霆，已与Reuters、AP口径核对一致。",
+      "date": "2026-12-26",
+      "heat": "播放2489、点赞91、评论16（yt-dlp元数据口径，2026-12-26扫描时）",
+      "kind": "视频复盘",
+      "recordedLabel": "",
+      "source": "YouTube · Down to Dunk - OKC Thunder Podcast",
+      "sourceUrl": "https://www.youtube.com/watch?v=2PJtCZowaxM",
+      "tag": "三球",
+      "title": "雷霆播客赛后谈三球末节深远三分：主持人与孩子一起复盘，称哈滕底角三分杀死比赛"
     },
     {
       "body": "字幕总结：雷霆球迷播客Bring The Thunder北京时间12月26日发布圣诞大战赛后直播（自动字幕en-orig）。主持人称麦克丹尼尔斯得到22分，三球得到21分但直到最后几分钟才涨上去、长时间停在14分，全场19投7中；戈贝尔本场6次失误，迪文琴佐复出得到13分。他们认为森林狼替补席没有真正伤到雷霆。终场森林狼107-114雷霆与Reuters、AP口径一致。",
@@ -391,17 +402,6 @@
       "sourceUrl": "https://www.nbcsports.com/nba/news/thunder-beat-timberwolves-114-107-behind-hot-shooting-backcourt-mates-gilgeous-alexander-and-mccain",
       "tag": "三球",
       "title": "三球圣诞首秀21分难救主：森林狼107-114负雷霆，半场领先后下半场被反超"
-    },
-    {
-      "body": "中文集锦文案总结：12月26日11:47发布的中文球员集锦条目称，三球第二节一度单节11分支撑球队，但第三节手感冰凉，末节稍有回暖也于事无补；他出场35分24秒，19投7中、三分8中3、罚球4中4，得到21分6篮板4助攻2抢断，有3次失误，正负值-4。终场森林狼107-114雷霆与Reuters、AP一致。",
-      "date": "2026-12-26",
-      "heat": "",
-      "kind": "球员集锦",
-      "recordedLabel": "",
-      "source": "24直播网转中文集锦条目",
-      "sourceUrl": "https://m.df-un.com/news/143860.html",
-      "tag": "三球",
-      "title": "三球圣诞首秀分节走势：第二节单节11分撑队，第三节手感冰凉"
     }
   ],
   "offcourt": [
@@ -571,6 +571,28 @@
       "title": "ESPN官方帖致敬迪文琴佐244天回归：称这是NBA史上最快的跟腱复出之一"
     },
     {
+      "body": "ESPN圣诞日入场与时尚专题在导语中提到，尼克斯把圣诞大战出场纪录扩大到59场，而森林狼对雷霆的球迷见证了队史第一次主办圣诞比赛；专题还提到詹姆斯随76人重返洛杉矶面对旧主、布朗尼为湖人出战。素材节选未明示森林狼球员的具体穿搭细节。",
+      "date": "2026-12-26",
+      "heat": "",
+      "kind": "场外时尚",
+      "recordedLabel": "",
+      "source": "ESPN圣诞入场时尚专题（素材镜像页）",
+      "sourceUrl": "https://zyzjpl2.pages.dev/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion",
+      "tag": "",
+      "title": "圣诞入场时尚专题提到森林狼：队史首次主办圣诞大战成看点"
+    },
+    {
+      "body": "球队活动总结：Bay Area Sports Reports前瞻称，15胜16负、太平洋赛区第3的勇士将在周日于Chase Center迎战21胜11负的森林狼，并试图止住颓势。换算北京时间为12月28日09:30客场开打，与赛程表一致。",
+      "date": "2026-12-26",
+      "heat": "",
+      "kind": "行程前瞻",
+      "recordedLabel": "",
+      "source": "Bay Area Sports Reports勇士前瞻",
+      "sourceUrl": "https://bayareasportsreports.com/posts/2026-12-26-preview-warriors-host-timberwolves-sunday-looking-to-stop-a-skid-at-chase-cent/",
+      "tag": "",
+      "title": "圣诞后客场行程：森林狼21胜11负，周日做客Chase Center战勇士"
+    },
+    {
       "body": "球队活动总结：赛程页更新于12月25日美国时间，列明森林狼接下来12月27日美国时间20:30客战勇士、12月28日美国时间22:30客战掘金，换算北京时间分别为12月28日09:30和12月29日11:30，与现有赛程一致。",
       "date": "2026-12-26",
       "heat": "",
@@ -602,29 +624,7 @@
       "sourceUrl": "https://roundball.app/en/teams/min/schedule",
       "tag": "",
       "title": "圣诞后行程页更新：森林狼21胜11负，客战勇士后背靠背客战掘金"
-    },
-    {
-      "body": "球迷热议：USA TODAY圣诞五场赢家与输家盘点把皮草外套列为赢家，称亚历山大赛前穿白色齐腰皮草、带 burnt orange 点缀，霍姆格伦坐在替补席穿带大兜帽的蓬松毛绒外套，回到家乡明尼苏达气场拉满；同一盘点把伤兵满营的森林狼列为输家，称球队近五场输四场、爱德华兹缺阵时仍缺能站出来的领袖。",
-      "date": "2026-12-26",
-      "heat": "",
-      "kind": "球迷热议",
-      "recordedLabel": "",
-      "source": "USA TODAY",
-      "sourceUrl": "https://www.usatoday.com/story/sports/nba/2026/12/25/nba-christmas-games-winners-losers-analysis/93378655007/",
-      "tag": "",
-      "title": "圣诞皮草成赢家：亚历山大白皮草配 burnt orange，霍姆格伦回乡穿大毛绒连帽外套"
-    },
-    {
-      "body": "球队活动总结：前瞻页明示比赛为美国时间12月27日20:30在Chase Center进行，即北京时间12月28日09:30；该站Leo模型的早期判断偏向勇士，并说明正式判断要等比赛日美国时间17:00伤病报告后给出，爱德华兹因膝伤缺阵被列为关键因素。此为该站模型口径，并非ESPN胜率预测，不与赛程栏ESPN数字混用。",
-      "date": "2026-12-26",
-      "heat": "",
-      "kind": "赛前前瞻",
-      "recordedLabel": "",
-      "source": "ND Horizon赛前前瞻页",
-      "sourceUrl": "https://ndhorizon.com/nba/timberwolves-vs-warriors-prediction-odds-2026-12-27/",
-      "tag": "爱德华兹",
-      "title": "客战勇士前瞻页更新：Chase Center开打，爱德华兹膝伤缺阵被列关键变量"
     }
   ],
-  "lastSuccessfulRefreshAt": "2026年12月26日 20:09（北京时间）"
+  "lastSuccessfulRefreshAt": "2026年12月26日 21:36（北京时间）"
 }
