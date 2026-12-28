@@ -1,630 +1,630 @@
 {
- "intro": "1989年建队，主场位于明尼阿波利斯标靶中心（Target Center），隶属西部西北赛区。核心由爱德华兹、三球（拉梅洛·鲍尔）、戈贝尔与麦克丹尼尔斯领衔，是一支以防守立身、锋线天赋出众的球队。",
- "updatedLabel": "2026年12月28日 16:53（北京时间）补扫更新",
- "status": {
-  "awayRecord": "11-4",
-  "defenseNote": "防守效率联盟第3",
-  "divisionRank": "西北赛区第1",
-  "homeRecord": "10-8",
-  "last10": "4-6",
-  "losses": 12,
-  "oppPointsPerGame": "108.9",
-  "pointsPerGame": "115.9",
-  "streak": "2连败",
-  "threePct": "38.8%（联盟第1）",
-  "westRank": "西部第4",
-  "wins": 21
- },
- "games": [
-  {
-   "date": "2026-12-22",
-   "opponent": "太阳",
-   "result": "负",
-   "score": "113-119",
-   "tag": "",
-   "time": "",
-   "venue": "主场",
-   "winProb": 75.8,
-   "winProbSource": "ESPN BPI"
+  "intro": "1989年建队，主场位于明尼阿波利斯标靶中心（Target Center），隶属西部西北赛区。核心由爱德华兹、三球（拉梅洛·鲍尔）、戈贝尔与麦克丹尼尔斯领衔，是一支以防守立身、锋线天赋出众的球队。",
+  "updatedLabel": "2026年12月28日 17:02（北京时间）补扫更新 · 视频深扫已补强",
+  "status": {
+    "awayRecord": "11-4",
+    "defenseNote": "防守效率联盟第3",
+    "divisionRank": "西北赛区第1",
+    "homeRecord": "10-8",
+    "last10": "4-6",
+    "losses": 12,
+    "oppPointsPerGame": "108.9",
+    "pointsPerGame": "115.9",
+    "streak": "2连败",
+    "threePct": "38.8%（联盟第1）",
+    "westRank": "西部第4",
+    "wins": 21
   },
-  {
-   "date": "2026-12-24",
-   "opponent": "雄鹿",
-   "result": "胜",
-   "score": "104-96",
-   "tag": "",
-   "time": "",
-   "venue": "客场",
-   "winProb": 85.7,
-   "winProbSource": "ESPN Matchup Predictor"
+  "games": [
+    {
+      "date": "2026-12-22",
+      "opponent": "太阳",
+      "result": "负",
+      "score": "113-119",
+      "tag": "",
+      "time": "",
+      "venue": "主场",
+      "winProb": 75.8,
+      "winProbSource": "ESPN BPI"
+    },
+    {
+      "date": "2026-12-24",
+      "opponent": "雄鹿",
+      "result": "胜",
+      "score": "104-96",
+      "tag": "",
+      "time": "",
+      "venue": "客场",
+      "winProb": 85.7,
+      "winProbSource": "ESPN Matchup Predictor"
+    },
+    {
+      "date": "2026-12-26",
+      "opponent": "雷霆",
+      "result": "负",
+      "score": "107-114",
+      "tag": "圣诞大战",
+      "time": "",
+      "venue": "主场",
+      "winProb": 64.2,
+      "winProbSource": "ESPN数据模型（新浪体育12月25日转述）"
+    },
+    {
+      "date": "2026-12-28",
+      "opponent": "勇士",
+      "result": "负",
+      "score": "104-105",
+      "tag": "",
+      "time": "",
+      "venue": "客场",
+      "winProb": 69.8,
+      "winProbSource": "ESPN Matchup Predictor"
+    },
+    {
+      "date": "2026-12-29",
+      "opponent": "掘金",
+      "result": "",
+      "score": "",
+      "tag": "",
+      "time": "11:30",
+      "venue": "客场",
+      "winProb": 64,
+      "winProbSource": "ESPN Matchup Predictor"
+    },
+    {
+      "date": "2027-01-01",
+      "opponent": "掘金",
+      "result": "",
+      "score": "",
+      "tag": "",
+      "time": "05:00",
+      "venue": "主场",
+      "winProb": 74.1,
+      "winProbSource": "ESPN Matchup Predictor"
+    },
+    {
+      "date": "2027-01-03",
+      "opponent": "步行者",
+      "result": "",
+      "score": "",
+      "tag": "",
+      "time": "08:00",
+      "venue": "客场",
+      "winProb": 0,
+      "winProbSource": ""
+    },
+    {
+      "date": "2027-01-04",
+      "opponent": "马刺",
+      "result": "",
+      "score": "",
+      "tag": "",
+      "time": "08:00",
+      "venue": "主场",
+      "winProb": 0,
+      "winProbSource": ""
+    },
+    {
+      "date": "2027-01-06",
+      "opponent": "火箭",
+      "result": "",
+      "score": "",
+      "tag": "",
+      "time": "09:00",
+      "venue": "客场",
+      "winProb": 0,
+      "winProbSource": ""
+    }
+  ],
+  "injury": {
+    "nextGameLabel": "下一场：12月29日 11:30 客场 vs 掘金 · Ball Arena（北京时间）",
+    "note": "状态以赛前最新伤病报告为准。本轮素材未检出掘金伤员名单，故对手一栏留空、不编造；森林狼方面爱德华兹、贝兰热、海兰德、香农与克拉克按最近报告列缺阵，迪文琴佐与库明加对掘金状态待赛前确认，库明加数据站GTD口径与MRI待出结果并存。下一场为12月29日11:30客战掘金，地点Ball Arena。",
+    "opponent": [],
+    "opponentTeam": "掘金",
+    "reportUpdated": "伤病报告更新：本轮素材仍未检出森林狼对掘金一战双方最新官方伤病报告；ND Horizon掘金战前瞻称正式分析等比赛日美东时间下午5点伤病报告，并确认爱德华兹因膝部手术缺阵。CardTracker最新汇总将库明加列为GTD、预计12月28日（美国日期）复出，香农仍列缺阵但预计同日复出；这些数据站口径尚待赛前官方报告确认。最近一份完整名单仍是12月27日对勇士的赛前报告，12月28日勇士战实际出场与库明加肩伤退赛为最新动态。",
+    "source": "ND Horizon掘金战前瞻；CardTracker伤病名单；FantasyBasketball101伤病页；RotoWire库明加与香农动态；12月27日ClutchPoints、SI与TalkBasket勇士战伤病报告；TSN库明加肩伤报道；Reuters勇士战战报；ESPN爱德华兹复出报道；Sportradar掘金战赛程（Ball Arena）",
+    "wolves": [
+      {
+        "injury": "右膝关节镜手术（10月29日）",
+        "name": "爱德华兹",
+        "progress": "恢复进度：ESPN的Shams Charania报道称他已开始场上训练、目标1月中下旬重返比赛；最新伤病汇总仍列他缺阵并延续预计2027年1月18日复出的口径，ND Horizon掘金战前瞻亦确认他缺阵。他上次出场为10月26日，本季只打4场；此前12月16日至17日已参加球队投篮训练。对掘金一战素材未给出新的复出进展。",
+        "returnEta": "预计1月中下旬复出，数据提供方预计1月18日",
+        "status": "out",
+        "updated": "12月28日掘金战前瞻与伤病汇总仍列缺阵"
+      },
+      {
+        "injury": "左膝后囊扭伤",
+        "name": "贝兰热",
+        "progress": "恢复进度：他缺席圣诞大战与12月28日勇士战；12月16日球队宣布7至10天后复查，现已进入复查窗口，但素材未明示复查结果与对掘金状态变化。",
+        "returnEta": "待复查后确定",
+        "status": "out",
+        "updated": "12月27日名单列缺阵，12月28日未出场"
+      },
+      {
+        "injury": "右脚踝扭伤",
+        "name": "海兰德",
+        "progress": "恢复进度：他缺席圣诞大战与12月28日勇士战。此前他缺阵后对雄鹿复出得到16分3篮板1助攻，随后再次进入伤病名单。数据站曾给出12月28日预计复出日期，该日期与掘金战美国日期重合，但素材未明示对掘金的正式分级，现暂按最近报告列缺阵。",
+        "returnEta": "待赛前报告确认（数据站曾预计12月28日美国日期复出）",
+        "status": "out",
+        "updated": "12月27日名单列缺阵，12月28日未出场"
+      },
+      {
+        "injury": "左手腕挫伤",
+        "name": "香农",
+        "progress": "恢复进度：他缺席圣诞大战与12月28日勇士战；此前因左手腕挫伤缺阵四场后对太阳复出，随后对雄鹿再次进入非激活名单。CardTracker最新汇总仍列他缺阵、预计12月28日美国日期复出，该日期与掘金战重合，但正式分级尚待赛前报告确认，现暂按最近报告列缺阵。",
+        "returnEta": "待赛前报告确认（CardTracker预计12月28日美国日期复出）",
+        "status": "out",
+        "updated": "CardTracker12月26日更新列缺阵，12月28日未出场"
+      },
+      {
+        "injury": "右腿筋拉伤/酸痛",
+        "name": "克拉克",
+        "progress": "恢复进度：他圣诞大战首发出战16分钟后因右腿筋酸痛退出且未再回归，随后缺席12月28日勇士战。素材未明示伤情严重程度、检查结果与对掘金状态变化。",
+        "returnEta": "待定",
+        "status": "out",
+        "updated": "12月27日名单列缺阵，12月28日未出场"
+      },
+      {
+        "injury": "右脚跟腱伤病管理",
+        "name": "迪文琴佐",
+        "progress": "恢复进度：他圣诞大战跟腱撕裂八个月后复出，出战24分钟；随后因伤病管理缺席12月28日勇士战，报道称这是背靠背客场的前一场休战。素材未明示12月29日对掘金是否出战，现暂按出战成疑列示，不把推测写成确认。",
+        "returnEta": "对掘金待赛前报告确认",
+        "status": "questionable",
+        "updated": "12月28日因伤病管理缺席勇士战"
+      },
+      {
+        "injury": "右肩受伤（另有右脚/脚跟伤病管理）",
+        "name": "库明加",
+        "progress": "恢复进度：他此前因右脚问题缺席圣诞大战，12月28日重返金州首发，上半场得到11分，第三节初撞到桑托斯后右肩受伤退赛并被宣布该场不再回归；赛后手臂以吊带固定，周一接受MRI检查。CardTracker最新汇总将他列为GTD并预计12月28日美国日期复出，但素材未给出肩伤检查结果及对掘金的官方分级，现暂按出战成疑列示。",
+        "returnEta": "对掘金待赛前报告确认（CardTracker列GTD、预计12月28日美国日期复出）",
+        "status": "questionable",
+        "updated": "12月28日勇士战第三节肩伤退赛，待MRI结果；CardTracker列GTD"
+      }
+    ]
   },
-  {
-   "date": "2026-12-26",
-   "opponent": "雷霆",
-   "result": "负",
-   "score": "107-114",
-   "tag": "圣诞大战",
-   "time": "",
-   "venue": "主场",
-   "winProb": 64.2,
-   "winProbSource": "ESPN数据模型（新浪体育12月25日转述）"
-  },
-  {
-   "date": "2026-12-28",
-   "opponent": "勇士",
-   "result": "负",
-   "score": "104-105",
-   "tag": "",
-   "time": "",
-   "venue": "客场",
-   "winProb": 69.8,
-   "winProbSource": "ESPN Matchup Predictor"
-  },
-  {
-   "date": "2026-12-29",
-   "opponent": "掘金",
-   "result": "",
-   "score": "",
-   "tag": "",
-   "time": "11:30",
-   "venue": "客场",
-   "winProb": 64,
-   "winProbSource": "ESPN Matchup Predictor"
-  },
-  {
-   "date": "2027-01-01",
-   "opponent": "掘金",
-   "result": "",
-   "score": "",
-   "tag": "",
-   "time": "05:00",
-   "venue": "主场",
-   "winProb": 74.1,
-   "winProbSource": "ESPN Matchup Predictor"
-  },
-  {
-   "date": "2027-01-03",
-   "opponent": "步行者",
-   "result": "",
-   "score": "",
-   "tag": "",
-   "time": "08:00",
-   "venue": "客场",
-   "winProb": 0,
-   "winProbSource": ""
-  },
-  {
-   "date": "2027-01-04",
-   "opponent": "马刺",
-   "result": "",
-   "score": "",
-   "tag": "",
-   "time": "08:00",
-   "venue": "主场",
-   "winProb": 0,
-   "winProbSource": ""
-  },
-  {
-   "date": "2027-01-06",
-   "opponent": "火箭",
-   "result": "",
-   "score": "",
-   "tag": "",
-   "time": "09:00",
-   "venue": "客场",
-   "winProb": 0,
-   "winProbSource": ""
-  }
- ],
- "injury": {
-  "nextGameLabel": "下一场：12月29日 11:30 客场 vs 掘金 · Ball Arena（北京时间）",
-  "note": "状态以赛前最新伤病报告为准。本轮素材未检出掘金伤员名单，故对手一栏留空、不编造；森林狼方面爱德华兹、贝兰热、海兰德、香农与克拉克按最近报告列缺阵，迪文琴佐与库明加对掘金状态待赛前确认，库明加数据站GTD口径与MRI待出结果并存。下一场为12月29日11:30客战掘金，地点Ball Arena。",
-  "opponent": [],
-  "opponentTeam": "掘金",
-  "reportUpdated": "伤病报告更新：本轮素材仍未检出森林狼对掘金一战双方最新官方伤病报告；ND Horizon掘金战前瞻称正式分析等比赛日美东时间下午5点伤病报告，并确认爱德华兹因膝部手术缺阵。CardTracker最新汇总将库明加列为GTD、预计12月28日（美国日期）复出，香农仍列缺阵但预计同日复出；这些数据站口径尚待赛前官方报告确认。最近一份完整名单仍是12月27日对勇士的赛前报告，12月28日勇士战实际出场与库明加肩伤退赛为最新动态。",
-  "source": "ND Horizon掘金战前瞻；CardTracker伤病名单；FantasyBasketball101伤病页；RotoWire库明加与香农动态；12月27日ClutchPoints、SI与TalkBasket勇士战伤病报告；TSN库明加肩伤报道；Reuters勇士战战报；ESPN爱德华兹复出报道；Sportradar掘金战赛程（Ball Arena）",
-  "wolves": [
-   {
-    "injury": "右膝关节镜手术（10月29日）",
-    "name": "爱德华兹",
-    "progress": "恢复进度：ESPN的Shams Charania报道称他已开始场上训练、目标1月中下旬重返比赛；最新伤病汇总仍列他缺阵并延续预计2027年1月18日复出的口径，ND Horizon掘金战前瞻亦确认他缺阵。他上次出场为10月26日，本季只打4场；此前12月16日至17日已参加球队投篮训练。对掘金一战素材未给出新的复出进展。",
-    "returnEta": "预计1月中下旬复出，数据提供方预计1月18日",
-    "status": "out",
-    "updated": "12月28日掘金战前瞻与伤病汇总仍列缺阵"
-   },
-   {
-    "injury": "左膝后囊扭伤",
-    "name": "贝兰热",
-    "progress": "恢复进度：他缺席圣诞大战与12月28日勇士战；12月16日球队宣布7至10天后复查，现已进入复查窗口，但素材未明示复查结果与对掘金状态变化。",
-    "returnEta": "待复查后确定",
-    "status": "out",
-    "updated": "12月27日名单列缺阵，12月28日未出场"
-   },
-   {
-    "injury": "右脚踝扭伤",
-    "name": "海兰德",
-    "progress": "恢复进度：他缺席圣诞大战与12月28日勇士战。此前他缺阵后对雄鹿复出得到16分3篮板1助攻，随后再次进入伤病名单。数据站曾给出12月28日预计复出日期，该日期与掘金战美国日期重合，但素材未明示对掘金的正式分级，现暂按最近报告列缺阵。",
-    "returnEta": "待赛前报告确认（数据站曾预计12月28日美国日期复出）",
-    "status": "out",
-    "updated": "12月27日名单列缺阵，12月28日未出场"
-   },
-   {
-    "injury": "左手腕挫伤",
-    "name": "香农",
-    "progress": "恢复进度：他缺席圣诞大战与12月28日勇士战；此前因左手腕挫伤缺阵四场后对太阳复出，随后对雄鹿再次进入非激活名单。CardTracker最新汇总仍列他缺阵、预计12月28日美国日期复出，该日期与掘金战重合，但正式分级尚待赛前报告确认，现暂按最近报告列缺阵。",
-    "returnEta": "待赛前报告确认（CardTracker预计12月28日美国日期复出）",
-    "status": "out",
-    "updated": "CardTracker12月26日更新列缺阵，12月28日未出场"
-   },
-   {
-    "injury": "右腿筋拉伤/酸痛",
-    "name": "克拉克",
-    "progress": "恢复进度：他圣诞大战首发出战16分钟后因右腿筋酸痛退出且未再回归，随后缺席12月28日勇士战。素材未明示伤情严重程度、检查结果与对掘金状态变化。",
-    "returnEta": "待定",
-    "status": "out",
-    "updated": "12月27日名单列缺阵，12月28日未出场"
-   },
-   {
-    "injury": "右脚跟腱伤病管理",
-    "name": "迪文琴佐",
-    "progress": "恢复进度：他圣诞大战跟腱撕裂八个月后复出，出战24分钟；随后因伤病管理缺席12月28日勇士战，报道称这是背靠背客场的前一场休战。素材未明示12月29日对掘金是否出战，现暂按出战成疑列示，不把推测写成确认。",
-    "returnEta": "对掘金待赛前报告确认",
-    "status": "questionable",
-    "updated": "12月28日因伤病管理缺席勇士战"
-   },
-   {
-    "injury": "右肩受伤（另有右脚/脚跟伤病管理）",
-    "name": "库明加",
-    "progress": "恢复进度：他此前因右脚问题缺席圣诞大战，12月28日重返金州首发，上半场得到11分，第三节初撞到桑托斯后右肩受伤退赛并被宣布该场不再回归；赛后手臂以吊带固定，周一接受MRI检查。CardTracker最新汇总将他列为GTD并预计12月28日美国日期复出，但素材未给出肩伤检查结果及对掘金的官方分级，现暂按出战成疑列示。",
-    "returnEta": "对掘金待赛前报告确认（CardTracker列GTD、预计12月28日美国日期复出）",
-    "status": "questionable",
-    "updated": "12月28日勇士战第三节肩伤退赛，待MRI结果；CardTracker列GTD"
-   }
-  ]
- },
- "court": [
-  {
-   "body": "字幕总结：Locked On Warriors北京时间12月28日13:01发布赛后节目（自动字幕en-orig）。主持人称多森姆末段三分让森林狼领先4分时以为比赛已经结束，库里当时投篮起跳不足；随后伦德伯格底角三分、封盖三球、反击造犯规两罚反超，最后抢板后传球失误险些葬送胜利。节目开场曾口误比分并在字幕中当场更正为勇士105-104，该终场比分已由Reuters与AP双源核对一致。",
-   "date": "2026-12-28",
-   "heat": "播放3259、点赞103、评论19（yt-dlp元数据口径，2026-12-28扫描时）",
-   "kind": "赛后复盘",
-   "recordedLabel": "",
-   "source": "YouTube · Locked On Warriors",
-   "sourceUrl": "https://www.youtube.com/watch?v=S4qWvyrAU3Y",
-   "tag": "三球",
-   "title": "Locked On勇士视角复盘：多森姆三分后以为比赛结束，伦德伯格封盖三球救回胜利"
-  },
-  {
-   "body": "视频文案总结：NBA官方北京时间12月28日12:15发布全场集锦，简介明示勇士105-104击败森林狼，伦德伯格28分11篮板4助攻、库里23分8篮板5记三分，麦克丹尼尔斯22分5篮板4助攻，森林狼战绩变为21胜12负；该比分与ESPN口径box score及四节16-33、32-22、31-20、25-30交叉一致。三球全场15分5篮板6助攻，末节一度命中远投并助攻麦克丹尼尔斯，球队领先到101-95；最后56秒多森姆三分让森林狼104-100领先，但伦德伯格先中三分、随后封盖三球上篮并在25.5秒造三球投篮犯规两罚反超，多森姆最后抢断后的压哨远投未中。戈贝尔17分15篮板。",
-   "date": "2026-12-28",
-   "heat": "播放2724、点赞103、评论19（yt-dlp元数据口径，2026-12-28扫描时）",
-   "kind": "赛后集锦",
-   "recordedLabel": "补扫 · 实际补扫于12月28日 12:23",
-   "source": "YouTube · NBA（官方）",
-   "sourceUrl": "https://www.youtube.com/watch?v=ho7P1UOvl8E",
-   "tag": "三球",
-   "title": "三球15分6助攻末节被封盖又犯规，森林狼104-105一分惜败勇士"
-  },
-  {
-   "body": "字幕总结：NBC Sports Bay Area北京时间12月28日12:46发布Warriors Postgame Live片段（自动字幕en-orig），克里斯·穆林与胡安·托斯卡诺-安德森点评。穆林称勇士首节33-16领先后二三节被森林狼63-42压制、末节30-25险胜，最后5分钟每个回合都关键；演播室回看决胜段时特别提到三球单脚出手的远投、伦德伯格底角三分与封盖三球，以及最后传球失误给多森姆留下的绝杀机会。",
-   "date": "2026-12-28",
-   "heat": "播放1562、点赞39、评论4（yt-dlp元数据口径，2026-12-28扫描时）",
-   "kind": "赛后点评",
-   "recordedLabel": "",
-   "source": "YouTube · NBC Sports Bay Area & California",
-   "sourceUrl": "https://www.youtube.com/watch?v=pWzJHcuuKxo",
-   "tag": "三球",
-   "title": "勇士赛后演播室点评三球单脚远投：穆林称末段每个回合都是关键球"
-  },
-  {
-   "body": "视频文案总结：Locked On Wolves北京时间12月28日11:02发布赛后直播回放（直播回放暂无字幕，只依据简介文案，未编造原话）。简介称伦德伯格末节独得16分、全场28分，勇士105-104险胜；麦克丹尼尔斯22分，戈贝尔连续第五场两双，但森林狼20次失误、三球与多森姆末段挣扎，未能克服爱德华兹、迪文琴佐、贝兰热、海兰德与香农缺阵的影响。节目还展望了明日客战掘金。终场比分经Reuters与AP/TSN战报双源核对一致。",
-   "date": "2026-12-28",
-   "heat": "播放355、点赞13、评论12（yt-dlp元数据口径，2026-12-28扫描时）",
-   "kind": "赛后复盘",
-   "recordedLabel": "",
-   "source": "YouTube · Locked On Wolves",
-   "sourceUrl": "https://www.youtube.com/watch?v=_OOntD6MKiI",
-   "tag": "三球",
-   "title": "Locked On赛后直播复盘：三球与多森姆末段挣扎，20次失误葬送一分惜败"
-  },
-  {
-   "body": "字幕总结：Chaz NBA北京时间12月28日12:16发布决胜回合片段（自动字幕en-orig）。字幕显示伦德伯格三分把分差追到1分，随后三球突破上篮被防下，伦德伯格冲抢造犯规两罚让勇士反超；最后三球持球、多森姆三分未果，伦德伯格抢下篮板却传球失误，多森姆抢断后中场附近出手未中。解说称伦德伯格末节15分、全场28分11篮板，并调侃他差点把胜利送走、自己也说“我的错”，科尔在场边擦汗。终场105-104已由NBA官方简介与ESPN口径box score双源核对。",
-   "date": "2026-12-28",
-   "heat": "播放197、点赞19、评论2（yt-dlp元数据口径，2026-12-28扫描时）",
-   "kind": "决胜回合",
-   "recordedLabel": "补扫 · 实际补扫于12月28日 12:23",
-   "source": "YouTube · Chaz NBA",
-   "sourceUrl": "https://www.youtube.com/watch?v=1aGxg8SU6HU",
-   "tag": "三球",
-   "title": "字幕看决胜分钟：伦德伯格三分+封盖三球+两罚反超，科尔擦汗庆幸逃过一劫"
-  },
-  {
-   "body": "球迷热议：虎扑战报称森林狼最后50秒仍领先4分，随后伦德伯格投进三分、大帽三球并两罚全中反超1分；森林狼最后一攻多森姆两投绝杀不中。球队遭遇两连败，近6场1胜5负，唯一胜场是对雄鹿。评论区有球迷直言三球打得太随意、输球很大原因是他，也有球迷继续讨论残阵轮换。",
-   "date": "2026-12-28",
-   "heat": "推荐21、评论61",
-   "kind": "球迷热议",
-   "recordedLabel": "",
-   "source": "虎扑篮球资讯（来源标注X）",
-   "sourceUrl": "https://bbs.hupu.com/644983304.html",
-   "tag": "三球",
-   "title": "三球最后50秒被封盖，森林狼领先4分遭逆转、近6场仅1胜5负"
-  },
-  {
-   "body": "球员数据总结：三球客战勇士出战32分钟，得到15分6助攻5篮板，投篮16投6中、三分6投2中。森林狼最终104-105一分惜败，终场比分经NBA官方集锦简介与Reuters、AP战报双源核对一致。",
-   "date": "2026-12-28",
-   "heat": "",
-   "kind": "球员数据",
-   "recordedLabel": "",
-   "source": "Knup球员表现页",
-   "sourceUrl": "https://knup.com/sports/nba/player-news/performance/lamelo-ball-performance-12-27-2026-737868/",
-   "tag": "三球",
-   "title": "三球32分钟15分6助攻5篮板，投篮16中6难救残阵森林狼"
-  },
-  {
-   "body": "比赛细节总结：森林狼首节16-33落后，第二节32-22追分，半场48-55落后；库里半场15分，库明加11分，麦克丹尼尔斯9分，三球上半场只有5分。第三节戈贝尔与麦克丹尼尔斯带队反超，三球节末连进两球，森林狼79-75领先进入末节；库明加在第三节初肩部受伤退赛，终场森林狼104-105落败。",
-   "date": "2026-12-28",
-   "heat": "",
-   "kind": "比赛复盘",
-   "recordedLabel": "",
-   "source": "TTPlus体育战报",
-   "sourceUrl": "https://resource.ttplus.cn/publish/app/data/2026/12/28/754929/share1.html",
-   "tag": "三球",
-   "title": "三球上半场仅5分第三节回暖，库明加半场11分后肩伤退赛"
-  },
-  {
-   "body": "比赛细节总结：中文逐回合战报称，森林狼缺少爱德华兹、迪文琴佐、海兰德、香农、贝兰热与克拉克，首发为三球、多森姆、麦克丹尼尔斯、库明加与戈贝尔。首节三球、麦克丹尼尔斯合砍5分后，森林狼4分多钟不得分，被勇士打出14-0，首节16-33落后；终场104-105惜败。",
-   "date": "2026-12-28",
-   "heat": "",
-   "kind": "比赛复盘",
-   "recordedLabel": "",
-   "source": "中文体育战报（wangssgh）",
-   "sourceUrl": "https://www.wangssgh.com/news/LF8211T20529AUVU?id=LF8211T20529AUVU",
-   "tag": "三球",
-   "title": "三球与麦克丹尼尔斯开局合砍5分后森林狼断电，首节一度落后19分"
-  },
-  {
-   "body": "视频文案总结：NBA官方集锦简介写明勇士105-104击败森林狼，伦德伯格28分11篮板4助攻，库里23分8篮板并投进5记三分，麦克丹尼尔斯22分5篮板4助攻。勇士战绩升至16胜16负，森林狼降至21胜12负。素材只有标题与简介，未冒充完整字幕内容。",
-   "date": "2026-12-28",
-   "heat": "",
-   "kind": "视频集锦",
-   "recordedLabel": "",
-   "source": "YouTube NBA官方集锦",
-   "sourceUrl": "https://www.youtube.com/watch?v=dTPN7DBZKiA",
-   "tag": "三球",
-   "title": "三球决胜分钟集锦：官方放出最后2分25秒，麦克丹尼尔斯22分领衔森林狼"
-  },
-  {
-   "body": "比赛复盘：中文战报记录三球开局漂移投篮命中、为森林狼先攻下2分，但首节结束球队以16比33落后17分；半场48比55落后，第三节戈贝尔连续得分并接三球助攻上篮，森林狼反超后以79比75进入末节，最终104-105落败。森林狼方面麦克丹尼尔斯22分、戈贝尔15个篮板、三球6次助攻；勇士伦德伯格28分11篮板4助攻，库里23分8篮板，库明加伤退。",
-   "date": "2026-12-28",
-   "heat": "",
-   "kind": "比赛复盘",
-   "recordedLabel": "",
-   "source": "NBA直播吧中文战报",
-   "sourceUrl": "https://nba.fifaworldcup2026-cntv.com/news/72682.html",
-   "tag": "三球",
-   "title": "三球漂移投篮先攻下2分后森林狼首节断电，戈贝尔15篮板仍104-105惜败勇士"
-  },
-  {
-   "body": "比赛名单：虎扑12月28日讯，森林狼当日9点30分客场对阵勇士，首发为三球、多森姆、库明加、麦克丹尼尔斯与戈贝尔。库明加由此重返金州并进入先发阵容。",
-   "date": "2026-12-28",
-   "heat": "",
-   "kind": "首发名单",
-   "recordedLabel": "",
-   "source": "虎扑社区流言板",
-   "sourceUrl": "https://bbs.hupu.com/644977340.html",
-   "tag": "三球",
-   "title": "三球领衔首发客战勇士：多森姆、库明加、麦克丹尼尔斯与戈贝尔同列先发"
-  },
-  {
-   "body": "视频文案总结：USA Today赛后报道，库里末节抢篮板落地时右膝过伸，一度回更衣室，科尔赛后确认伤情并表示他不会随队前往菲尼克斯打明日背靠背；他最后50.4秒重新登场，牵制防守让波杰姆斯基找到伦德伯格命中追分三分，随后伦德伯格封盖三球上篮并两罚反超。库里全场23分8篮板。终场105-104经Reuters与AP/TSN双源核对。本条只依据报道文案。",
-   "date": "2026-12-28",
-   "heat": "",
-   "kind": "赛后伤情",
-   "recordedLabel": "",
-   "source": "USA Today",
-   "sourceUrl": "https://www.usatoday.com/story/sports/nba/warriors/2026/12/28/steph-curry-injury-update-knee-hyperextension/93392940007/",
-   "tag": "三球",
-   "title": "库里右膝过伸不随队去菲尼克斯，末节带伤回来牵制出伦德伯格三分"
-  },
-  {
-   "body": "采访原话总结：NBC Sports Bay Area北京时间12月28日13:19发布科尔赛后采访（自动字幕en-orig）。科尔说库里回更衣室后自己坐到他面前、无需劝说便重新上场；右膝为过伸伤，将做MRI且不随队去菲尼克斯。谈到伦德伯格决胜三分，科尔称原战术是给库里制造机会，森林狼过度扑向库里，波杰姆斯基闪出接球后防线轮转已乱，才漏出底角空位。终场105-104经Reuters与AP双源核对。",
-   "date": "2026-12-28",
-   "heat": "播放2044、点赞46、评论16（yt-dlp元数据口径，2026-12-28扫描时）",
-   "kind": "赛后采访",
-   "recordedLabel": "",
-   "source": "YouTube · NBC Sports Bay Area & California",
-   "sourceUrl": "https://www.youtube.com/watch?v=8hRKoiiuVQw",
-   "tag": "",
-   "title": "科尔赛后原话：库里右膝过伸将做MRI，决胜三分是森林狼重兵扑库里漏出的机会"
-  },
-  {
-   "body": "采访原话总结：NBC Sports Bay Area北京时间12月28日12:40发布追梦格林赛后采访（自动字幕en-orig）。追梦称开局主动借库里挡拆冲击戈贝尔，是为了进攻并减少自己不投篮导致的失误；他提到多森姆此前手感不佳却命中超远三分反超，勇士靠韧性咬住。谈到转换，他称森林狼是联盟转换得分最强的球队之一，此役勇士快攻24-9占优很关键。",
-   "date": "2026-12-28",
-   "heat": "播放806、点赞18、评论2（yt-dlp元数据口径，2026-12-28扫描时）",
-   "kind": "赛后采访",
-   "recordedLabel": "",
-   "source": "YouTube · NBC Sports Bay Area & California",
-   "sourceUrl": "https://www.youtube.com/watch?v=E6vT236movQ",
-   "tag": "戈贝尔",
-   "title": "追梦赛后谈打戈贝尔与转换战：森林狼本是转换第一的球队，勇士24-9占优"
-  },
-  {
-   "body": "字幕总结：森林狼官方北京时间12月28日09:09发布芬奇赛前采访（自动字幕en-orig）。芬奇说圣诞战迪文琴佐登场前他拉住对方说“我爱你”，希望他享受比赛、打得自由；迪文琴佐的领导力与防守细节是球队的连接组织。今晚他因负荷管理缺席，芬奇明确复出是持续过程，圣诞战其实打得比理想多一点，球队已为全明星前这段排了相当严格的出场计划。谈伤病潮，芬奇称主力分钟越打越长、越暴露于伤病，强度与锐度自然会降，自己必须拉长轮换；克拉克等人的反复受伤很独特。对勇士最大担忧是库里，不只是投篮，而是他扭曲防守、为自己和队友制造轻松得分，伦德博格也已成勇士X因素。",
-   "date": "2026-12-28",
-   "heat": "播放334、点赞12、评论2（yt-dlp元数据口径，2026-12-28扫描时）",
-   "kind": "赛前采访",
-   "recordedLabel": "补扫 · 实际补扫于12月28日 10:35",
-   "source": "YouTube · Minnesota Timberwolves（官方）",
-   "sourceUrl": "https://www.youtube.com/watch?v=k5_gHzvb0Nc",
-   "tag": "迪文琴佐",
-   "title": "芬奇官方赛前采访：迪文琴佐全明星前有严格负荷计划，今晚最大担忧仍是库里"
-  },
-  {
-   "body": "字幕总结：NBC Sports Bay Area北京时间12月28日08:38发布勇士主帅科尔赛前采访（自动字幕en-orig）。科尔明确不会把追梦格林移出首发，称格林与库里同场时状态最好、仍是勇士最佳防守者，全队低迷不能只怪他，关键是收紧防守、减少给森林狼的轻松得分。库里计划今晚出战，明日背靠背是否打要赛后与队医再商量，他本人希望最终能打背靠背。谈到伤兵满营的森林狼第二阵容，科尔称这支球队组建得很合理、运动能力强，戈贝尔在后面兜底让外线敢于上压迫、制造失误并打出转换，阵容深度与执教都很好。",
-   "date": "2026-12-28",
-   "heat": "播放98、点赞5、评论4（yt-dlp元数据口径，2026-12-28扫描时）",
-   "kind": "赛前采访",
-   "recordedLabel": "",
-   "source": "YouTube · NBC Sports Bay Area & California",
-   "sourceUrl": "https://www.youtube.com/watch?v=hiM-DPdjchQ",
-   "tag": "戈贝尔",
-   "title": "科尔赛前盛赞残阵森林狼：戈贝尔兜底让外线敢压迫，库里今晚出战、明日背靠背再定"
-  },
-  {
-   "body": "字幕总结：森林狼官方北京时间12月28日12:21发布戈贝尔集锦（自动字幕en-orig）。字幕显示他多次在篮下接库明加、三球与麦克丹尼尔斯的传球得分，包括三球突破后与他的配合、补篮打成2+1，以及三球上篮不中后他点抢补进；解说称他篮板与得分存在感都很强。他全场17分并连续第五场两双，终场104-105经Reuters与AP/TSN双源核对。",
-   "date": "2026-12-28",
-   "heat": "播放52、点赞5、评论6（yt-dlp元数据口径，2026-12-28扫描时）",
-   "kind": "球员集锦",
-   "recordedLabel": "",
-   "source": "YouTube · Minnesota Timberwolves（官方）",
-   "sourceUrl": "https://www.youtube.com/watch?v=vzpbmnOCjwI",
-   "tag": "戈贝尔",
-   "title": "戈贝尔官方集锦：连续两双坐镇内线，三球多次喂球到篮下"
-  },
-  {
-   "body": "字幕总结：Locked On Wolves Hit北京时间12月28日08:54发布（自动字幕en-orig）。主持人Colton Pool称迪文琴佐跟腱伤后首战只打24分钟、得到13分且三分9投4中，球队没有一上来就给他30多分钟是正确做法；森林狼此战三分34投15中、命中率44%，明显好于此前三场联盟倒数的29.9%。问题仍在两端：一是又让对方头牌亚历山大砍下38分，二是伤病不断——库明加因右脚缺席圣诞战，顶替首发的克拉克只打16分钟又因腿筋伤退场。节目称爱德华兹据报目标在两到四周内、月底前后回归，但在他回来前球队始终缺人，很难判断完整阵容的真实上限。",
-   "date": "2026-12-28",
-   "heat": "播放3（yt-dlp元数据口径，2026-12-28扫描时，刚发布）",
-   "kind": "赛后复盘",
-   "recordedLabel": "补扫 · 实际补扫于12月28日 10:35",
-   "source": "YouTube · Locked On Wolves - Hit",
-   "sourceUrl": "https://www.youtube.com/watch?v=KP0Vz9FzYpA",
-   "tag": "迪文琴佐",
-   "title": "Locked On复盘圣诞战：迪文琴佐回归让三分回暖，但伤病潮让森林狼上限仍看不清"
-  },
-  {
-   "body": "字幕总结：森林狼官方北京时间12月28日12:16发布麦克丹尼尔斯集锦（自动字幕en-orig）。字幕里他先接多森姆传球命中三分，又在转换中强打、接库明加分球双手暴扣，半场前转身后仰追平比分，下半场错位单打库里反手上篮，并再中三分与底线切入得分，末段上篮曾帮森林狼91-90反超。他全场22分5篮板4助攻、18投10中，是森林狼本场最高分；终场104-105已双源核对。",
-   "date": "2026-12-28",
-   "heat": "播放3、点赞1、评论1（yt-dlp元数据口径，2026-12-28扫描时，刚发布）",
-   "kind": "球员集锦",
-   "recordedLabel": "补扫 · 实际补扫于12月28日 12:23",
-   "source": "YouTube · Minnesota Timberwolves（官方）",
-   "sourceUrl": "https://www.youtube.com/watch?v=APwQ0m_AjP4",
-   "tag": "麦克丹尼尔斯",
-   "title": "麦克丹尼尔斯官方集锦：22分领衔残阵，三分、快攻与错位打库里全都有"
-  }
- ],
- "offcourt": [
-  {
-   "body": "字幕总结：NotYourAverageFlight北京时间12月28日06:57发布圣诞大战反应视频（自动字幕en-orig）。他开场点名爱德华兹、麦克丹尼尔斯、戈贝尔与三球，看集锦时对迪文琴佐复出感到意外，末节一度追问三球去哪了，随后三球在最后阶段命中关键球引他大喊。结尾他复盘数据：麦克丹尼尔斯22分、戈贝尔10分13篮板、多森姆18分7篮板、三球21分6篮板4助攻、迪文琴佐复出首战13分，认为森林狼输在亚历山大与麦凯恩的爆发。",
-   "date": "2026-12-28",
-   "heat": "播放6887、点赞454、评论51（yt-dlp元数据口径，2026-12-28扫描时）",
-   "kind": "球迷反应视频",
-   "recordedLabel": "",
-   "source": "YouTube · NotYourAverageFlight",
-   "sourceUrl": "https://www.youtube.com/watch?v=KOKKdsm5RPw",
-   "tag": "三球",
-   "title": "Flight补看圣诞大战反应视频走热：末节追问三球去哪了，复盘三球21分6篮板4助攻"
-  },
-  {
-   "body": "球迷热议：中文文字直播的评论记录里，有球迷感叹森林狼残阵“连埃文斯都用上了”，也有人留言“狼三疯也来了”并调侃到底谁疯；直播文字还多次记录三球走右手启动、绕掩护突破的回合，呈现球迷边看边议的氛围。素材未明示点赞或评论总量。",
-   "date": "2026-12-28",
-   "heat": "",
-   "kind": "球迷热议",
-   "recordedLabel": "",
-   "source": "蜘蛛直播中文文字直播评论区",
-   "sourceUrl": "https://www.sz-sensmation.com/lancollection/nba/260.html",
-   "tag": "三球",
-   "title": "三球勇士战引中文球迷热议：残阵连埃文斯都用上了，评论区喊狼三疯"
-  },
-  {
-   "body": "视频文案总结：ClutchPoints经Yardbarker转载报道，一段三球玩GTA6的片段在TikTok流出后被Kyle Ingram转到X，画面里他在游戏中的车一路撞上东西。文章调侃三球在黄蜂时期就以开车 erratic 出名，这次游戏驾驶和现实如出一辙；同时也说好在他在球场上的视野和方向感比方向盘后好得多，爱德华兹缺阵期间他撑起了球队。本条只依据报道文案与转帖说明，未编造画面细节。",
-   "date": "2026-12-28",
-   "heat": "",
-   "kind": "场外花絮",
-   "recordedLabel": "",
-   "source": "ClutchPoints（Yardbarker转载）· TikTok @tmaccc17 / X @SnapshotKyle",
-   "sourceUrl": "https://www.yardbarker.com/nba/articles/lamelo_balls_gta6_driving_clip_is_exactly_what_you_would_expect/s1_17113_44766448",
-   "tag": "三球",
-   "title": "三球玩GTA6开车片段走红：游戏里也一路撞，球迷调侃和现实一模一样"
-  },
-  {
-   "body": "采访原话总结：PresserWire最新更新的三球采访笔记收录芬奇谈话，芬奇提到有人在三球回归后仍在过度思考、试图平衡角色，并说：“我们也需要三球为这些家伙创造一些机会。”页面同时列出三球12月27日美国日期对勇士出场32分钟，得到15分5篮板6助攻，三分6中2。",
-   "date": "2026-12-28",
-   "heat": "",
-   "kind": "采访原话",
-   "recordedLabel": "补扫 · 实际补扫于12月28日 16:53",
-   "source": "PresserWire采访笔记",
-   "sourceUrl": "https://presserwire.com/nba/p/lamelo-ball",
-   "tag": "三球",
-   "title": "三球角色引芬奇提醒：需要三球也为队友创造机会"
-  },
-  {
-   "body": "字幕总结：Chaz NBA北京时间12月28日10:48发布场边花絮（自动字幕en-orig），播放已过万。字幕解说提到戈贝尔本季罚球命中率起伏、罚球偏短，镜头里巴特勒在场边调侃；另一段伦德伯格在罚球回合后模仿库明加的动作，解说称两人整场一直有来有回、此前还互相抢断过，ClutchPoints也报道了这次模仿造犯规的场面。本条只依据字幕与报道文案，不编造原话。",
-   "date": "2026-12-28",
-   "heat": "播放13903、点赞271、评论50（yt-dlp元数据口径，2026-12-28扫描时）",
-   "kind": "场外花絮",
-   "recordedLabel": "补扫 · 实际补扫于12月28日 12:23",
-   "source": "YouTube · Chaz NBA",
-   "sourceUrl": "https://www.youtube.com/watch?v=WAQSP9ccy6c",
-   "tag": "库明加",
-   "title": "伦德伯格模仿库明加造犯规动作走热，巴特勒场边调侃戈贝尔罚球"
-  },
-  {
-   "body": "视频文案总结：勇士赛后视频文案引述追梦对伦德伯格说“Way to take over the game”；伦德伯格被问是否想要决胜球时表示自己想拿球，但可能还要等几年，球到手时会准备好。视频标题还记录他防守追梦时调侃对方“He's old as hell”。",
-   "date": "2026-12-28",
-   "heat": "",
-   "kind": "采访花絮",
-   "recordedLabel": "补扫 · 实际补扫于12月28日 16:53",
-   "source": "YouTube勇士赛后视频",
-   "sourceUrl": "https://www.youtube.com/watch?v=bGWkQl0zWeM",
-   "tag": "伦德伯格",
-   "title": "伦德伯格赛后调侃追梦老得不行，称关键球来时自己会准备好"
-  },
-  {
-   "body": "视频文案总结：Heavy报道称，库明加第三节初在勇士替补席前撞上桑托斯后倒地捂肩，前队友追梦格林上前把他扶起，他随后在疼痛中走向更衣室；旧金山纪事报记者Luca Evans现场记录了这一幕。森林狼官方随后宣布库明加右肩受伤、本场不再回归，严重程度与复出时间均未公布。本条只依据报道文案。",
-   "date": "2026-12-28",
-   "heat": "",
-   "kind": "场外花絮",
-   "recordedLabel": "补扫 · 实际补扫于12月28日 12:23",
-   "source": "Heavy",
-   "sourceUrl": "https://heavy.com/sports/nba/golden-state-warriors/warriors-draymond-green-jonathan-kuminga-injury/",
-   "tag": "库明加",
-   "title": "库明加倒地后追梦格林上前扶起前队友，勇士替补席前一幕引热议"
-  },
-  {
-   "body": "视频文案总结：USA TODAY报道库明加回大通中心一战第三节首回合与桑托斯纠缠后右肩受伤退赛，森林狼宣布他本场不再回归；报道引Andscape记者Marc J. Spears称他赛后吊着手臂离开、周一将做MRI，缺阵时长未定，并提到他赛后去过勇士更衣室。本条只依据报道文案，未编造画面。",
-   "date": "2026-12-28",
-   "heat": "",
-   "kind": "伤情后续",
-   "recordedLabel": "",
-   "source": "USA TODAY（引Andscape记者Marc J. Spears）",
-   "sourceUrl": "https://www.usatoday.com/story/sports/nba/2026/12/27/jonathan-kuminga-injury-timberwolves-golden-state-return/93392444007/",
-   "tag": "库明加",
-   "title": "库明加吊着右臂离场、周一做MRI，赛后还去了勇士更衣室"
-  },
-  {
-   "body": "OnePageSeason赛程页更新称，森林狼将于12月28日美国东部时间22:30客战掘金，由NBC和DAZN MIN播出；页面列出森林狼战绩21胜12负，并称其82场赛程包括41个主场和29场全国转播。",
-   "date": "2026-12-28",
-   "heat": "",
-   "kind": "球迷观赛",
-   "recordedLabel": "补扫 · 实际补扫于12月28日 16:53",
-   "source": "OnePageSeason赛程页",
-   "sourceUrl": "https://onepageseason.com/team/nba-minnesota-timberwolves-16",
-   "tag": "",
-   "title": "森林狼客战掘金转播信息更新：NBC与DAZN-MIN播出，球队21胜12负"
-  },
-  {
-   "body": "视频文案总结：北京时间12月28日森林狼客战勇士赛前，库明加重返大通中心，先与以罗恩·亚当斯为首的勇士教练组成员碰手致意，勇士随后为他播放致敬视频。报道回顾他今年2月被勇士连同希尔德交易至老鹰，休赛期老鹰拒绝执行其球队选项后他成为自由球员，再与森林狼签下两年合同、第二年为球员选项；本季他已为森林狼出战30场，场均14.4分5.6篮板2.6助攻。本条只依据报道文案，未写入比分。",
-   "date": "2026-12-28",
-   "heat": "",
-   "kind": "场外花絮",
-   "recordedLabel": "补扫 · 实际补扫于12月28日 10:35",
-   "source": "企鹅体育（qie.tv）",
-   "sourceUrl": "https://www.qie.tv/news/detail/20260397193401",
-   "tag": "库明加",
-   "title": "欢迎回家：库明加重返大通中心，勇士赛前播放致敬视频"
-  },
-  {
-   "body": "采访原话总结：Ball Facts北京时间12月27日05:20汇总圣诞大战赛后采访（自动字幕en-orig）。雷霆主帅戴格诺特称三球与戈贝尔是很好的搭档，戈贝尔的掩护能把防守者从三球身上带走，而三球有射程、能三级得分又能在优势中传球，多米诺效应正是从掩护开始；他还称三球本季打得非常出色，在爱德华兹缺阵时带队依然成功，配得上很多赞誉。亚历山大则称三球打法自由、无拘无束，防守他必须时刻警惕。",
-   "date": "2026-12-27",
-   "heat": "播放3964、点赞50、评论14（yt-dlp元数据口径，2026-12-27扫描时）",
-   "kind": "赛后采访",
-   "recordedLabel": "",
-   "source": "YouTube · Ball Facts",
-   "sourceUrl": "https://www.youtube.com/watch?v=DrAq4rizmRc",
-   "tag": "三球",
-   "title": "戴格诺特谈三球与戈贝尔搭档：戈贝尔的掩护解锁三球，他配得上很多赞誉"
-  },
-  {
-   "body": "采访原话总结：Yardbarker报道亚历山大谈三球对森林狼进攻的“domino effect”（连锁效应）。报道背景是爱德华兹受伤期间三球接过进攻主导权；他本季25场场均19.2分，有效命中率52.5%，三分命中率37.2%。素材只明示这一核心评价，未给出更长原话。",
-   "date": "2026-12-27",
-   "heat": "",
-   "kind": "采访报道",
-   "recordedLabel": "",
-   "source": "Yardbarker采访报道",
-   "sourceUrl": "https://www.yardbarker.com/nba/articles/shai_gilgeous_alexander_reveals_how_lamelo_ball_has_domino_effect_on_offense/s1_17113_44767241",
-   "tag": "三球",
-   "title": "三球被亚历山大称有连锁效应：爱德华兹缺阵时他接管进攻，25场场均19.2分"
-  },
-  {
-   "body": "采访原话总结：多森姆谈迪文琴佐圣诞复出时说，看到一个为篮球倾注全部心血的人从夏天到休赛期每天与康复斗争、独自苦练，如今重返赛场，感觉很不真实；他认为迪文琴佐带来积极能量，在场上不停沟通并发挥领袖作用，对球队至关重要，没能赢球很遗憾。标题要点还提到他提醒全队面对雷霆众多造犯规高手要打得更聪明、少送对手上罚球线。",
-   "date": "2026-12-27",
-   "heat": "",
-   "kind": "采访",
-   "recordedLabel": "",
-   "source": "蜘蛛直播采访实录",
-   "sourceUrl": "https://m.ryxxsy.com/news/lanqiu/22763.html",
-   "tag": "多森姆",
-   "title": "多森姆赛后采访：迪文琴佐回归感觉不真实，雷霆假摔高手多要打得更聪明"
-  },
-  {
-   "body": "球迷热议：前瞻文章称森林狼近5场输掉4场，球迷圈情绪近乎失控，甚至有人提出涉及两名现任首发的交易设想；文章同时指出戈贝尔与多森姆近期表现有所下滑，但认为完全有机会扭转。文中还引用了球迷12月26日的社交帖文。",
-   "date": "2026-12-27",
-   "heat": "",
-   "kind": "球迷热议",
-   "recordedLabel": "",
-   "source": "BERRY MAG勇士战前瞻",
-   "sourceUrl": "https://beta.berrymag.pp.ua/p/ab759f94-51cc-3f41-b27c-349508f29a73",
-   "tag": "戈贝尔",
-   "title": "球迷热议交易两名首发：近5场输4场后森林狼球迷圈情绪失控，戈贝尔多森姆状态被议"
-  },
-  {
-   "body": "采访原话总结：芬奇将圣诞大战失利首先归因于犯规麻烦，称球队第四节一开始就犯规、再次把对手送上罚球线，并在该节四次对跳投球员犯规；他同时指出麦克丹尼尔斯打得很侵略，却没有获得一次罚球，这一点令人难以置信。",
-   "date": "2026-12-27",
-   "heat": "",
-   "kind": "采访花絮",
-   "recordedLabel": "",
-   "source": "Goalvs英文采访转述",
-   "sourceUrl": "https://goalvs.com/news/3278.html",
-   "tag": "芬奇",
-   "title": "芬奇完整采访英文版：麦克丹尼尔斯打得很侵略，但0罚球简直不可思议"
-  },
-  {
-   "body": "采访原话总结：芬奇称森林狼第四节防不住对手，根源在犯规，球队一开节就犯规失控，还四次对跳投球员犯规，缺乏纪律性；他提到打太阳、湖人时也出现过靠犯规把对手送回比赛的坏习惯。被问到戈贝尔罕见的-24正负值时，芬奇指出球队在禁区多次被断球、手递手配合也被破坏，失误太多并打出不少挫伤士气的回合。标题同时点出麦克丹尼尔斯本场0次罚球。",
-   "date": "2026-12-27",
-   "heat": "",
-   "kind": "采访",
-   "recordedLabel": "",
-   "source": "蜘蛛直播转芬奇赛后采访完整版",
-   "sourceUrl": "https://m.yuhezhuangsh.com/news/lanqiu/22698.html",
-   "tag": "戈贝尔",
-   "title": "芬奇赛后采访中文稿：戈贝尔正负值-24被问及，麦克丹尼尔斯0罚球引热议"
-  },
-  {
-   "body": "The Minnesota Timberwolves News在12月27日球队新闻中称，迪文琴佐已在圣诞大战回归森林狼，并形容他从跟腱撕裂中恢复得非常快；同页亦记录森林狼圣诞大战107-114负于雷霆。",
-   "date": "2026-12-27",
-   "heat": "",
-   "kind": "球队新闻",
-   "recordedLabel": "补扫 · 实际补扫于12月28日 16:53",
-   "source": "The Minnesota Timberwolves News",
-   "sourceUrl": "https://theminnesotatimberwolvesnews.com/news",
-   "tag": "迪文琴佐",
-   "title": "迪文琴佐圣诞回归获球队新闻页欢迎：跟腱撕裂后恢复速度惊人"
-  },
-  {
-   "body": "球队活动总结：Spot On Minnesota转述MPR News称，迪文琴佐为森林狼送上一份意外的圣诞礼物，在右脚跟腱撕裂整整八个月后重返比赛。报道同时提及雷霆凭借亚历山大与麦凯恩的火热后场表现114-107击败森林狼。",
-   "date": "2026-12-27",
-   "heat": "",
-   "kind": "场外故事",
-   "recordedLabel": "",
-   "source": "Spot On Minnesota转MPR News",
-   "sourceUrl": "https://spotonminnesota.com/mn-sports/mn-timberwolves/2820562/donte-divincenzo-rejoins-the.html",
-   "tag": "迪文琴佐",
-   "title": "迪文琴佐圣诞回归被形容为意外礼物：右脚跟腱撕裂整整八个月后重返赛场"
-  },
-  {
-   "body": "采访原话总结：迪文琴佐说准备登场时听到全场欢呼，自己当时都想哭了；经历艰苦训练和黑暗日子后，球迷的爱对他意义非凡。他表示自己其实已经准备好一段时间，过去几周主要做细节微调，有些东西只有真正站上赛场、找回比赛腿脚和节奏后才能打磨；他还称赞医疗团队和球队管理层控制复出节奏做得非常出色。",
-   "date": "2026-12-27",
-   "heat": "",
-   "kind": "采访花絮",
-   "recordedLabel": "",
-   "source": "蜘蛛直播中文采访实录",
-   "sourceUrl": "https://m.ryxxsy.com/news/lanqiu/22750.html",
-   "tag": "迪文琴佐",
-   "title": "迪文琴佐采访实录：塔图姆告诉我最难的已过去，接下来是全新战斗"
-  },
-  {
-   "body": "视频文案总结：NBA官方Instagram北京时间12月26日07:07发布三球入场短片，画面中他穿长款黑色皮草外套、戴带蝴蝶结装饰的黑帽走过球馆通道，迎接个人首场圣诞大战；同日Facebook版标注这是他的首场圣诞大战。该帖点赞与评论热度明显高于一般入场帖。",
-   "date": "2026-12-26",
-   "heat": "点赞71000、评论610（Instagram连接器口径，2026-12-27扫描时）",
-   "kind": "入场花絮",
-   "recordedLabel": "",
-   "source": "Instagram · @nba（NBA官方）",
-   "sourceUrl": "https://www.instagram.com/reel/DhY6w1pxKK0/",
-   "tag": "三球",
-   "title": "三球圣诞首秀入场造型引NBA官方转发：长款黑皮草配礼帽走进标靶中心"
-  }
- ],
- "lastSuccessfulRefreshAt": "2026年12月28日 16:53（北京时间）"
+  "court": [
+    {
+      "body": "视频文案总结：House of Highlights以「THIS ENDING WAS INSANE」发布森林狼对勇士决胜段（字幕抓取遇429，只依据标题文案与已双源核对的比赛进程，未编造原话）。终场勇士105-104森林狼已由Reuters与AP战报交叉一致：多森姆三分后森林狼104-100领先，伦德伯格回敬三分、封盖三球突破并造三球犯规两罚反超，多森姆最后跳投与超远绝杀均未中。",
+      "date": "2026-12-28",
+      "heat": "播放246428、点赞1041、评论133（yt-dlp元数据口径，2026-12-28扫描时）",
+      "kind": "决胜段集锦",
+      "recordedLabel": "补扫 · 实际补扫于12月28日 17:02",
+      "source": "YouTube · House of Highlights",
+      "sourceUrl": "https://www.youtube.com/watch?v=n4B-OqTmLtU",
+      "tag": "三球",
+      "title": "House of Highlights决胜段走热：三球突破被封盖，多森姆绝杀未果"
+    },
+    {
+      "body": "字幕总结：Bleacher Report发布决胜段（自动字幕en-orig，解说人名有误识别，已按Reuters/AP进程校正）。字幕呈现多森姆深远三分、伦德伯格底角三分、三球突破被封盖、伦德伯格冲抢戈贝尔镇守的篮下造犯规两罚，以及最后三球持球、多森姆未投三分的混乱收尾；终场105-104经Reuters与AP双源一致。",
+      "date": "2026-12-28",
+      "heat": "播放22991、点赞210、评论26（yt-dlp元数据口径，2026-12-28扫描时）",
+      "kind": "决胜段集锦",
+      "recordedLabel": "补扫 · 实际补扫于12月28日 17:02",
+      "source": "YouTube · Bleacher Report",
+      "sourceUrl": "https://www.youtube.com/watch?v=G-5M3yNw6hA",
+      "tag": "三球",
+      "title": "Bleacher Report字幕看窒息结尾：三球被封盖后伦德伯格冲抢造犯规"
+    },
+    {
+      "body": "视频文案总结：NBA官方发布加长版全场集锦（无可用字幕，只依据简介文案）。简介明示勇士105-104击败森林狼、伦德伯格28分11篮板4助攻；该比分与Reuters、AP双源一致。森林狼方面麦克丹尼尔斯22分、戈贝尔17分、三球15分6助攻，库明加第三节右肩受伤退场。",
+      "date": "2026-12-28",
+      "heat": "播放8495、点赞165、评论12（yt-dlp元数据口径，2026-12-28扫描时）",
+      "kind": "赛后集锦",
+      "recordedLabel": "补扫 · 实际补扫于12月28日 17:02",
+      "source": "YouTube · NBA（官方）",
+      "sourceUrl": "https://www.youtube.com/watch?v=YS3ue4Of69c",
+      "tag": "三球",
+      "title": "NBA官方加长集锦上线：三球15分6助攻，麦克丹尼尔斯22分难救一分惜败"
+    },
+    {
+      "body": "字幕总结：NBA on ESPN发布最后时刻片段（自动字幕en-orig）。字幕里解说连续点出多森姆三分、伦德伯格三分、三球突破被封盖、伦德伯格直冲戈贝尔造犯规，并称不要躲接触、直接冲向戈贝尔；两罚后勇士反超。终场105-104已由Reuters与AP双源核对。",
+      "date": "2026-12-28",
+      "heat": "播放5812、点赞51、评论5（yt-dlp元数据口径，2026-12-28扫描时）",
+      "kind": "决胜段集锦",
+      "recordedLabel": "补扫 · 实际补扫于12月28日 17:02",
+      "source": "YouTube · NBA on ESPN",
+      "sourceUrl": "https://www.youtube.com/watch?v=W9XYKAj8ibU",
+      "tag": "三球",
+      "title": "ESPN决胜时刻字幕版：解说喊三球突破被封盖，戈贝尔篮下成最后防线"
+    },
+    {
+      "body": "字幕总结：Locked On Warriors北京时间12月28日13:01发布赛后节目（自动字幕en-orig）。主持人称多森姆末段三分让森林狼领先4分时以为比赛已经结束，库里当时投篮起跳不足；随后伦德伯格底角三分、封盖三球、反击造犯规两罚反超，最后抢板后传球失误险些葬送胜利。节目开场曾口误比分并在字幕中当场更正为勇士105-104，该终场比分已由Reuters与AP双源核对一致。",
+      "date": "2026-12-28",
+      "heat": "播放3259、点赞103、评论19（yt-dlp元数据口径，2026-12-28扫描时）",
+      "kind": "赛后复盘",
+      "recordedLabel": "",
+      "source": "YouTube · Locked On Warriors",
+      "sourceUrl": "https://www.youtube.com/watch?v=S4qWvyrAU3Y",
+      "tag": "三球",
+      "title": "Locked On勇士视角复盘：多森姆三分后以为比赛结束，伦德伯格封盖三球救回胜利"
+    },
+    {
+      "body": "视频文案总结：NBA官方北京时间12月28日12:15发布全场集锦，简介明示勇士105-104击败森林狼，伦德伯格28分11篮板4助攻、库里23分8篮板5记三分，麦克丹尼尔斯22分5篮板4助攻，森林狼战绩变为21胜12负；该比分与ESPN口径box score及四节16-33、32-22、31-20、25-30交叉一致。三球全场15分5篮板6助攻，末节一度命中远投并助攻麦克丹尼尔斯，球队领先到101-95；最后56秒多森姆三分让森林狼104-100领先，但伦德伯格先中三分、随后封盖三球上篮并在25.5秒造三球投篮犯规两罚反超，多森姆最后抢断后的压哨远投未中。戈贝尔17分15篮板。",
+      "date": "2026-12-28",
+      "heat": "播放2724、点赞103、评论19（yt-dlp元数据口径，2026-12-28扫描时）",
+      "kind": "赛后集锦",
+      "recordedLabel": "补扫 · 实际补扫于12月28日 12:23",
+      "source": "YouTube · NBA（官方）",
+      "sourceUrl": "https://www.youtube.com/watch?v=ho7P1UOvl8E",
+      "tag": "三球",
+      "title": "三球15分6助攻末节被封盖又犯规，森林狼104-105一分惜败勇士"
+    },
+    {
+      "body": "采访原话总结：NBC Sports Bay Area发布科尔、追梦与伦德伯格完整赛后采访（自动字幕en-orig）。科尔称库里回更衣室后坐在他面前，无需说服便重新派他上场；伦德伯格谈决胜三分时说三球当时被迫在自己与波杰姆斯基之间一防二，他幸运命中，并坦言最后传球失误时非常害怕。终场105-104经Reuters与AP双源一致。",
+      "date": "2026-12-28",
+      "heat": "播放2217、点赞54、评论19（yt-dlp元数据口径，2026-12-28扫描时）",
+      "kind": "赛后采访",
+      "recordedLabel": "补扫 · 实际补扫于12月28日 17:02",
+      "source": "YouTube · NBC Sports Bay Area & California",
+      "sourceUrl": "https://www.youtube.com/watch?v=T8Hv0MlqU_Y",
+      "tag": "三球",
+      "title": "科尔完整赛后发布会：库里回更衣室后自己坐回板凳，伦德伯格谈三球被迫一防二"
+    },
+    {
+      "body": "字幕总结：NBC Sports Bay Area北京时间12月28日12:46发布Warriors Postgame Live片段（自动字幕en-orig），克里斯·穆林与胡安·托斯卡诺-安德森点评。穆林称勇士首节33-16领先后二三节被森林狼63-42压制、末节30-25险胜，最后5分钟每个回合都关键；演播室回看决胜段时特别提到三球单脚出手的远投、伦德伯格底角三分与封盖三球，以及最后传球失误给多森姆留下的绝杀机会。",
+      "date": "2026-12-28",
+      "heat": "播放1562、点赞39、评论4（yt-dlp元数据口径，2026-12-28扫描时）",
+      "kind": "赛后点评",
+      "recordedLabel": "",
+      "source": "YouTube · NBC Sports Bay Area & California",
+      "sourceUrl": "https://www.youtube.com/watch?v=pWzJHcuuKxo",
+      "tag": "三球",
+      "title": "勇士赛后演播室点评三球单脚远投：穆林称末段每个回合都是关键球"
+    },
+    {
+      "body": "视频文案总结：Locked On Wolves北京时间12月28日11:02发布赛后直播回放（直播回放暂无字幕，只依据简介文案，未编造原话）。简介称伦德伯格末节独得16分、全场28分，勇士105-104险胜；麦克丹尼尔斯22分，戈贝尔连续第五场两双，但森林狼20次失误、三球与多森姆末段挣扎，未能克服爱德华兹、迪文琴佐、贝兰热、海兰德与香农缺阵的影响。节目还展望了明日客战掘金。终场比分经Reuters与AP/TSN战报双源核对一致。",
+      "date": "2026-12-28",
+      "heat": "播放355、点赞13、评论12（yt-dlp元数据口径，2026-12-28扫描时）",
+      "kind": "赛后复盘",
+      "recordedLabel": "",
+      "source": "YouTube · Locked On Wolves",
+      "sourceUrl": "https://www.youtube.com/watch?v=_OOntD6MKiI",
+      "tag": "三球",
+      "title": "Locked On赛后直播复盘：三球与多森姆末段挣扎，20次失误葬送一分惜败"
+    },
+    {
+      "body": "字幕总结：Chaz NBA北京时间12月28日12:16发布决胜回合片段（自动字幕en-orig）。字幕显示伦德伯格三分把分差追到1分，随后三球突破上篮被防下，伦德伯格冲抢造犯规两罚让勇士反超；最后三球持球、多森姆三分未果，伦德伯格抢下篮板却传球失误，多森姆抢断后中场附近出手未中。解说称伦德伯格末节15分、全场28分11篮板，并调侃他差点把胜利送走、自己也说“我的错”，科尔在场边擦汗。终场105-104已由NBA官方简介与ESPN口径box score双源核对。",
+      "date": "2026-12-28",
+      "heat": "播放197、点赞19、评论2（yt-dlp元数据口径，2026-12-28扫描时）",
+      "kind": "决胜回合",
+      "recordedLabel": "补扫 · 实际补扫于12月28日 12:23",
+      "source": "YouTube · Chaz NBA",
+      "sourceUrl": "https://www.youtube.com/watch?v=1aGxg8SU6HU",
+      "tag": "三球",
+      "title": "字幕看决胜分钟：伦德伯格三分+封盖三球+两罚反超，科尔擦汗庆幸逃过一劫"
+    },
+    {
+      "body": "球迷热议：虎扑战报称森林狼最后50秒仍领先4分，随后伦德伯格投进三分、大帽三球并两罚全中反超1分；森林狼最后一攻多森姆两投绝杀不中。球队遭遇两连败，近6场1胜5负，唯一胜场是对雄鹿。评论区有球迷直言三球打得太随意、输球很大原因是他，也有球迷继续讨论残阵轮换。",
+      "date": "2026-12-28",
+      "heat": "推荐21、评论61",
+      "kind": "球迷热议",
+      "recordedLabel": "",
+      "source": "虎扑篮球资讯（来源标注X）",
+      "sourceUrl": "https://bbs.hupu.com/644983304.html",
+      "tag": "三球",
+      "title": "三球最后50秒被封盖，森林狼领先4分遭逆转、近6场仅1胜5负"
+    },
+    {
+      "body": "球员数据总结：三球客战勇士出战32分钟，得到15分6助攻5篮板，投篮16投6中、三分6投2中。森林狼最终104-105一分惜败，终场比分经NBA官方集锦简介与Reuters、AP战报双源核对一致。",
+      "date": "2026-12-28",
+      "heat": "",
+      "kind": "球员数据",
+      "recordedLabel": "",
+      "source": "Knup球员表现页",
+      "sourceUrl": "https://knup.com/sports/nba/player-news/performance/lamelo-ball-performance-12-27-2026-737868/",
+      "tag": "三球",
+      "title": "三球32分钟15分6助攻5篮板，投篮16中6难救残阵森林狼"
+    },
+    {
+      "body": "比赛细节总结：森林狼首节16-33落后，第二节32-22追分，半场48-55落后；库里半场15分，库明加11分，麦克丹尼尔斯9分，三球上半场只有5分。第三节戈贝尔与麦克丹尼尔斯带队反超，三球节末连进两球，森林狼79-75领先进入末节；库明加在第三节初肩部受伤退赛，终场森林狼104-105落败。",
+      "date": "2026-12-28",
+      "heat": "",
+      "kind": "比赛复盘",
+      "recordedLabel": "",
+      "source": "TTPlus体育战报",
+      "sourceUrl": "https://resource.ttplus.cn/publish/app/data/2026/12/28/754929/share1.html",
+      "tag": "三球",
+      "title": "三球上半场仅5分第三节回暖，库明加半场11分后肩伤退赛"
+    },
+    {
+      "body": "比赛细节总结：中文逐回合战报称，森林狼缺少爱德华兹、迪文琴佐、海兰德、香农、贝兰热与克拉克，首发为三球、多森姆、麦克丹尼尔斯、库明加与戈贝尔。首节三球、麦克丹尼尔斯合砍5分后，森林狼4分多钟不得分，被勇士打出14-0，首节16-33落后；终场104-105惜败。",
+      "date": "2026-12-28",
+      "heat": "",
+      "kind": "比赛复盘",
+      "recordedLabel": "",
+      "source": "中文体育战报（wangssgh）",
+      "sourceUrl": "https://www.wangssgh.com/news/LF8211T20529AUVU?id=LF8211T20529AUVU",
+      "tag": "三球",
+      "title": "三球与麦克丹尼尔斯开局合砍5分后森林狼断电，首节一度落后19分"
+    },
+    {
+      "body": "视频文案总结：NBA官方集锦简介写明勇士105-104击败森林狼，伦德伯格28分11篮板4助攻，库里23分8篮板并投进5记三分，麦克丹尼尔斯22分5篮板4助攻。勇士战绩升至16胜16负，森林狼降至21胜12负。素材只有标题与简介，未冒充完整字幕内容。",
+      "date": "2026-12-28",
+      "heat": "",
+      "kind": "视频集锦",
+      "recordedLabel": "",
+      "source": "YouTube NBA官方集锦",
+      "sourceUrl": "https://www.youtube.com/watch?v=dTPN7DBZKiA",
+      "tag": "三球",
+      "title": "三球决胜分钟集锦：官方放出最后2分25秒，麦克丹尼尔斯22分领衔森林狼"
+    },
+    {
+      "body": "比赛复盘：中文战报记录三球开局漂移投篮命中、为森林狼先攻下2分，但首节结束球队以16比33落后17分；半场48比55落后，第三节戈贝尔连续得分并接三球助攻上篮，森林狼反超后以79比75进入末节，最终104-105落败。森林狼方面麦克丹尼尔斯22分、戈贝尔15个篮板、三球6次助攻；勇士伦德伯格28分11篮板4助攻，库里23分8篮板，库明加伤退。",
+      "date": "2026-12-28",
+      "heat": "",
+      "kind": "比赛复盘",
+      "recordedLabel": "",
+      "source": "NBA直播吧中文战报",
+      "sourceUrl": "https://nba.fifaworldcup2026-cntv.com/news/72682.html",
+      "tag": "三球",
+      "title": "三球漂移投篮先攻下2分后森林狼首节断电，戈贝尔15篮板仍104-105惜败勇士"
+    },
+    {
+      "body": "比赛名单：虎扑12月28日讯，森林狼当日9点30分客场对阵勇士，首发为三球、多森姆、库明加、麦克丹尼尔斯与戈贝尔。库明加由此重返金州并进入先发阵容。",
+      "date": "2026-12-28",
+      "heat": "",
+      "kind": "首发名单",
+      "recordedLabel": "",
+      "source": "虎扑社区流言板",
+      "sourceUrl": "https://bbs.hupu.com/644977340.html",
+      "tag": "三球",
+      "title": "三球领衔首发客战勇士：多森姆、库明加、麦克丹尼尔斯与戈贝尔同列先发"
+    },
+    {
+      "body": "视频文案总结：USA Today赛后报道，库里末节抢篮板落地时右膝过伸，一度回更衣室，科尔赛后确认伤情并表示他不会随队前往菲尼克斯打明日背靠背；他最后50.4秒重新登场，牵制防守让波杰姆斯基找到伦德伯格命中追分三分，随后伦德伯格封盖三球上篮并两罚反超。库里全场23分8篮板。终场105-104经Reuters与AP/TSN双源核对。本条只依据报道文案。",
+      "date": "2026-12-28",
+      "heat": "",
+      "kind": "赛后伤情",
+      "recordedLabel": "",
+      "source": "USA Today",
+      "sourceUrl": "https://www.usatoday.com/story/sports/nba/warriors/2026/12/28/steph-curry-injury-update-knee-hyperextension/93392940007/",
+      "tag": "三球",
+      "title": "库里右膝过伸不随队去菲尼克斯，末节带伤回来牵制出伦德伯格三分"
+    },
+    {
+      "body": "采访原话总结：NBC Sports Bay Area北京时间12月28日13:19发布科尔赛后采访（自动字幕en-orig）。科尔说库里回更衣室后自己坐到他面前、无需劝说便重新上场；右膝为过伸伤，将做MRI且不随队去菲尼克斯。谈到伦德伯格决胜三分，科尔称原战术是给库里制造机会，森林狼过度扑向库里，波杰姆斯基闪出接球后防线轮转已乱，才漏出底角空位。终场105-104经Reuters与AP双源核对。",
+      "date": "2026-12-28",
+      "heat": "播放2044、点赞46、评论16（yt-dlp元数据口径，2026-12-28扫描时）",
+      "kind": "赛后采访",
+      "recordedLabel": "",
+      "source": "YouTube · NBC Sports Bay Area & California",
+      "sourceUrl": "https://www.youtube.com/watch?v=8hRKoiiuVQw",
+      "tag": "",
+      "title": "科尔赛后原话：库里右膝过伸将做MRI，决胜三分是森林狼重兵扑库里漏出的机会"
+    },
+    {
+      "body": "采访原话总结：NBC Sports Bay Area北京时间12月28日12:40发布追梦格林赛后采访（自动字幕en-orig）。追梦称开局主动借库里挡拆冲击戈贝尔，是为了进攻并减少自己不投篮导致的失误；他提到多森姆此前手感不佳却命中超远三分反超，勇士靠韧性咬住。谈到转换，他称森林狼是联盟转换得分最强的球队之一，此役勇士快攻24-9占优很关键。",
+      "date": "2026-12-28",
+      "heat": "播放806、点赞18、评论2（yt-dlp元数据口径，2026-12-28扫描时）",
+      "kind": "赛后采访",
+      "recordedLabel": "",
+      "source": "YouTube · NBC Sports Bay Area & California",
+      "sourceUrl": "https://www.youtube.com/watch?v=E6vT236movQ",
+      "tag": "戈贝尔",
+      "title": "追梦赛后谈打戈贝尔与转换战：森林狼本是转换第一的球队，勇士24-9占优"
+    }
+  ],
+  "offcourt": [
+    {
+      "body": "字幕总结：NotYourAverageFlight北京时间12月28日06:57发布圣诞大战反应视频（自动字幕en-orig）。他开场点名爱德华兹、麦克丹尼尔斯、戈贝尔与三球，看集锦时对迪文琴佐复出感到意外，末节一度追问三球去哪了，随后三球在最后阶段命中关键球引他大喊。结尾他复盘数据：麦克丹尼尔斯22分、戈贝尔10分13篮板、多森姆18分7篮板、三球21分6篮板4助攻、迪文琴佐复出首战13分，认为森林狼输在亚历山大与麦凯恩的爆发。",
+      "date": "2026-12-28",
+      "heat": "播放6887、点赞454、评论51（yt-dlp元数据口径，2026-12-28扫描时）",
+      "kind": "球迷反应视频",
+      "recordedLabel": "",
+      "source": "YouTube · NotYourAverageFlight",
+      "sourceUrl": "https://www.youtube.com/watch?v=KOKKdsm5RPw",
+      "tag": "三球",
+      "title": "Flight补看圣诞大战反应视频走热：末节追问三球去哪了，复盘三球21分6篮板4助攻"
+    },
+    {
+      "body": "字幕总结：森林狼球迷频道Wolves After Dark赛后直播（自动字幕en-orig）。主播称球队从落后20分追回、本以为赢定了却亲手送掉，批评三球突破上篮太容易被预判、像变相失误，也质疑芬奇末段几乎不换人而科尔在攻防轮换；评分环节复盘三球15分5篮板6助攻、麦克丹尼尔斯22分5篮板4助攻、多森姆13投3中8分。终场105-104经Reuters与AP双源一致。",
+      "date": "2026-12-28",
+      "heat": "播放1441、点赞39、评论14（yt-dlp元数据口径，2026-12-28扫描时）",
+      "kind": "球迷赛后直播",
+      "recordedLabel": "补扫 · 实际补扫于12月28日 17:02",
+      "source": "YouTube · Wolves After Dark",
+      "sourceUrl": "https://www.youtube.com/watch?v=2Zd9RYPaT80",
+      "tag": "三球",
+      "title": "Wolves After Dark赛后直播开喷：三球上篮太好预判，芬奇末段换人太少"
+    },
+    {
+      "body": "字幕总结：Missed The Game以叙事方式复盘本场（自动字幕en-orig）。节目提到爱德华兹受伤时森林狼靠三球仍已赢21场，库明加在勇士夺冠后因出场时间被交易、首次回大通中心，芬奇挑战库明加冲撞追梦的判罚成功；结尾聚焦伦德伯格先救主又把球传给对手。终场105-104经Reuters与AP双源一致。",
+      "date": "2026-12-28",
+      "heat": "播放641、点赞5、评论2（yt-dlp元数据口径，2026-12-28扫描时）",
+      "kind": "叙事复盘",
+      "recordedLabel": "补扫 · 实际补扫于12月28日 17:02",
+      "source": "YouTube · Missed The Game",
+      "sourceUrl": "https://www.youtube.com/watch?v=sieNBFvD71o",
+      "tag": "三球",
+      "title": "Missed The Game叙事复盘：库明加回勇士主场、芬奇挑战成功，三球领衔残阵仍赢21场"
+    },
+    {
+      "body": "球迷热议：中文文字直播的评论记录里，有球迷感叹森林狼残阵“连埃文斯都用上了”，也有人留言“狼三疯也来了”并调侃到底谁疯；直播文字还多次记录三球走右手启动、绕掩护突破的回合，呈现球迷边看边议的氛围。素材未明示点赞或评论总量。",
+      "date": "2026-12-28",
+      "heat": "",
+      "kind": "球迷热议",
+      "recordedLabel": "",
+      "source": "蜘蛛直播中文文字直播评论区",
+      "sourceUrl": "https://www.sz-sensmation.com/lancollection/nba/260.html",
+      "tag": "三球",
+      "title": "三球勇士战引中文球迷热议：残阵连埃文斯都用上了，评论区喊狼三疯"
+    },
+    {
+      "body": "视频文案总结：ClutchPoints经Yardbarker转载报道，一段三球玩GTA6的片段在TikTok流出后被Kyle Ingram转到X，画面里他在游戏中的车一路撞上东西。文章调侃三球在黄蜂时期就以开车 erratic 出名，这次游戏驾驶和现实如出一辙；同时也说好在他在球场上的视野和方向感比方向盘后好得多，爱德华兹缺阵期间他撑起了球队。本条只依据报道文案与转帖说明，未编造画面细节。",
+      "date": "2026-12-28",
+      "heat": "",
+      "kind": "场外花絮",
+      "recordedLabel": "",
+      "source": "ClutchPoints（Yardbarker转载）· TikTok @tmaccc17 / X @SnapshotKyle",
+      "sourceUrl": "https://www.yardbarker.com/nba/articles/lamelo_balls_gta6_driving_clip_is_exactly_what_you_would_expect/s1_17113_44766448",
+      "tag": "三球",
+      "title": "三球玩GTA6开车片段走红：游戏里也一路撞，球迷调侃和现实一模一样"
+    },
+    {
+      "body": "采访原话总结：PresserWire最新更新的三球采访笔记收录芬奇谈话，芬奇提到有人在三球回归后仍在过度思考、试图平衡角色，并说：“我们也需要三球为这些家伙创造一些机会。”页面同时列出三球12月27日美国日期对勇士出场32分钟，得到15分5篮板6助攻，三分6中2。",
+      "date": "2026-12-28",
+      "heat": "",
+      "kind": "采访原话",
+      "recordedLabel": "补扫 · 实际补扫于12月28日 16:53",
+      "source": "PresserWire采访笔记",
+      "sourceUrl": "https://presserwire.com/nba/p/lamelo-ball",
+      "tag": "三球",
+      "title": "三球角色引芬奇提醒：需要三球也为队友创造机会"
+    },
+    {
+      "body": "字幕总结：Chaz NBA北京时间12月28日10:48发布场边花絮（自动字幕en-orig），播放已过万。字幕解说提到戈贝尔本季罚球命中率起伏、罚球偏短，镜头里巴特勒在场边调侃；另一段伦德伯格在罚球回合后模仿库明加的动作，解说称两人整场一直有来有回、此前还互相抢断过，ClutchPoints也报道了这次模仿造犯规的场面。本条只依据字幕与报道文案，不编造原话。",
+      "date": "2026-12-28",
+      "heat": "播放13903、点赞271、评论50（yt-dlp元数据口径，2026-12-28扫描时）",
+      "kind": "场外花絮",
+      "recordedLabel": "补扫 · 实际补扫于12月28日 12:23",
+      "source": "YouTube · Chaz NBA",
+      "sourceUrl": "https://www.youtube.com/watch?v=WAQSP9ccy6c",
+      "tag": "库明加",
+      "title": "伦德伯格模仿库明加造犯规动作走热，巴特勒场边调侃戈贝尔罚球"
+    },
+    {
+      "body": "视频文案总结：勇士赛后视频文案引述追梦对伦德伯格说“Way to take over the game”；伦德伯格被问是否想要决胜球时表示自己想拿球，但可能还要等几年，球到手时会准备好。视频标题还记录他防守追梦时调侃对方“He's old as hell”。",
+      "date": "2026-12-28",
+      "heat": "",
+      "kind": "采访花絮",
+      "recordedLabel": "补扫 · 实际补扫于12月28日 16:53",
+      "source": "YouTube勇士赛后视频",
+      "sourceUrl": "https://www.youtube.com/watch?v=bGWkQl0zWeM",
+      "tag": "伦德伯格",
+      "title": "伦德伯格赛后调侃追梦老得不行，称关键球来时自己会准备好"
+    },
+    {
+      "body": "视频文案总结：Heavy报道称，库明加第三节初在勇士替补席前撞上桑托斯后倒地捂肩，前队友追梦格林上前把他扶起，他随后在疼痛中走向更衣室；旧金山纪事报记者Luca Evans现场记录了这一幕。森林狼官方随后宣布库明加右肩受伤、本场不再回归，严重程度与复出时间均未公布。本条只依据报道文案。",
+      "date": "2026-12-28",
+      "heat": "",
+      "kind": "场外花絮",
+      "recordedLabel": "补扫 · 实际补扫于12月28日 12:23",
+      "source": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/golden-state-warriors/warriors-draymond-green-jonathan-kuminga-injury/",
+      "tag": "库明加",
+      "title": "库明加倒地后追梦格林上前扶起前队友，勇士替补席前一幕引热议"
+    },
+    {
+      "body": "视频文案总结：USA TODAY报道库明加回大通中心一战第三节首回合与桑托斯纠缠后右肩受伤退赛，森林狼宣布他本场不再回归；报道引Andscape记者Marc J. Spears称他赛后吊着手臂离开、周一将做MRI，缺阵时长未定，并提到他赛后去过勇士更衣室。本条只依据报道文案，未编造画面。",
+      "date": "2026-12-28",
+      "heat": "",
+      "kind": "伤情后续",
+      "recordedLabel": "",
+      "source": "USA TODAY（引Andscape记者Marc J. Spears）",
+      "sourceUrl": "https://www.usatoday.com/story/sports/nba/2026/12/27/jonathan-kuminga-injury-timberwolves-golden-state-return/93392444007/",
+      "tag": "库明加",
+      "title": "库明加吊着右臂离场、周一做MRI，赛后还去了勇士更衣室"
+    },
+    {
+      "body": "OnePageSeason赛程页更新称，森林狼将于12月28日美国东部时间22:30客战掘金，由NBC和DAZN MIN播出；页面列出森林狼战绩21胜12负，并称其82场赛程包括41个主场和29场全国转播。",
+      "date": "2026-12-28",
+      "heat": "",
+      "kind": "球迷观赛",
+      "recordedLabel": "补扫 · 实际补扫于12月28日 16:53",
+      "source": "OnePageSeason赛程页",
+      "sourceUrl": "https://onepageseason.com/team/nba-minnesota-timberwolves-16",
+      "tag": "",
+      "title": "森林狼客战掘金转播信息更新：NBC与DAZN-MIN播出，球队21胜12负"
+    },
+    {
+      "body": "视频文案总结：北京时间12月28日森林狼客战勇士赛前，库明加重返大通中心，先与以罗恩·亚当斯为首的勇士教练组成员碰手致意，勇士随后为他播放致敬视频。报道回顾他今年2月被勇士连同希尔德交易至老鹰，休赛期老鹰拒绝执行其球队选项后他成为自由球员，再与森林狼签下两年合同、第二年为球员选项；本季他已为森林狼出战30场，场均14.4分5.6篮板2.6助攻。本条只依据报道文案，未写入比分。",
+      "date": "2026-12-28",
+      "heat": "",
+      "kind": "场外花絮",
+      "recordedLabel": "补扫 · 实际补扫于12月28日 10:35",
+      "source": "企鹅体育（qie.tv）",
+      "sourceUrl": "https://www.qie.tv/news/detail/20260397193401",
+      "tag": "库明加",
+      "title": "欢迎回家：库明加重返大通中心，勇士赛前播放致敬视频"
+    },
+    {
+      "body": "采访原话总结：Ball Facts北京时间12月27日05:20汇总圣诞大战赛后采访（自动字幕en-orig）。雷霆主帅戴格诺特称三球与戈贝尔是很好的搭档，戈贝尔的掩护能把防守者从三球身上带走，而三球有射程、能三级得分又能在优势中传球，多米诺效应正是从掩护开始；他还称三球本季打得非常出色，在爱德华兹缺阵时带队依然成功，配得上很多赞誉。亚历山大则称三球打法自由、无拘无束，防守他必须时刻警惕。",
+      "date": "2026-12-27",
+      "heat": "播放3964、点赞50、评论14（yt-dlp元数据口径，2026-12-27扫描时）",
+      "kind": "赛后采访",
+      "recordedLabel": "",
+      "source": "YouTube · Ball Facts",
+      "sourceUrl": "https://www.youtube.com/watch?v=DrAq4rizmRc",
+      "tag": "三球",
+      "title": "戴格诺特谈三球与戈贝尔搭档：戈贝尔的掩护解锁三球，他配得上很多赞誉"
+    },
+    {
+      "body": "采访原话总结：Yardbarker报道亚历山大谈三球对森林狼进攻的“domino effect”（连锁效应）。报道背景是爱德华兹受伤期间三球接过进攻主导权；他本季25场场均19.2分，有效命中率52.5%，三分命中率37.2%。素材只明示这一核心评价，未给出更长原话。",
+      "date": "2026-12-27",
+      "heat": "",
+      "kind": "采访报道",
+      "recordedLabel": "",
+      "source": "Yardbarker采访报道",
+      "sourceUrl": "https://www.yardbarker.com/nba/articles/shai_gilgeous_alexander_reveals_how_lamelo_ball_has_domino_effect_on_offense/s1_17113_44767241",
+      "tag": "三球",
+      "title": "三球被亚历山大称有连锁效应：爱德华兹缺阵时他接管进攻，25场场均19.2分"
+    },
+    {
+      "body": "采访原话总结：多森姆谈迪文琴佐圣诞复出时说，看到一个为篮球倾注全部心血的人从夏天到休赛期每天与康复斗争、独自苦练，如今重返赛场，感觉很不真实；他认为迪文琴佐带来积极能量，在场上不停沟通并发挥领袖作用，对球队至关重要，没能赢球很遗憾。标题要点还提到他提醒全队面对雷霆众多造犯规高手要打得更聪明、少送对手上罚球线。",
+      "date": "2026-12-27",
+      "heat": "",
+      "kind": "采访",
+      "recordedLabel": "",
+      "source": "蜘蛛直播采访实录",
+      "sourceUrl": "https://m.ryxxsy.com/news/lanqiu/22763.html",
+      "tag": "多森姆",
+      "title": "多森姆赛后采访：迪文琴佐回归感觉不真实，雷霆假摔高手多要打得更聪明"
+    },
+    {
+      "body": "球迷热议：前瞻文章称森林狼近5场输掉4场，球迷圈情绪近乎失控，甚至有人提出涉及两名现任首发的交易设想；文章同时指出戈贝尔与多森姆近期表现有所下滑，但认为完全有机会扭转。文中还引用了球迷12月26日的社交帖文。",
+      "date": "2026-12-27",
+      "heat": "",
+      "kind": "球迷热议",
+      "recordedLabel": "",
+      "source": "BERRY MAG勇士战前瞻",
+      "sourceUrl": "https://beta.berrymag.pp.ua/p/ab759f94-51cc-3f41-b27c-349508f29a73",
+      "tag": "戈贝尔",
+      "title": "球迷热议交易两名首发：近5场输4场后森林狼球迷圈情绪失控，戈贝尔多森姆状态被议"
+    },
+    {
+      "body": "采访原话总结：芬奇将圣诞大战失利首先归因于犯规麻烦，称球队第四节一开始就犯规、再次把对手送上罚球线，并在该节四次对跳投球员犯规；他同时指出麦克丹尼尔斯打得很侵略，却没有获得一次罚球，这一点令人难以置信。",
+      "date": "2026-12-27",
+      "heat": "",
+      "kind": "采访花絮",
+      "recordedLabel": "",
+      "source": "Goalvs英文采访转述",
+      "sourceUrl": "https://goalvs.com/news/3278.html",
+      "tag": "芬奇",
+      "title": "芬奇完整采访英文版：麦克丹尼尔斯打得很侵略，但0罚球简直不可思议"
+    },
+    {
+      "body": "采访原话总结：芬奇称森林狼第四节防不住对手，根源在犯规，球队一开节就犯规失控，还四次对跳投球员犯规，缺乏纪律性；他提到打太阳、湖人时也出现过靠犯规把对手送回比赛的坏习惯。被问到戈贝尔罕见的-24正负值时，芬奇指出球队在禁区多次被断球、手递手配合也被破坏，失误太多并打出不少挫伤士气的回合。标题同时点出麦克丹尼尔斯本场0次罚球。",
+      "date": "2026-12-27",
+      "heat": "",
+      "kind": "采访",
+      "recordedLabel": "",
+      "source": "蜘蛛直播转芬奇赛后采访完整版",
+      "sourceUrl": "https://m.yuhezhuangsh.com/news/lanqiu/22698.html",
+      "tag": "戈贝尔",
+      "title": "芬奇赛后采访中文稿：戈贝尔正负值-24被问及，麦克丹尼尔斯0罚球引热议"
+    },
+    {
+      "body": "The Minnesota Timberwolves News在12月27日球队新闻中称，迪文琴佐已在圣诞大战回归森林狼，并形容他从跟腱撕裂中恢复得非常快；同页亦记录森林狼圣诞大战107-114负于雷霆。",
+      "date": "2026-12-27",
+      "heat": "",
+      "kind": "球队新闻",
+      "recordedLabel": "补扫 · 实际补扫于12月28日 16:53",
+      "source": "The Minnesota Timberwolves News",
+      "sourceUrl": "https://theminnesotatimberwolvesnews.com/news",
+      "tag": "迪文琴佐",
+      "title": "迪文琴佐圣诞回归获球队新闻页欢迎：跟腱撕裂后恢复速度惊人"
+    },
+    {
+      "body": "球队活动总结：Spot On Minnesota转述MPR News称，迪文琴佐为森林狼送上一份意外的圣诞礼物，在右脚跟腱撕裂整整八个月后重返比赛。报道同时提及雷霆凭借亚历山大与麦凯恩的火热后场表现114-107击败森林狼。",
+      "date": "2026-12-27",
+      "heat": "",
+      "kind": "场外故事",
+      "recordedLabel": "",
+      "source": "Spot On Minnesota转MPR News",
+      "sourceUrl": "https://spotonminnesota.com/mn-sports/mn-timberwolves/2820562/donte-divincenzo-rejoins-the.html",
+      "tag": "迪文琴佐",
+      "title": "迪文琴佐圣诞回归被形容为意外礼物：右脚跟腱撕裂整整八个月后重返赛场"
+    }
+  ],
+  "lastSuccessfulRefreshAt": "2026年12月28日 17:02（北京时间）"
 }
