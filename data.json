@@ -1,6 +1,6 @@
 {
   "intro": "1989年建队，主场位于明尼阿波利斯标靶中心（Target Center），隶属西部西北赛区。核心由爱德华兹、三球（拉梅洛·鲍尔）、戈贝尔与麦克丹尼尔斯领衔，是一支以防守立身、锋线天赋出众的球队。",
-  "updatedLabel": "2026年12月28日 21:00（北京时间）补扫更新 · 视频深扫已补强",
+  "updatedLabel": "2026年12月28日 21:44（北京时间）补扫更新 · 视频深扫已补强",
   "status": {
     "awayRecord": "11-4",
     "defenseNote": "防守效率联盟第3",
@@ -327,6 +327,17 @@
       "title": "科尔完整赛后发布会：库里回更衣室后自己坐回板凳，伦德伯格谈三球被迫一防二"
     },
     {
+      "body": "视频文案总结：Reuters掘金战前瞻称，森林狼与掘金本季首次交手、两队均为背靠背第二场；爱德华兹仍缺阵，三球自脚踝伤停三周复出后7场场均23.6分，成为球队稳定器。迪文琴佐圣诞大战复出后勇士战轮休管理，预计掘金战回到阵容；掘金方面德罗赞因个人原因离队，布拉齐尔与斯宾塞·琼斯拇指伤缺阵，八村因病已缺席最近两场。两队周四还将在明尼阿波利斯再战。",
+      "date": "2026-12-28",
+      "heat": "热度数字未明示（Reuters前瞻，2026-12-28扫描时）",
+      "kind": "掘金战前瞻",
+      "recordedLabel": "补扫 · 实际补扫于12月28日 21:44",
+      "source": "Reuters · 掘金战前瞻",
+      "sourceUrl": "https://www.reuters.com/sports/basketball/timberwolves-nuggets-rekindle-rivalry-with-some-new-faces--flm-2026-12-28/",
+      "tag": "三球",
+      "title": "Reuters掘金战前瞻：三球复出后7场场均23.6分，迪文琴佐预计回归"
+    },
+    {
       "body": "字幕总结：NBC Sports Bay Area北京时间12月28日12:46发布Warriors Postgame Live片段（自动字幕en-orig），克里斯·穆林与胡安·托斯卡诺-安德森点评。穆林称勇士首节33-16领先后二三节被森林狼63-42压制、末节30-25险胜，最后5分钟每个回合都关键；演播室回看决胜段时特别提到三球单脚出手的远投、伦德伯格底角三分与封盖三球，以及最后传球失误给多森姆留下的绝杀机会。",
       "date": "2026-12-28",
       "heat": "播放1562、点赞39、评论4（yt-dlp元数据口径，2026-12-28扫描时）",
@@ -424,17 +435,6 @@
       "sourceUrl": "https://knup.com/sports/nba/player-news/performance/lamelo-ball-performance-12-27-2026-737868/",
       "tag": "三球",
       "title": "三球32分钟15分6助攻5篮板，投篮16中6难救残阵森林狼"
-    },
-    {
-      "body": "比赛细节总结：森林狼首节16-33落后，第二节32-22追分，半场48-55落后；库里半场15分，库明加11分，麦克丹尼尔斯9分，三球上半场只有5分。第三节戈贝尔与麦克丹尼尔斯带队反超，三球节末连进两球，森林狼79-75领先进入末节；库明加在第三节初肩部受伤退赛，终场森林狼104-105落败。",
-      "date": "2026-12-28",
-      "heat": "",
-      "kind": "比赛复盘",
-      "recordedLabel": "",
-      "source": "TTPlus体育战报",
-      "sourceUrl": "https://resource.ttplus.cn/publish/app/data/2026/12/28/754929/share1.html",
-      "tag": "三球",
-      "title": "三球上半场仅5分第三节回暖，库明加半场11分后肩伤退赛"
     }
   ],
   "offcourt": [
@@ -492,6 +492,17 @@
       "sourceUrl": "https://www.youtube.com/watch?v=sieNBFvD71o",
       "tag": "三球",
       "title": "Missed The Game叙事复盘：库明加回勇士主场、芬奇挑战成功，三球领衔残阵仍赢21场"
+    },
+    {
+      "body": "字幕总结：Final Seconds视频（自动字幕en-orig）复盘库里末节抢篮板落地后右腿不适、离场回更衣室又返回，赛后科尔称并非只是脚踝惊魂，而是右膝过伸，将做MRI且不随队出战周一对太阳的比赛；该说法与AP战报一致。视频同时回顾库明加第三节右肩受伤、三球15分5篮板6助攻与麦克丹尼尔斯22分，终场105-104经Reuters与AP双源核对。",
+      "date": "2026-12-28",
+      "heat": "播放245、点赞0（yt-dlp元数据口径，2026-12-28扫描时）",
+      "kind": "对手伤情视频",
+      "recordedLabel": "补扫 · 实际补扫于12月28日 21:44",
+      "source": "YouTube · Final Seconds",
+      "sourceUrl": "https://www.youtube.com/watch?v=kSjG2ako1Lw",
+      "tag": "三球",
+      "title": "库里末节伤退又回来，赛后确认右膝过伸将做MRI"
     },
     {
       "body": "球迷热议：中文文字直播的评论记录里，有球迷感叹森林狼残阵“连埃文斯都用上了”，也有人留言“狼三疯也来了”并调侃到底谁疯；直播文字还多次记录三球走右手启动、绕掩护突破的回合，呈现球迷边看边议的氛围。素材未明示点赞或评论总量。",
@@ -646,18 +657,7 @@
       "sourceUrl": "https://www.youtube.com/watch?v=DrAq4rizmRc",
       "tag": "三球",
       "title": "戴格诺特谈三球与戈贝尔搭档：戈贝尔的掩护解锁三球，他配得上很多赞誉"
-    },
-    {
-      "body": "字幕总结：HOOPSAID12月27日发布长视频（自动字幕en-orig）。字幕称三球悄悄捐款覆盖Elko New Market警察局长Craig Bell的全部葬礼费用，自己未发帖、未对记者谈，森林狼事后才简短确认；视频由此回溯三球在父亲拉瓦尔聚光灯下成长、伤病与场外争议，以及到明尼苏达后的另一面。金额字幕称仍未公开。",
-      "date": "2026-12-27",
-      "heat": "播放982、点赞6、评论3（yt-dlp元数据口径，2026-12-28扫描时）",
-      "kind": "人物长视频",
-      "recordedLabel": "补扫 · 实际补扫于12月28日 21:00",
-      "source": "YouTube · HOOPSAID",
-      "sourceUrl": "https://www.youtube.com/watch?v=gHNTMZB-qMY",
-      "tag": "三球",
-      "title": "HOOPSAID长视频讲三球低调善举：悄悄承担警察局长葬礼费用"
     }
   ],
-  "lastSuccessfulRefreshAt": "2026年12月28日 21:00（北京时间）"
+  "lastSuccessfulRefreshAt": "2026年12月28日 21:44（北京时间）"
 }
