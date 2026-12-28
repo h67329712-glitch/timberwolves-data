@@ -7,13 +7,13 @@
     "divisionRank": "西北赛区第1",
     "homeRecord": "10-8",
     "last10": "4-6",
-    "losses": "12",
+    "losses": 12,
     "oppPointsPerGame": "108.9",
     "pointsPerGame": "115.9",
     "streak": "2连败",
     "threePct": "38.8%（联盟第1）",
     "westRank": "西部第4",
-    "wins": "21"
+    "wins": 21
   },
   "games": [
     {
@@ -24,7 +24,7 @@
       "tag": "",
       "time": "",
       "venue": "主场",
-      "winProb": "75.8",
+      "winProb": 75.8,
       "winProbSource": "ESPN BPI"
     },
     {
@@ -35,7 +35,7 @@
       "tag": "",
       "time": "",
       "venue": "客场",
-      "winProb": "85.7",
+      "winProb": 85.7,
       "winProbSource": "ESPN Matchup Predictor"
     },
     {
@@ -46,7 +46,7 @@
       "tag": "圣诞大战",
       "time": "",
       "venue": "主场",
-      "winProb": "64.2",
+      "winProb": 64.2,
       "winProbSource": "ESPN数据模型（新浪体育12月25日转述）"
     },
     {
@@ -57,7 +57,7 @@
       "tag": "",
       "time": "",
       "venue": "客场",
-      "winProb": "69.8",
+      "winProb": 69.8,
       "winProbSource": "ESPN Matchup Predictor"
     },
     {
@@ -68,7 +68,7 @@
       "tag": "",
       "time": "11:30",
       "venue": "客场",
-      "winProb": "64",
+      "winProb": 64,
       "winProbSource": "ESPN Matchup Predictor"
     },
     {
@@ -79,7 +79,7 @@
       "tag": "",
       "time": "05:00",
       "venue": "主场",
-      "winProb": "74.1",
+      "winProb": 74.1,
       "winProbSource": "ESPN Matchup Predictor"
     },
     {
@@ -90,7 +90,7 @@
       "tag": "",
       "time": "08:00",
       "venue": "客场",
-      "winProb": "0",
+      "winProb": 0,
       "winProbSource": ""
     },
     {
@@ -101,7 +101,7 @@
       "tag": "",
       "time": "08:00",
       "venue": "主场",
-      "winProb": "0",
+      "winProb": 0,
       "winProbSource": ""
     },
     {
@@ -112,7 +112,7 @@
       "tag": "",
       "time": "09:00",
       "venue": "客场",
-      "winProb": "0",
+      "winProb": 0,
       "winProbSource": ""
     }
   ],
