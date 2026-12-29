@@ -1,6 +1,6 @@
 {
   "intro": "1989年建队，主场位于明尼阿波利斯标靶中心（Target Center），隶属西部西北赛区。核心由爱德华兹、三球（拉梅洛·鲍尔）、戈贝尔与麦克丹尼尔斯领衔，是一支以防守立身、锋线天赋出众的球队。",
-  "updatedLabel": "2026年12月29日 21:32（北京时间）多路扫描更新",
+  "updatedLabel": "2026年12月29日 21:37（北京时间）多路扫描更新 · 视频深扫已补强",
   "status": {
     "awayRecord": "12-4",
     "defenseNote": "防守效率108.6，联盟第3",
@@ -330,6 +330,17 @@
       "title": "NBA官方Nightly Recap上线：森林狼掘金战占6:30起整段，赛后发布会片段收尾"
     },
     {
+      "body": "字幕总结：The Injury Report北京时间12月29日02:18发布库明加伤退片段（自动字幕en-orig）。字幕中解说称库明加刚伤愈复出、第三节初试图挤过掩护时与桑托斯高速相撞，两人同时倒地，肩部撞击位置令人担忧；库明加随后起身走回更衣室，解说感叹他本季打得好时总被伤病打断，只希望他能获得一段连续出场时间。简介明示其右肩受伤、赛后以吊带固定离场并计划做MRI；后续确诊右肩AC关节扭伤、预计缺阵3至4周已见空间伤病板块，本条只补受伤瞬间依据，未写终场比分。",
+      "date": "2026-12-29",
+      "heat": "播放6154、点赞25、评论3（yt-dlp元数据口径，2026-12-29扫描时）",
+      "kind": "伤情片段",
+      "recordedLabel": "",
+      "source": "YouTube · The Injury Report",
+      "sourceUrl": "https://www.youtube.com/watch?v=VodTTZ132dE",
+      "tag": "库明加",
+      "title": "库明加勇士战肩伤瞬间回放：与桑托斯高速相撞倒地，解说称全场屏息"
+    },
+    {
       "body": "视频文案总结：DNVR Sports北京时间12月29日发布掘金赛后直播（无自动字幕，只依据标题与简介文案）。简介称掘金被森林狼彻底压制，两队都缺兵少将，但森林狼打掘金总有办法，直播追问这支球队到底有什么让掘金如此难受。终场113-101经森林狼官方标题与Reuters、AP双源一致。",
       "date": "2026-12-29",
       "heat": "播放4441、点赞122、评论24（yt-dlp元数据口径，2026-12-29补扫时）",
@@ -405,17 +416,6 @@
       "sourceUrl": "https://www.youtube.com/watch?v=PTHriWGhEMM",
       "tag": "",
       "title": "Timberwolves Digest今晨分析：贝兰热倒下后防守从联盟最佳跌到第27，急需戈贝尔替补中锋"
-    },
-    {
-      "body": "字幕总结：森林狼官方北京时间12月29日12:42发布Shorts（自动字幕en-orig），标题称森林狼正在宣示态度，标签为麦克丹尼尔斯与科迪·威廉姆斯。字幕中解说称麦克丹尼尔斯再下一球、个人已得13分。本条未写实时或终场比分，避免与未确认的终场信息混淆。",
-      "date": "2026-12-29",
-      "heat": "播放570、点赞34、评论5（yt-dlp元数据口径，2026-12-29补扫时）",
-      "kind": "官方动态",
-      "recordedLabel": "补扫 · 实际补扫于12月29日 13:35",
-      "source": "YouTube · Minnesota Timberwolves（官方）",
-      "sourceUrl": "https://www.youtube.com/watch?v=QR9PbP62bOY",
-      "tag": "麦克丹尼尔斯",
-      "title": "官方Shorts「WOLVES ARE MAKING A STATEMENT」：麦克丹尼尔斯上半场已砍13分"
     }
   ],
   "offcourt": [
@@ -640,5 +640,5 @@
       "title": "官方Shorts「Broome coming to sweep」：布鲁姆替补10分，扫帚梗庆祝奇兵表现"
     }
   ],
-  "lastSuccessfulRefreshAt": "2026年12月29日 21:32（北京时间）"
+  "lastSuccessfulRefreshAt": "2026年12月29日 21:37（北京时间）"
 }
