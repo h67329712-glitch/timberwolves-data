@@ -1,6 +1,6 @@
 {
   "intro": "1989年建队，主场位于明尼阿波利斯标靶中心（Target Center），隶属西部西北赛区。核心由爱德华兹、三球（拉梅洛·鲍尔）、戈贝尔与麦克丹尼尔斯领衔，是一支以防守立身、锋线天赋出众的球队。",
-  "updatedLabel": "2026年12月29日 18:00（北京时间）多路扫描更新",
+  "updatedLabel": "2026年12月29日 18:06（北京时间）多路扫描更新 · 视频深扫已补强",
   "status": {
     "awayRecord": "12-4",
     "defenseNote": "防守效率联盟第3",
@@ -308,6 +308,17 @@
       "title": "三球近两场数据更新：掘金战27分钟14分3篮板7助攻，勇士战15分5篮板6助攻"
     },
     {
+      "body": "视频文案总结：NBA官方北京时间12月29日15:56发布12月28日全联盟Nightly Recap，简介时间轴明示森林狼客战掘金段落从6:30开始，节目还含当晚十佳球、排名与赛后发布会片段。本条只依据标题与简介时间轴，未编造段落画面；终场113-101经Reuters与AP双源一致，且与森林狼官方标题口径相同。",
+      "date": "2026-12-29",
+      "heat": "播放12644、点赞242、评论13（yt-dlp元数据口径，2026-12-29扫描时）",
+      "kind": "全联盟复盘",
+      "recordedLabel": "",
+      "source": "YouTube · NBA（官方）",
+      "sourceUrl": "https://www.youtube.com/watch?v=eyDJzC4d5Y4",
+      "tag": "",
+      "title": "NBA官方Nightly Recap上线：森林狼掘金战占6:30起整段，赛后发布会片段收尾"
+    },
+    {
       "body": "视频文案总结：DNVR Sports北京时间12月29日发布掘金赛后直播（无自动字幕，只依据标题与简介文案）。简介称掘金被森林狼彻底压制，两队都缺兵少将，但森林狼打掘金总有办法，直播追问这支球队到底有什么让掘金如此难受。终场113-101经森林狼官方标题与Reuters、AP双源一致。",
       "date": "2026-12-29",
       "heat": "播放4441、点赞122、评论24（yt-dlp元数据口径，2026-12-29补扫时）",
@@ -328,6 +339,28 @@
       "sourceUrl": "https://www.youtube.com/watch?v=aoiw0YRdFpU",
       "tag": "",
       "title": "Flagrant Howls晨间播客：森林狼近6场只赢1场，伤病潮下轮换深度见底"
+    },
+    {
+      "body": "字幕总结：Wolves After Dark北京时间12月29日15:11发布掘金战赛后直播（自动字幕en-orig）。开场字幕称森林狼113-101获胜、就是克掘金，并调侃等着看DNVR的播客；主持人问搭档差一个脚趾就见证戈贝尔生涯首记三分是什么感受，搭档称赛前氛围本已跌到谷底，又传来库明加、香农等多人缺阵消息，没想到球队打出久违的完整表现。终场比分经Reuters与AP双源一致。",
+      "date": "2026-12-29",
+      "heat": "播放1130、点赞93、评论2（yt-dlp元数据口径，2026-12-29扫描时）",
+      "kind": "赛后直播",
+      "recordedLabel": "",
+      "source": "YouTube · Wolves After Dark",
+      "sourceUrl": "https://www.youtube.com/watch?v=n6akmD0xi50",
+      "tag": "",
+      "title": "Wolves After Dark赛后直播：主播笑称森林狼就是克掘金，戈贝尔首记三分只差一个脚趾"
+    },
+    {
+      "body": "采访原话总结：DNVR Sports北京时间12月29日15:52发布掘金赛后发布会合集（自动字幕en-orig），含约基奇、布劳恩与阿德尔曼。被问与戈贝尔对位时约基奇说这取决于当天状态，有时他打得好、有时我打得好；他称自己打森林狼的次数可能比对任何对手都多，双方彼此非常了解。被问若人生重来是否愿意，他答会做同样的事、犯同样的错，因为人从错误中学习。本条未写终场比分细节之外的比赛数据。",
+      "date": "2026-12-29",
+      "heat": "播放988、点赞28、评论23（yt-dlp元数据口径，2026-12-29扫描时）",
+      "kind": "对手发布会",
+      "recordedLabel": "",
+      "source": "YouTube · DNVR Sports",
+      "sourceUrl": "https://www.youtube.com/watch?v=K01YnpLl_64",
+      "tag": "戈贝尔",
+      "title": "约基奇赛后发布会谈戈贝尔对位：有时他打得好有时我打得好，我们太了解彼此"
     },
     {
       "body": "字幕总结：WagerTalk北京时间12月29日凌晨发布掘金战前瞻（自动字幕en-orig，博彩视角，仅作赛前舆情）。分析师Nick Parsons称周一晚四场比赛里森林狼对掘金是他挑出的两场之一，最终选择看好两队总分超过229.5分，并提醒下注前多比价；他还提到两队12月31日还将在明尼苏达再打一场，届时会根据本场结果调整判断。",
@@ -374,51 +407,29 @@
       "title": "官方掘金战进行中Shorts「The pack on full attack」：戈贝尔抢断带头冲"
     },
     {
-      "body": "采访原话总结：森林狼官方北京时间12月29日发布麦克丹尼尔斯赛后原声（自动字幕en-orig）。他称戈贝尔与约基奇对位不落下风、篮板拼抢不停；背靠背还能打出能量，靠的是 desperate for a win（极度渴望胜利），只是比掘金打得更拼。限制穆雷靠全场贴身压迫、不给轻松出手、每个球都干扰。谈戈贝尔踩线远投他笑称当时都不知道是谁投的、0-for-26的三分又没了。",
+      "body": "字幕总结：森林狼官方北京时间12月29日14:20发布麦克丹尼尔斯掘金战25分集锦（自动字幕en-orig）。字幕解说记录他开场干拔命中、随后上篮得手，单打穆雷拿到6分，又多次补扣把个人得分推到13分、19分；解说称他冲击篮筐的样子极具活力。终场113-101经Reuters与AP双源一致，麦克丹尼尔斯25分为全队最高。",
       "date": "2026-12-29",
-      "heat": "播放418、点赞28、评论3（yt-dlp元数据口径，2026-12-29补扫时）",
-      "kind": "赛后采访",
-      "recordedLabel": "补扫 · 实际补扫于12月29日 16:38",
-      "source": "YouTube · Minnesota Timberwolves（官方）",
-      "sourceUrl": "https://www.youtube.com/watch?v=Cid6lAQcyTc",
-      "tag": "",
-      "title": "麦克丹尼尔斯赛后原声：我们就是 desperate for a win，整晚贴身压迫穆雷"
-    },
-    {
-      "body": "字幕总结：The Injury Report北京时间12月29日凌晨发布库明加伤退片段（自动字幕en-orig）。字幕记录第三节首回合库明加绕掩护与桑托斯高速相撞倒地，解说称肩部撞击没有好结果、肩关节有时本就脆弱，桑托斯同样倒地；库明加起身后捂着右臂走向更衣室，解说感叹他本季打得好却总被伤病打断。简介明示他赛后吊着手臂离场、计划做MRI，后续诊断为右肩扭伤预计缺阵3至4周。",
-      "date": "2026-12-29",
-      "heat": "播放415、点赞4、评论3（yt-dlp元数据口径，2026-12-29扫描时）",
-      "kind": "伤情片段",
+      "heat": "播放434、点赞10、评论4（yt-dlp元数据口径，2026-12-29扫描时）",
+      "kind": "球员集锦",
       "recordedLabel": "",
-      "source": "YouTube · The Injury Report",
-      "sourceUrl": "https://www.youtube.com/watch?v=VodTTZ132dE",
-      "tag": "",
-      "title": "库明加伤退片段再走热：第三节首回合撞肩倒地，解说称肩关节本就脆弱"
-    },
-    {
-      "body": "字幕总结：Doc's Sports北京时间12月29日凌晨发布掘金战前瞻（自动字幕en-orig，博彩视角，仅作赛前舆情）。分析者称森林狼昨晚刚在金州输球、马上飞丹佛打高原背靠背，是最差的赛程落点；爱德华兹还没回来、多人伤停，球队近况下滑，而掘金四连胜且昨晚主场大胜。WagerTalk同日节目亦称森林狼近6场只赢1场、掘金交易后四连胜，残阵与旅行叠加是本场最大变量。",
-      "date": "2026-12-29",
-      "heat": "播放377、点赞26（yt-dlp元数据口径，2026-12-29扫描时）",
-      "kind": "掘金战前瞻",
-      "recordedLabel": "",
-      "source": "YouTube · Doc's Sports Picks",
-      "sourceUrl": "https://www.youtube.com/watch?v=9_BunCgRfM8",
-      "tag": "",
-      "title": "掘金战前瞻视频：森林狼背靠背飞高原太吃亏，爱德华兹未归又逢掘金四连胜"
-    },
-    {
-      "body": "采访原话总结：森林狼官方北京时间12月29日发布芬奇赛后采访（自动字幕en-orig），标题为「我们知道打这支球队意味着什么」。芬奇称这是出色的团队胜利，特别点名科迪·威廉姆斯攻防两端定基调、戈贝尔表现特殊且极具统治力；他说戈贝尔防守精彩、篮板不知疲倦、6次助攻处理球全对，「没有他我们肯定赢不了这场」。他还夸麦克丹尼尔斯攻防俱佳、布鲁姆是聪明的安全出球点，并承认末段执行有进步但失误仍偏多。",
-      "date": "2026-12-29",
-      "heat": "播放350、点赞22、评论3（yt-dlp元数据口径，2026-12-29补扫时）",
-      "kind": "赛后采访",
-      "recordedLabel": "补扫 · 实际补扫于12月29日 15:06",
       "source": "YouTube · Minnesota Timberwolves（官方）",
-      "sourceUrl": "https://www.youtube.com/watch?v=rhOwNmmwaPU",
-      "tag": "戈贝尔",
-      "title": "芬奇赛后盛赞戈贝尔：没有他我们肯定赢不了，科迪定下全场基调"
+      "sourceUrl": "https://www.youtube.com/watch?v=sEKdNfvodFs",
+      "tag": "麦克丹尼尔斯",
+      "title": "官方麦克丹尼尔斯25分集锦上线：开场干拔、补扣连发，第三节已砍19分"
     }
   ],
   "offcourt": [
+    {
+      "body": "视频文案总结：森林狼官方北京时间12月29日11:11发布Shorts，标题为「Peep the toes（看看脚趾）」，标签明示三球；该短片无可用自动字幕，本条只依据标题与标签，未编造画面人物动作。",
+      "date": "2026-12-29",
+      "heat": "播放5833、点赞231、评论14（yt-dlp元数据口径，2026-12-29扫描时）",
+      "kind": "官方动态",
+      "recordedLabel": "",
+      "source": "YouTube · Minnesota Timberwolves（官方）",
+      "sourceUrl": "https://www.youtube.com/watch?v=GHN94kElsgs",
+      "tag": "三球",
+      "title": "官方Shorts「Peep the toes」走热：标签同框三球，播放量居本轮官方短片前列"
+    },
     {
       "body": "视频文案总结：Ball Facts北京时间12月29日掘金战陪看直播进行中（直播无字幕，只依据标题与简介文案）。简介称森林狼力争止住两连败、在西部竞争中站稳，掘金则带着四连胜势头；标题直接以三球对约基奇为卖点，延续该频道勇士战陪看三球的热度。本条未编造直播画面与实时比分。",
       "date": "2026-12-29",
@@ -497,6 +508,17 @@
       "title": "官方Shorts「Rudy from Minnesota」走热：戈贝尔远投踩线回看成全场名场面"
     },
     {
+      "body": "视频文案总结：森林狼官方北京时间12月29日11:52发布Shorts，标题只有三个「🔜」表情，为掘金战进行中的造势短片；自动字幕仅有音乐标记，本条只依据标题与发布时间，未编造画面人物。",
+      "date": "2026-12-29",
+      "heat": "播放1354、点赞109、评论5（yt-dlp元数据口径，2026-12-29扫描时）",
+      "kind": "官方动态",
+      "recordedLabel": "",
+      "source": "YouTube · Minnesota Timberwolves（官方）",
+      "sourceUrl": "https://www.youtube.com/watch?v=1xUJQWNTVl4",
+      "tag": "",
+      "title": "官方Shorts连发三个「🔜」造势：掘金战进行中发布，无字幕只剩悬念感"
+    },
+    {
       "body": "字幕总结：森林狼官方北京时间12月29日发布Shorts（自动字幕en-orig，标签同框麦克丹尼尔斯与戈贝尔）。字幕中麦克丹尼尔斯称戈贝尔是名人堂级防守者、没人能对付约基奇只有他能，球队信任这个对位；回到主场再战掘金，要延续同样的防守强度，靠防守赢球。",
       "date": "2026-12-29",
       "heat": "播放1009、点赞110、评论6（yt-dlp元数据口径，2026-12-29补扫时）",
@@ -506,6 +528,17 @@
       "sourceUrl": "https://www.youtube.com/watch?v=YWBP6TGnZz4",
       "tag": "",
       "title": "官方Shorts「In Rudy we trust」：麦克丹尼尔斯称只有戈贝尔能对付约基奇"
+    },
+    {
+      "body": "字幕总结：森林狼官方北京时间12月29日12:50发布Shorts（自动字幕en-orig），标题称这记发球执行得完美无瑕，标签明示多森姆。字幕只收录解说短句，称完成防守后把球放进；本条不编造更多回合细节。",
+      "date": "2026-12-29",
+      "heat": "播放684、点赞27、评论1（yt-dlp元数据口径，2026-12-29扫描时）",
+      "kind": "官方动态",
+      "recordedLabel": "",
+      "source": "YouTube · Minnesota Timberwolves（官方）",
+      "sourceUrl": "https://www.youtube.com/watch?v=YYFiuCUo_7k",
+      "tag": "多森姆",
+      "title": "官方Shorts「这记发球完美执行」：标签明示多森姆，防守后完成终结"
     },
     {
       "body": "字幕总结：森林狼官方北京时间12月29日发布Shorts（自动字幕en-orig，标签麦克丹尼尔斯），标题明示第三节麦克丹尼尔斯已得21分。字幕只收录解说短句：戈贝尔干扰、防守转进攻、漂亮的抢断。本条不编造回合细节。",
@@ -519,6 +552,17 @@
       "title": "官方Shorts「21PTS and we're still in Q3」：麦克丹尼尔斯第三节已砍21分"
     },
     {
+      "body": "字幕总结：森林狼官方北京时间12月29日12:25发布Shorts（自动字幕en-orig），标题明示布鲁姆快速拿到6分。字幕解说记录他一球打板入筐、现场欢呼；Reuters战报确认他本场替补贡献10分。本条不编造其余回合细节。",
+      "date": "2026-12-29",
+      "heat": "播放548、点赞16、评论4（yt-dlp元数据口径，2026-12-29扫描时）",
+      "kind": "官方动态",
+      "recordedLabel": "",
+      "source": "YouTube · Minnesota Timberwolves（官方）",
+      "sourceUrl": "https://www.youtube.com/watch?v=PLJak0me_J4",
+      "tag": "布鲁姆",
+      "title": "官方Shorts「布鲁姆快速6分」：残阵奇兵上半场连得6分镜头"
+    },
+    {
       "body": "视频文案总结：森林狼官方北京时间12月29日发布Shorts，标题问「谁准备好深夜篮球了？」，为客战掘金的赛前造势短片；该短片无可用字幕，本条只依据标题与标签，未编造画面人物。",
       "date": "2026-12-29",
       "heat": "播放465、点赞25、评论11（yt-dlp元数据口径，2026-12-29扫描时）",
@@ -528,6 +572,17 @@
       "sourceUrl": "https://www.youtube.com/watch?v=c31jdEJwsnM",
       "tag": "",
       "title": "官方Shorts「Who's ready for some late night hoops?」掘金战前造势"
+    },
+    {
+      "body": "字幕总结：森林狼官方北京时间12月29日12:39发布Shorts（自动字幕en-orig），标题「SLIM SLAM」、标签明示麦克丹尼尔斯。字幕解说称防守外扩后一记小抛传正好送到麦克丹尼尔斯手中，他起跳完成终结。本条只依据标题、标签与字幕短句。",
+      "date": "2026-12-29",
+      "heat": "播放414、点赞24、评论2（yt-dlp元数据口径，2026-12-29扫描时）",
+      "kind": "官方动态",
+      "recordedLabel": "",
+      "source": "YouTube · Minnesota Timberwolves（官方）",
+      "sourceUrl": "https://www.youtube.com/watch?v=9DHjtvqoZSs",
+      "tag": "麦克丹尼尔斯",
+      "title": "官方Shorts「SLIM SLAM」：麦克丹尼尔斯接小抛传完成扣篮"
     },
     {
       "body": "字幕总结：森林狼官方北京时间12月29日发布Shorts（自动字幕en-orig，标签同框科迪·威廉姆斯与麦克丹尼尔斯）。字幕解说明示约翰逊丢球、威廉姆斯防守做得好并完成扣篮。本条不编造更多回合细节。",
@@ -583,62 +638,7 @@
       "sourceUrl": "https://www.youtube.com/watch?v=EzxzOX0fFU0",
       "tag": "",
       "title": "官方Shorts「Another day at the office」：科迪·威廉姆斯掘金战前日常"
-    },
-    {
-      "body": "视频文案总结：森林狼官方北京时间12月29日12:49发布Shorts，标题「RIM ROCKING RU」、标签明示戈贝尔，为掘金战中戈贝尔的扣篮镜头；本条只依据标题与标签，未编造画面细节。",
-      "date": "2026-12-29",
-      "heat": "播放145、点赞4、评论2（yt-dlp元数据口径，2026-12-29补扫时）",
-      "kind": "官方动态",
-      "recordedLabel": "补扫 · 实际补扫于12月29日 13:35",
-      "source": "YouTube · Minnesota Timberwolves（官方）",
-      "sourceUrl": "https://www.youtube.com/watch?v=U7emwIC8G0M",
-      "tag": "",
-      "title": "官方Shorts「RIM ROCKING RU」：戈贝尔掘金战扣篮镜头"
-    },
-    {
-      "body": "视频文案总结：森林狼官方北京时间12月29日09:28发布Shorts，标题「Made it to the mountains（到山里了）」，为球队抵达丹佛、备战今日11:30客场对掘金的到达动态；该短片无字幕，本条只依据标题与发布时间，未编造画面人物。",
-      "date": "2026-12-29",
-      "heat": "播放61、点赞16、评论1（yt-dlp元数据口径，2026-12-29扫描时，发布约10分钟）",
-      "kind": "官方动态",
-      "recordedLabel": "补扫 · 实际补扫于12月29日 09:36",
-      "source": "YouTube · Minnesota Timberwolves（官方）",
-      "sourceUrl": "https://www.youtube.com/watch?v=-QHkSKLheL0",
-      "tag": "",
-      "title": "官方Shorts今晨更新「Made it to the mountains」：森林狼已抵达丹佛高原"
-    },
-    {
-      "body": "字幕总结：森林狼官方北京时间12月29日发布Shorts（自动字幕en-orig），标题「244天后……手感还在」。字幕里解说喊迪文琴佐远距离出手命中，并提到他的三分产量正是球队需要的；结合他圣诞大战时隔八个月复出、今日掘金战继续出场，官方以此短片强调他投射状态回归。本条只依据标题与字幕短句。",
-      "date": "2026-12-29",
-      "heat": "播放52、点赞8、评论2（yt-dlp元数据口径，2026-12-29扫描时）",
-      "kind": "官方短片",
-      "recordedLabel": "",
-      "source": "YouTube · Minnesota Timberwolves（官方）",
-      "sourceUrl": "https://www.youtube.com/watch?v=o23tdVVZU_s",
-      "tag": "迪文琴佐",
-      "title": "官方Shorts「244 days later… still got it」：迪文琴佐远投手感还在"
-    },
-    {
-      "body": "视频文案总结：NBA官方YouTube发布题为“Game Recap: Timberwolves 113, Nuggets 101 (Dec. 28)”的赛后回顾视频，简介确认森林狼以113-101击败掘金。",
-      "date": "2026-12-29",
-      "heat": "",
-      "kind": "视频集锦",
-      "recordedLabel": "",
-      "source": "YouTube NBA官方账号",
-      "sourceUrl": "https://www.youtube.com/watch?v=vkxiTZ4lQeM",
-      "tag": "",
-      "title": "NBA官方Game Recap：森林狼113-101掘金，赛后回顾视频上线"
-    },
-    {
-      "body": "视频文案总结：Sportsnet发布12月29日掘金战集锦，时长3分06秒，文案点明麦克丹尼尔斯得到25分、戈贝尔17分20篮板，带领森林狼113-101击败掘金。",
-      "date": "2026-12-29",
-      "heat": "",
-      "kind": "视频集锦",
-      "recordedLabel": "",
-      "source": "Sportsnet视频集锦",
-      "sourceUrl": "https://www.sportsnet.ca/nba/video/nba-highlights-timberwolves-113-nuggets-101/",
-      "tag": "麦克丹尼尔斯",
-      "title": "Sportsnet掘金战集锦上线：3分06秒回看麦克丹尼尔斯25分与戈贝尔17分20篮板"
     }
   ],
-  "lastSuccessfulRefreshAt": "2026年12月29日 18:00（北京时间）"
+  "lastSuccessfulRefreshAt": "2026年12月29日 18:06（北京时间）"
 }
