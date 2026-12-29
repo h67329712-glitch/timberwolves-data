@@ -1,6 +1,6 @@
 {
   "intro": "1989年建队，主场位于明尼阿波利斯标靶中心（Target Center），隶属西部西北赛区。核心由爱德华兹、三球（拉梅洛·鲍尔）、戈贝尔与麦克丹尼尔斯领衔，是一支以防守立身、锋线天赋出众的球队。",
-  "updatedLabel": "2026年12月29日 21:37（北京时间）多路扫描更新 · 视频深扫已补强",
+  "updatedLabel": "2026年12月29日 23:33（北京时间）多路扫描更新 · 视频深扫已补强",
   "status": {
     "awayRecord": "12-4",
     "defenseNote": "防守效率108.6，联盟第3",
@@ -330,6 +330,17 @@
       "title": "NBA官方Nightly Recap上线：森林狼掘金战占6:30起整段，赛后发布会片段收尾"
     },
     {
+      "body": "字幕总结：NBA畫上星號北京时间12月29日20:22发布当日复盘（自动字幕zh-TW），后半段专讲森林狼掘金战。节目称掘金侧翼倒光、被迫让约基奇深沉退，禁区上半场被森林狼打爆，篮板56比37大幅落后、戈贝尔一人抓20个；约基奇虽有32分，但一对一几乎吃不掉戈贝尔，多靠外线三分与穆雷挡拆下滑取分，戈贝尔单防近乎完美。节目还调侃他险些命中生涯首记三分、全场已疯狂庆祝却踩线，鞋子太大号。终场113-101经Reuters与AP双源一致，未写四节比分。",
+      "date": "2026-12-29",
+      "heat": "播放12586、点赞317、评论24（yt-dlp元数据口径，2026-12-29扫描时）",
+      "kind": "中文赛后复盘",
+      "recordedLabel": "",
+      "source": "YouTube · NBA畫上星號",
+      "sourceUrl": "https://www.youtube.com/watch?v=m8comUF2ONc",
+      "tag": "戈贝尔",
+      "title": "中文复盘「星号观测站」今晚更新：戈贝尔一对一近乎完美锁死约基奇，踩线三分只差鞋码"
+    },
+    {
       "body": "字幕总结：The Injury Report北京时间12月29日02:18发布库明加伤退片段（自动字幕en-orig）。字幕中解说称库明加刚伤愈复出、第三节初试图挤过掩护时与桑托斯高速相撞，两人同时倒地，肩部撞击位置令人担忧；库明加随后起身走回更衣室，解说感叹他本季打得好时总被伤病打断，只希望他能获得一段连续出场时间。简介明示其右肩受伤、赛后以吊带固定离场并计划做MRI；后续确诊右肩AC关节扭伤、预计缺阵3至4周已见空间伤病板块，本条只补受伤瞬间依据，未写终场比分。",
       "date": "2026-12-29",
       "heat": "播放6154、点赞25、评论3（yt-dlp元数据口径，2026-12-29扫描时）",
@@ -405,17 +416,6 @@
       "sourceUrl": "https://www.youtube.com/watch?v=Zhm8p9bAZrs",
       "tag": "",
       "title": "NBA Japan全联盟集锦上线：森林狼掘金段从9:26开始"
-    },
-    {
-      "body": "字幕总结：Timberwolves Digest北京时间12月29日07:17发布（自动字幕en-orig）。节目称贝兰热12月14日在犹他左膝扭伤前森林狼防守联盟最佳，此后6场跌到第27；他场均1.4次封盖，戈贝尔与他同时不在场时防守篮板从联盟前五掉到平均以下。节目引用The Athletic随队记者Jon Krawczynski的判断：森林狼后场与锋线天赋充足但前场单薄，下一步不该再补后卫，而要找能与戈贝尔搭档的内线；如今莱尔斯被迫顶中锋、布鲁姆角色变大，交易截止日前补防守型大个子成关键。",
-      "date": "2026-12-29",
-      "heat": "播放609、点赞15、评论6（yt-dlp元数据口径，2026-12-29扫描时）",
-      "kind": "阵容分析",
-      "recordedLabel": "",
-      "source": "YouTube · Timberwolves Digest",
-      "sourceUrl": "https://www.youtube.com/watch?v=PTHriWGhEMM",
-      "tag": "",
-      "title": "Timberwolves Digest今晨分析：贝兰热倒下后防守从联盟最佳跌到第27，急需戈贝尔替补中锋"
     }
   ],
   "offcourt": [
@@ -484,6 +484,17 @@
       "sourceUrl": "https://www.youtube.com/watch?v=huYJWLsFOrQ",
       "tag": "三球",
       "title": "Ball Facts合集「三球笑逐颜开」：赛后采访打包三球、麦克丹尼尔斯、芬奇与科迪"
+    },
+    {
+      "body": "视频文案总结：YouTube Shorts文案引述“他们牵着手，不能这样，Natalie！”，画面主题是三球与麦克丹尼尔斯在罚球线牵手卡位，被调侃为明尼苏达新的卡位技巧与友谊力量；标签包含NBA与ESPN。素材未明示播放或点赞数字。",
+      "date": "2026-12-29",
+      "heat": "",
+      "kind": "视频总结",
+      "recordedLabel": "",
+      "source": "YouTube Shorts（NBA主题短片）",
+      "sourceUrl": "https://www.youtube.com/shorts/EQK4jCZ1gyw",
+      "tag": "三球",
+      "title": "三球与麦克丹尼尔斯牵手卡位走红：新卡位技巧被调侃成友谊力量"
     },
     {
       "body": "视频文案总结：新剪辑记录三球在掘金战发边线球时没有传球、直接投篮，随后又完成抢断并得分。文案以笑哭表情点题，突出这一回合的戏剧性。",
@@ -627,18 +638,7 @@
       "sourceUrl": "https://www.youtube.com/watch?v=b2jA32yfces",
       "tag": "",
       "title": "官方Shorts「ZAY FOR TREY」：埃文斯掘金战三分镜头上线"
-    },
-    {
-      "body": "字幕总结：森林狼官方北京时间12月29日发布Shorts（自动字幕en-orig），以扫帚表情玩布鲁姆姓氏梗。字幕解说提到莱尔斯找到布鲁姆完成扣篮、布鲁姆拿到10分；Reuters战报亦确认他替补贡献10分，是残阵森林狼第二节拉开比分的奇兵。",
-      "date": "2026-12-29",
-      "heat": "播放315、点赞17、评论1（yt-dlp元数据口径，2026-12-29补扫时）",
-      "kind": "官方动态",
-      "recordedLabel": "补扫 · 实际补扫于12月29日 15:06",
-      "source": "YouTube · Minnesota Timberwolves（官方）",
-      "sourceUrl": "https://www.youtube.com/watch?v=tPLDwStZFpI",
-      "tag": "布鲁姆",
-      "title": "官方Shorts「Broome coming to sweep」：布鲁姆替补10分，扫帚梗庆祝奇兵表现"
     }
   ],
-  "lastSuccessfulRefreshAt": "2026年12月29日 21:37（北京时间）"
+  "lastSuccessfulRefreshAt": "2026年12月29日 23:33（北京时间）"
 }
