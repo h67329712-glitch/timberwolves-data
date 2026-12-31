@@ -1,6 +1,61 @@
 {
   "court": [
     {
+      "body": "字幕总结：Sports On Prime北京时间1月1日05:22发布赛前节目（自动字幕en-orig），泰勒·鲁克斯与克里斯·保罗、布莱克·格里芬、凯尔·洛瑞在LED球场拆解穆雷与三球。后半段专谈三球：森林狼让他更多无球切入、借戈贝尔掩护接活球进攻，面对约基奇协防时他不再执着于自己得分或送出助攻，而是提前把球分给弱侧、让队友完成终结；保罗称年轻时总想包办每一回合，如今三球开始读防守、打简单球，这正是他的成长。",
+      "date": "2027-01-01",
+      "heat": "播放532、点赞23、评论1（yt-dlp元数据口径，2027-01-01扫描时）",
+      "kind": "赛前拆解",
+      "recordedLabel": "补扫 · 实际补扫于1月1日 06:40",
+      "source": "YouTube · Sports On Prime（NBA on Prime）",
+      "sourceUrl": "https://www.youtube.com/watch?v=6BdwxYq5X1A",
+      "tag": "三球",
+      "title": "NBA on Prime今晨05:22拆三球进化：无球切入接活球，学会打简单球、不再非要自己终结"
+    },
+    {
+      "body": "视频文案总结：森林狼官方YouTube Shorts北京时间1月1日06:30发布「IT'S WHAT HE DOES. 🥶」，简介标签明确指向三球；该短片无可用字幕，依据仅为标题与标签，不编造具体回合与原话。",
+      "date": "2027-01-01",
+      "heat": "播放68、点赞10、评论1（yt-dlp元数据口径，2027-01-01扫描时）",
+      "kind": "官方Shorts",
+      "recordedLabel": "补扫 · 实际补扫于1月1日 06:40",
+      "source": "YouTube · Minnesota Timberwolves（官方）",
+      "sourceUrl": "https://www.youtube.com/watch?v=Kr8nm7_e3q0",
+      "tag": "三球",
+      "title": "官方Shorts今晨06:30新发三球片段「IT'S WHAT HE DOES」"
+    },
+    {
+      "body": "采访原话总结：森林狼官方北京时间1月1日05:34发布芬奇赛前采访（自动字幕en-orig）。芬奇预计掘金会围绕约基奇做调整，森林狼需提前准备应对；他称赞戈贝尔上一场带伤员阵容打出17分20篮板6助攻是领导力体现，替补席的埃文斯防守、科迪·威廉姆斯进攻都抓住了机会。谈到三球，他确认那记0.2秒边线球直接抛筐是球队谈过的正确打法，只可惜麦克丹尼尔斯被卡住没能补篮；三球上一场进攻不算最佳但防守很好、末节多次制造防守回合，芬奇认为他的防守影响力确实存在。",
+      "date": "2027-01-01",
+      "heat": "播放42、点赞6，评论数未显示（yt-dlp元数据口径，2027-01-01扫描时）",
+      "kind": "官方采访",
+      "recordedLabel": "补扫 · 实际补扫于1月1日 06:40",
+      "source": "YouTube · Minnesota Timberwolves（官方）",
+      "sourceUrl": "https://www.youtube.com/watch?v=7MwVMG_OSek",
+      "tag": "三球",
+      "title": "芬奇官方赛前采访今晨05:34：三球0.2秒边线球是正确选择，防守影响力真实存在"
+    },
+    {
+      "body": "字幕总结：Chaz NBA北京时间1月1日06:16发布比赛片段（自动字幕en-orig）。戈贝尔此前进攻中肘部无意打到邓恩，随后死球时邓恩上前理论并推搡其喉部区域，现场一度以为他会被驱逐；裁判回看后判定为不必要的面部非法接触、一级恶意犯规，戈贝尔获得两次罚球且森林狼保留球权。解说称这组对决已是联盟最火爆的宿敌之一。比赛当时尚未结束，本条不写比分。",
+      "date": "2027-01-01",
+      "heat": "播放4774、点赞126、评论45（yt-dlp元数据口径，2027-01-01扫描时）",
+      "kind": "比赛片段",
+      "recordedLabel": "补扫 · 实际补扫于1月1日 06:40",
+      "source": "YouTube · Chaz NBA",
+      "sourceUrl": "https://www.youtube.com/watch?v=rEMcTG-3Bxg",
+      "tag": "戈贝尔",
+      "title": "跨年再战火药味拉满：邓恩推搡戈贝尔喉部只吃一级恶意犯规，未被驱逐"
+    },
+    {
+      "body": "字幕总结：Timberwolves Digest北京时间1月1日03:26更新（自动字幕en-orig），转述FOX 9记者亨利·莱克在播客中的说法：消息源指向爱德华兹以1月18日客场战尼克斯为复出目标日，若届时状态未完全恢复，窗口延至1月18日至27日；这与此前沙姆斯报道的1月中下旬复出、已开始场上训练的口径吻合。视频强调球队官方尚未确认具体日期，下一步观察他何时完整参加合练。",
+      "date": "2027-01-01",
+      "heat": "播放2302、点赞66、评论6（yt-dlp元数据口径，2027-01-01扫描时）",
+      "kind": "伤病动态",
+      "recordedLabel": "补扫 · 实际补扫于1月1日 06:40",
+      "source": "YouTube · Timberwolves Digest",
+      "sourceUrl": "https://www.youtube.com/watch?v=m_Zv_fvSeEI",
+      "tag": "爱德华兹",
+      "title": "爱德华兹复出窗口更新：FOX 9记者称目标1月18日战尼克斯，最迟延至1月27日"
+    },
+    {
       "body": "字幕总结：Guy Boston Sports 12月31日发布跨年九场前瞻（自动字幕en-orig）。谈到掘金再战森林狼，他认为森林狼对位掘金一向打得好、禁区得分与篮板占优，戈贝尔未必能完全限制约基奇得分，但能把他压在篮板与助攻上、不让他串联全队；他同时指出掘金防挡拆持球人与拉开投篮较好，三球面对掘金时容易被逼入高难度拉开投篮。森林狼伤员众多，他仍倾向看好森林狼一方。",
       "date": "2026-12-31",
       "heat": "播放1597、点赞64、评论18（yt-dlp元数据口径，2026-12-31扫描时）",
@@ -164,61 +219,6 @@
       "sourceUrl": "https://m.czsdzl.com/tag/68.html",
       "tag": "科迪·威廉姆斯",
       "title": "美记称森林狼用科迪·威廉姆斯600万美元到期合同询价，目标补强替补"
-    },
-    {
-      "body": "KFAN赛前页确认，掘金与森林狼将于周四在标靶中心交手，美东时间16:00、北京时间1月1日05:00开球；页面同时列出双方伤病报告与赛程，并回顾掘金12月28日在主场以101-113不敌森林狼。此战是两队三天内第二次碰面，森林狼战绩22胜12负、掘金18胜13负，与官方及通讯社口径一致。",
-      "date": "2026-12-31",
-      "heat": "",
-      "kind": "赛前前瞻",
-      "recordedLabel": "",
-      "source": "KFAN FM 100.3 / iHeart",
-      "sourceUrl": "https://kfan.iheart.com/content/2026-12-31-nuggets-vs-timberwolves-time-tv-stream-dec-31/",
-      "tag": "掘金",
-      "title": "KFAN跨年战观赛指南：22胜12负森林狼主场再战18胜13负掘金，美东16:00开球"
-    },
-    {
-      "body": "Pro Football Network 12月31日报道，ESPN的Shams Charania此前披露奇才曾与森林狼谈判；随队记者Dane Moore在周三的Wolves Collective直播中透露，他听说奇才开出的价格是戈贝尔、多森姆和贝兰热，并直言这太疯狂。报道同时整理了球迷对该要价的吐槽，素材未显示交易有任何实质进展。",
-      "date": "2026-12-31",
-      "heat": "",
-      "kind": "交易流言",
-      "recordedLabel": "",
-      "source": "Pro Football Network（引Dane Moore直播）",
-      "sourceUrl": "https://www.profootballnetwork.com/nba/nba-fans-roast-wizards-reported-anthony-davis-price-timberwolves-trade-talks/",
-      "tag": "戈贝尔",
-      "title": "奇才为浓眉向森林狼要价戈贝尔、多森姆与贝兰热，随队记者称这报价太疯狂"
-    },
-    {
-      "body": "前瞻页列明，掘金与森林狼将于美东12月31日16:00在标靶中心交手，即北京时间1月1日05:00；赛前掘金18胜13负、森林狼22胜12负，双方共有10名球员列入伤病报告。具体伤员状态以官方赛前报告为准。",
-      "date": "2026-12-31",
-      "heat": "",
-      "kind": "前瞻",
-      "recordedLabel": "",
-      "source": "IntellaWin前瞻页",
-      "sourceUrl": "https://intellawin.com/nba/denver-nuggets-vs-minnesota-timberwolves-prediction-2026-12-31/",
-      "tag": "掘金",
-      "title": "掘金再战前瞻页更新：森林狼22胜12负主场迎敌，双方共10人列入伤病报告"
-    },
-    {
-      "body": "赛前前瞻：三天内再战，森林狼刚在丹佛以113-101赢下掘金，北京时间1月1日05:00回到标靶中心再交手。森林狼22胜12负排西部第四、主场10胜8负、近10场4胜6负；掘金18胜13负排西部第七、客场11胜6负、近10场6胜4负。两队上一场就是互相交手，之后都休息了两天，体能上打平，但两边各缺四五个轮换，深度都打了折扣。",
-      "date": "2026-12-31",
-      "heat": "",
-      "kind": "赛前前瞻",
-      "recordedLabel": "",
-      "source": "有球说赛前分析（引ESPN伤病报告）",
-      "sourceUrl": "https://youqiushuo.com/fenxi/minnesota-timberwolves-vs-denver-nuggets-2027-01-01/",
-      "tag": "掘金",
-      "title": "森林狼1月1日05:00主场再战掘金前瞻：双方各缺四五名轮换、均休息两天"
-    },
-    {
-      "body": "SportsbookWire 12月31日赛前前瞻写道，掘金与森林狼周四在明尼阿波利斯Target Center相遇，美东16:00开球（北京时间1月1日05:00），由Prime转播。森林狼22胜12负、掘金18胜13负，赛季系列赛森林狼1-0领先；双方主客场连打的上一场，森林狼在丹佛113-101取胜。",
-      "date": "2026-12-31",
-      "heat": "",
-      "kind": "赛前前瞻",
-      "recordedLabel": "",
-      "source": "SportsbookWire / USA Today",
-      "sourceUrl": "https://sportsbookwire.usatoday.com/story/sports/nba/2026/12/31/nuggets-at-timberwolves-odds-picks-and-predictions/93432393007/",
-      "tag": "掘金",
-      "title": "跨年再战掘金前瞻：22胜12负森林狼主场迎18胜13负掘金，赛季系列赛1-0领先"
     }
   ],
   "games": [
@@ -392,8 +392,19 @@
     ]
   },
   "intro": "1989年建队，主场位于明尼阿波利斯标靶中心（Target Center），隶属西部西北赛区。核心由爱德华兹、三球（拉梅洛·鲍尔）、戈贝尔与麦克丹尼尔斯领衔，是一支以防守立身、锋线天赋出众的球队。",
-  "lastSuccessfulRefreshAt": "2026年12月31日 23:39（北京时间）",
+  "lastSuccessfulRefreshAt": "2027年1月1日 06:40（北京时间）",
   "offcourt": [
+    {
+      "body": "视频文案总结：森林狼官方YouTube Shorts北京时间1月1日03:31发布跨年短片「HAPPY 2026-7 FROM THE WOLVES 😝🪩🎉」，简介带多森姆、跨年夜与2026/2027标签，自动字幕仅检出「Six seven」一句；不编造其他画面与原话。这是本轮检出的官方跨年场外内容中热度最高的一条。",
+      "date": "2027-01-01",
+      "heat": "播放11480、点赞862、评论36（yt-dlp元数据口径，2027-01-01扫描时）",
+      "kind": "官方Shorts",
+      "recordedLabel": "补扫 · 实际补扫于1月1日 06:40",
+      "source": "YouTube · Minnesota Timberwolves（官方）",
+      "sourceUrl": "https://www.youtube.com/watch?v=dCYKo_g-RX4",
+      "tag": "多森姆",
+      "title": "官方跨年Shorts「HAPPY 2026-7 FROM THE WOLVES」今晨03:31上线，多森姆标签出镜"
+    },
     {
       "body": "视频文案总结：NBA on Prime官方Instagram北京时间12月31日06:30发布短片，三球穿黑色连帽衫被问罐子里有多少颗绿色糖果，笑着作答（公开检索摘要未明示他猜的数字，不编造）。同内容Facebook版同步发布。",
       "date": "2026-12-31",
@@ -602,17 +613,6 @@
       "sourceUrl": "https://www.youtube.com/watch?v=PivRlnsy81w",
       "tag": "",
       "title": "Flagrant Howls年终预测局：有人押森林狼至少55胜，戈贝尔踩线三分成最惨坏账"
-    },
-    {
-      "body": "字幕总结：森林狼官方新发Shorts（自动字幕en-orig），标题明示戈贝尔17分20篮板6助攻。字幕收录赛后声音：被问戈贝尔表现时对方称他打得太好了，封盖、罚球、传球样样有，今晚完全压过对位；被问那记踩线远投是否算三分时答「应该算给他」。标签同框多森姆与戈贝尔。",
-      "date": "2026-12-30",
-      "heat": "播放2353、点赞127、评论3（yt-dlp元数据口径，2026-12-30扫描时）",
-      "kind": "官方动态",
-      "recordedLabel": "",
-      "source": "YouTube · Minnesota Timberwolves（官方）",
-      "sourceUrl": "https://www.youtube.com/watch?v=uSluIPOJ2KU",
-      "tag": "戈贝尔",
-      "title": "官方Shorts「BIG RU dominated from the jump」：17分20篮板6助攻，多森姆称那记三分该算给他"
     }
   ],
   "status": {
@@ -629,5 +629,5 @@
     "westRank": "西部第4",
     "wins": 22
   },
-  "updatedLabel": "2026年12月31日 23:39（北京时间）补扫更新 · 视频深扫已补强"
+  "updatedLabel": "2027年1月1日 06:40（北京时间）补扫更新 · 视频深扫已补强"
 }
