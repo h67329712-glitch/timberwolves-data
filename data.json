@@ -45,6 +45,17 @@
       "title": "Locked On Nuggets今晨06:11复盘：掘金媒体承认森林狼就是恨他们，多森姆领衔照样把掘金打到没脾气"
     },
     {
+      "body": "DAZN北京时间12月31日08:14发布，援引ESPN的Shams Charania称库明加右肩肩锁关节扭伤预计缺阵三至四周，爱德华兹则瞄准1月中下旬复出，两人有望在相近时间回归，森林狼有机会在2月迎来完整阵容。文章还展望全员健康后的首发为三球、爱德华兹、库明加、麦克丹尼尔斯与戈贝尔，多森姆担任第六人；并指出球队防守仍是立身之本，戈贝尔与麦克丹尼尔斯是防守骨架。",
+      "date": "2026-12-31",
+      "heat": "网页报道，平台未明示播放/点赞/评论（2026-12-31扫描时）",
+      "kind": "伤病动态",
+      "recordedLabel": "",
+      "source": "DAZN News US · Joshua Valdez",
+      "sourceUrl": "https://news-frontend.news.dazn-stage.com/en-US/news/basketball/jonathan-kuminga-injury-timberwolves-anthony-edwards-nuggets-rudy-gobert-lamelo-ball/foyb34lqz0mh1npk83amn199a",
+      "tag": "库明加",
+      "title": "DAZN今晨08:14：库明加预计缺阵三至四周、爱德华兹瞄准1月中下旬，两人有望同期回归"
+    },
+    {
       "body": "视频文案总结：Mile High Sports的Pickaxe and Roll北京时间12月31日02:46发布（该视频无自动字幕，依据为视频简介文案，不编造画面与原话）。简介称主持人Ryan Blackburn复盘掘金周一负于森林狼一战、表达对丹佛打这组对位方式的挫败，并展望北京时间1月1日05:00的跨年再战与掘金进入2027年的调整方向。与Locked On Nuggets今晨节目嘉宾同为丹佛媒体圈、主题相近，本条只作对手赛前心态的补充记录。",
       "date": "2026-12-31",
       "heat": "播放1453、点赞34、评论16（yt-dlp元数据口径，2026-12-31扫描时）",
@@ -208,17 +219,6 @@
       "sourceUrl": "https://www.youtube.com/watch?v=-tENZQsiXQk",
       "tag": "三球",
       "title": "Timberwolves Today热议：阿德尔曼赛后暗讽三球防守，森林狼曾询价浓眉未果"
-    },
-    {
-      "body": "字幕总结：Denver Sports 104.3《Shapiro and Piro》北京时间12月30日18:34发布（自动字幕en-orig）。主持人直言掘金就是过不了森林狼这关：没有库明加、没有爱德华兹，三球这场甚至算不上打得好，森林狼仍在掘金主场把对手打到没脾气，并称明尼苏达在风格上完全克制掘金、是掘金最难受的对位。终场113-101已用NBA官方集锦与Field Level Media通讯稿双源核对一致。",
-      "date": "2026-12-30",
-      "heat": "播放1156、评论5（yt-dlp元数据口径，2026-12-30补扫时；点赞元数据未明示）",
-      "kind": "对手媒体热议",
-      "recordedLabel": "补扫 · 实际补扫于12月30日 23:35",
-      "source": "YouTube · Denver Sports 104.3",
-      "sourceUrl": "https://www.youtube.com/watch?v=xii0uJACxgI",
-      "tag": "三球",
-      "title": "丹佛电台今晚认栽：森林狼就是掘金的克星，三球没打好照样在客场压制"
     }
   ],
   "games": [
@@ -392,7 +392,7 @@
     ]
   },
   "intro": "1989年建队，主场位于明尼阿波利斯标靶中心（Target Center），隶属西部西北赛区。核心由爱德华兹、三球（拉梅洛·鲍尔）、戈贝尔与麦克丹尼尔斯领衔，是一支以防守立身、锋线天赋出众的球队。",
-  "lastSuccessfulRefreshAt": "2026年12月31日 18:01（北京时间）",
+  "lastSuccessfulRefreshAt": "2026年12月31日 18:06（北京时间）",
   "offcourt": [
     {
       "body": "虎扑12月31日转述训练采访：迪文琴佐谈与三球的磨合时说“他很有趣，真的很有趣，他在场上的样子和场下完全一样”，并表示自己会努力为三球寻找不同进攻机会，尽可能让他在场上打得更轻松。三球本赛季场均18.8分4.4篮板6.4助攻。",
@@ -426,6 +426,17 @@
       "sourceUrl": "https://www.sportskeeda.com/basketball/news-they-don-t-get-enough-credit-what-they-do-donte-divincenzo-raves-about-watching-napheesa-collier-lynx-up-close",
       "tag": "迪文琴佐",
       "title": "迪文琴佐盛赞山猫与科利尔：康复期近距离看她们训练，她们得到的肯定远远不够"
+    },
+    {
+      "body": "直播吧12月31日10:18转述采访：迪文琴佐谈到常年住在明尼苏达的原因，表示这是一种热爱与感恩的交融，让他真切体会到作为社区普通一员的归属感；自从来到这里，他和家人就受到热烈欢迎，出门能感受到大家的热情，但私人生活又不会被打扰，对他来说是一种完美的平衡，他喜欢和这里的人们打成一片，称这就是自己心之所向的生活状态。",
+      "date": "2026-12-31",
+      "heat": "网页报道，平台未明示播放/点赞（2026-12-31扫描时）",
+      "kind": "场外采访",
+      "recordedLabel": "",
+      "source": "直播吧",
+      "sourceUrl": "https://news.zhibo8.com/nba/2026-12-31/6b35b9e9e8142native.htm",
+      "tag": "迪文琴佐",
+      "title": "迪文琴佐谈常住明尼苏达：出门能感受到热情、私人生活又不被打扰，这是完美平衡"
     },
     {
       "body": "字幕总结：fc101北京时间12月31日11:02发布（自动字幕en-orig，视频简介称全片由当事人亲口讲述、无旁白）。节目重访2018年10月吉米·巴特勒走进森林狼训练馆、带替补打爆首发并在一个月后离队的往事，巴特勒、唐斯、蒂格、吉布森等当事人各述版本；字幕中有人直言整件事本质上源于巴特勒想拿到大合同，与唐斯、威金斯等人无关，巴特勒则称自己只是 brutally honest。属队史回顾内容，与当前阵容无关。",
@@ -602,17 +613,6 @@
       "sourceUrl": "https://www.youtube.com/watch?v=av_4HPY1LNY",
       "tag": "麦克丹尼尔斯",
       "title": "官方Shorts全明星三倍票日拉票：为3号麦克丹尼尔斯投票，掘金战25分集锦助阵"
-    },
-    {
-      "body": "字幕总结：森林狼官方Mayo Clinic训练报告（自动字幕en-orig）聚焦科迪·威廉姆斯，他刚完成本季第二次首发、打出近期最佳表现。科迪称关键是保持专注、看录像，队友彼此给信心；伤病多发时他靠队内对抗训练保持状态，教练组沟通让他随时准备好被叫到号码，队友都看得见彼此的努力，所以场上让他放开打、相信直觉。",
-      "date": "2026-12-30",
-      "heat": "播放524、点赞40、评论4（yt-dlp元数据口径，2026-12-31补扫时）",
-      "kind": "官方动态",
-      "recordedLabel": "补扫 · 实际补扫于12月31日 06:43",
-      "source": "YouTube · Minnesota Timberwolves（官方）",
-      "sourceUrl": "https://www.youtube.com/watch?v=cWFi7Q0wzjY",
-      "tag": "",
-      "title": "官方训练报告聚焦科迪·威廉姆斯：努力自会说话，伤病潮中随时准备被叫到"
     }
   ],
   "status": {
@@ -629,5 +629,5 @@
     "westRank": "西部第4",
     "wins": 22
   },
-  "updatedLabel": "2026年12月31日 18:01（北京时间）多路扫描更新"
+  "updatedLabel": "2026年12月31日 18:06（北京时间）多路扫描更新 · 视频深扫已补强"
 }
