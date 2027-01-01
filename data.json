@@ -1,6 +1,17 @@
 {
   "court": [
     {
+      "body": "视频文案总结：Dunking With Wolves北京时间1月2日02:00发文称，三球加盟森林狼前28场整体令人印象深刻，但近5场场均16.8分、5.8助攻、4.4篮板、4失误，投篮命中率37.3%、三分31.6%；爱德华兹缺阵时他是球队第一选择，文章认为问题不在场均约19分的产量，而在稳定性与传球决策。等爱德华兹复出后他回到第二选择、借其牵制打球，仍需改掉部分习惯。本条不写终场比分与战绩。",
+      "date": "2027-01-02",
+      "heat": "播放/点赞/评论未明示（网页文章口径，2027-01-02扫描时）",
+      "kind": "数据复盘",
+      "recordedLabel": "",
+      "source": "Dunking With Wolves · 网页文章",
+      "sourceUrl": "https://dunkingwithwolves.com/timberwolves-need-more-consistency-from-lamelo-ball-to-be-at-their-best",
+      "tag": "三球",
+      "title": "Dunking With Wolves今晨02:00评三球：近5场场均16.8分，森林狼最缺的是他的稳定性"
+    },
+    {
       "body": "视频文案总结：NBA官方YouTube北京时间1月1日07:53发布掘金客场对森林狼全场集锦，标题标注比赛日期为12月31日；该片无可用字幕，依据仅为标题与简介，不编造具体回合。终场114-123已由Reuters与AP双源核对一致，与官方集锦标题口径相符。",
       "date": "2027-01-01",
       "heat": "播放102815、点赞1292、评论137（yt-dlp元数据口径，2027-01-01扫描时）",
@@ -208,17 +219,6 @@
       "sourceUrl": "https://www.statpro.io/news/nba/2026/12/31/lamelo-ball-tallied-a-team-high-23-points-8-of-24-fgs-3-of-3-fts-three-rebounds-four-assists-three-steals-and",
       "tag": "三球",
       "title": "三球跨年战24投8中得23分外加3抢断，StatPro称出手量是积极信号"
-    },
-    {
-      "body": "PresserWire的三球页面列出其12月31日（美国时间）对掘金一战数据：出战32分钟，得到23分、3个篮板和4次助攻，三分球11投4中，森林狼114-123落败。该页同时汇总其赛后发布会相关引述与近期比赛数据。",
-      "date": "2027-01-01",
-      "heat": "",
-      "kind": "数据复盘",
-      "recordedLabel": "",
-      "source": "PresserWire三球球员页",
-      "sourceUrl": "https://presserwire.com/nba/p/lamelo-ball",
-      "tag": "三球",
-      "title": "三球跨年战数据页更新：出战32分钟得23分3篮板4助攻，三分11投4中"
     }
   ],
   "games": [
@@ -395,8 +395,30 @@
     ]
   },
   "intro": "1989年建队，主场位于明尼阿波利斯标靶中心（Target Center），隶属西部西北赛区。核心由爱德华兹、三球（拉梅洛·鲍尔）、戈贝尔与麦克丹尼尔斯领衔，是一支以防守立身、锋线天赋出众的球队。",
-  "lastSuccessfulRefreshAt": "2027年1月2日 06:32（北京时间）",
+  "lastSuccessfulRefreshAt": "2027年1月2日 06:39（北京时间）",
   "offcourt": [
+    {
+      "body": "字幕总结：森林狼官方YouTube北京时间1月2日00:00发布2026年度最佳回合合集，简介带全明星投票链接；自动字幕解说中出现爱德华兹飞身扣篮、麦克丹尼尔斯多次重扣、戈贝尔封盖与多森姆参与的转换进攻等片段。这是官方跨年回顾向内容，不编造字幕未提及的回合。",
+      "date": "2027-01-02",
+      "heat": "播放4467、点赞120、评论8（yt-dlp元数据口径，2027-01-02扫描时）",
+      "kind": "官方集锦",
+      "recordedLabel": "",
+      "source": "YouTube · Minnesota Timberwolves（官方）",
+      "sourceUrl": "https://www.youtube.com/watch?v=g3i8DEnjsHg",
+      "tag": "麦克丹尼尔斯",
+      "title": "官方今晨00:00上线《2026年度最佳回合》：爱德华兹飞扣、麦克丹尼尔斯重扣入选"
+    },
+    {
+      "body": "字幕总结：Rebound Rewind北京时间1月2日00:06发布全联盟30队2027新年愿望，字幕中给森林狼的愿望是把罚球命中率提升到至少75%——理由是球队三分命中率38.1%为联盟最佳，罚球命中率却只有67.9%、联盟最差。",
+      "date": "2027-01-02",
+      "heat": "播放4337、点赞106、评论11（yt-dlp元数据口径，2027-01-02扫描时）",
+      "kind": "新年愿望",
+      "recordedLabel": "",
+      "source": "YouTube · Rebound Rewind",
+      "sourceUrl": "https://www.youtube.com/watch?v=6Lo0g4zfd5k",
+      "tag": "",
+      "title": "Rebound Rewind给森林狼2027新年愿望：罚球命中率提到至少75%"
+    },
     {
       "body": "视频文案总结：森林狼官方YouTube Shorts北京时间1月1日03:31发布跨年短片「HAPPY 2026-7 FROM THE WOLVES 😝🪩🎉」，简介带多森姆、跨年夜与2026/2027标签，自动字幕仅检出「Six seven」一句；不编造其他画面与原话。这是本轮检出的官方跨年场外内容中热度最高的一条。",
       "date": "2027-01-01",
@@ -594,28 +616,6 @@
       "sourceUrl": "https://clutchpoints.com/nba/minnesota-timberwolves/timberwolves-news-chris-finch-cody-williams-massive-shoutout-catch-fans-attention",
       "tag": "科迪·威廉姆斯",
       "title": "芬奇公开点名科迪·威廉姆斯：伤病危机中更敢打、更有信心"
-    },
-    {
-      "body": "采访原话总结：麦克丹尼尔斯认为第三节丢38分源于对持球人的防守压迫下降，失误又让掘金通过转换进攻得到约30分。谈到全队罚丢13球，他表示大家平时加练罚球，比赛中可能有心理因素，站上罚球线必须保持绝对自信并持续改进。他称赞戈贝尔近期进攻更强硬、更有耐心，也表示球队很想念爱德华兹但目前顶得不错；个人出手有时20次、有时5次取决于比赛走势，他还肯定了科迪·威廉姆斯并希望指导年轻队友。",
-      "date": "2027-01-01",
-      "heat": "",
-      "kind": "采访花絮",
-      "recordedLabel": "",
-      "source": "虎扑篮球资讯（麦克丹尼尔斯赛后采访）",
-      "sourceUrl": "https://bbs.hupu.com/645077834.html",
-      "tag": "麦克丹尼尔斯",
-      "title": "麦克丹尼尔斯赛后谈年轻队友与罚球信心：站上罚球线必须绝对自信"
-    },
-    {
-      "body": "视频文案总结：NBA on Prime官方Instagram北京时间12月31日06:30发布短片，三球穿黑色连帽衫被问罐子里有多少颗绿色糖果，笑着作答（公开检索摘要未明示他猜的数字，不编造）。同内容Facebook版同步发布。",
-      "date": "2026-12-31",
-      "heat": "点赞约90000、评论约600（平台公开检索口径，2026-12-31扫描时）；Facebook版点赞约25000、评论约440",
-      "kind": "场外短片",
-      "recordedLabel": "",
-      "source": "Instagram · @nbaonprime（NBA on Prime）",
-      "sourceUrl": "https://www.instagram.com/reel/DhluoxCh7nx/",
-      "tag": "三球",
-      "title": "NBA on Prime今晨场外短片：三球猜糖果罐里有多少颗绿色糖果"
     }
   ],
   "status": {
@@ -632,5 +632,5 @@
     "westRank": "西部第5",
     "wins": 22
   },
-  "updatedLabel": "2027年1月2日 06:32（北京时间）多路扫描更新"
+  "updatedLabel": "2027年1月2日 06:39（北京时间）多路扫描更新 · 视频深扫已补强"
 }
