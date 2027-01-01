@@ -122,6 +122,17 @@
       "title": "三球23分领衔难阻掘金复仇：森林狼主场114-123落败，战绩变为22胜13负"
     },
     {
+      "body": "PresserWire的三球页面列出其12月31日（美国时间）对掘金一战数据：出战32分钟，得到23分、3个篮板和4次助攻，三分球11投4中，森林狼114-123落败。该页同时汇总其赛后发布会相关引述与近期比赛数据。",
+      "date": "2027-01-01",
+      "heat": "",
+      "kind": "数据复盘",
+      "recordedLabel": "",
+      "source": "PresserWire三球球员页",
+      "sourceUrl": "https://presserwire.com/nba/p/lamelo-ball",
+      "tag": "三球",
+      "title": "三球跨年战数据页更新：出战32分钟得23分3篮板4助攻，三分11投4中"
+    },
+    {
       "body": "球探体育1月1日05:36首节战报：掘金首节32-25领先森林狼7分。三球首节得到9分3篮板1助攻，多森姆5分、迪文琴佐3分；掘金方面穆雷7分，约基奇与约翰逊各6分。森林狼首发为三球、多森姆、麦克丹尼尔斯、科迪·威廉姆斯与戈贝尔。",
       "date": "2027-01-01",
       "heat": "",
@@ -208,17 +219,6 @@
       "sourceUrl": "https://www.youtube.com/watch?v=GI7_9hWulDk",
       "tag": "科迪·威廉姆斯",
       "title": "官方Shorts今晨07:25「C DUB DUNK」：科迪·威廉姆斯扣篮片段上线"
-    },
-    {
-      "body": "采访原话总结：森林狼官方YouTube北京时间1月1日08:40发布芬奇赛后采访（自动字幕en-orig）。他称全队又罚丢13球，可能是信心或专注问题，且掘金罚球命中比森林狼多15个、全队17次失误被转化约30分；禁区62次出手只中34次，第三节让穆雷打顺、协防站位不好单节丢38分。科迪·威廉姆斯是亮点，打得自信直接。",
-      "date": "2027-01-01",
-      "heat": "播放155（yt-dlp元数据口径，点赞/评论未明示，2027-01-01扫描时）",
-      "kind": "赛后采访",
-      "recordedLabel": "补扫 · 实际补扫于1月1日 10:37",
-      "source": "YouTube · Minnesota Timberwolves（官方）",
-      "sourceUrl": "https://www.youtube.com/watch?v=xRd7JtESRxE",
-      "tag": "",
-      "title": "芬奇官方赛后采访今晨08:40：罚球13罚不中、禁区62投只中34，终结拖垮球队"
     }
   ],
   "games": [
@@ -298,6 +298,28 @@
       "venue": "客场",
       "winProb": null,
       "winProbSource": ""
+    },
+    {
+      "date": "2027-01-08",
+      "opponent": "猛龙",
+      "result": "",
+      "score": "",
+      "tag": "",
+      "time": "08:30",
+      "venue": "客场",
+      "winProb": null,
+      "winProbSource": ""
+    },
+    {
+      "date": "2027-01-09",
+      "opponent": "奇才",
+      "result": "",
+      "score": "",
+      "tag": "",
+      "time": "08:00",
+      "venue": "客场",
+      "winProb": null,
+      "winProbSource": ""
     }
   ],
   "injury": {
@@ -368,7 +390,7 @@
     ]
   },
   "intro": "1989年建队，主场位于明尼阿波利斯标靶中心（Target Center），隶属西部西北赛区。核心由爱德华兹、三球（拉梅洛·鲍尔）、戈贝尔与麦克丹尼尔斯领衔，是一支以防守立身、锋线天赋出众的球队。",
-  "lastSuccessfulRefreshAt": "2027年1月1日 12:21（北京时间）",
+  "lastSuccessfulRefreshAt": "2027年1月1日 13:30（北京时间）",
   "offcourt": [
     {
       "body": "视频文案总结：森林狼官方YouTube Shorts北京时间1月1日03:31发布跨年短片「HAPPY 2026-7 FROM THE WOLVES 😝🪩🎉」，简介带多森姆、跨年夜与2026/2027标签，自动字幕仅检出「Six seven」一句；不编造其他画面与原话。这是本轮检出的官方跨年场外内容中热度最高的一条。",
@@ -605,5 +627,5 @@
     "westRank": "西部第4",
     "wins": 22
   },
-  "updatedLabel": "2027年1月1日 12:21（北京时间）多路扫描更新 · 视频深扫已补强"
+  "updatedLabel": "2027年1月1日 13:30（北京时间）多路扫描更新"
 }
